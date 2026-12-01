@@ -6,7 +6,7 @@
     <description>Latest posts from https://github.com/trending. follow.is: feedId:91495667982848000+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 07:49:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 15:44:10 +0000</lastBuildDate>
     <item>
       <title>zhouxiaoka /autoclip</title>
       <link>https://github.com/zhouxiaoka/autoclip</link>
@@ -60,7 +60,7 @@
     <item>
       <title>firecrawl /firecrawl</title>
       <link>https://github.com/firecrawl/firecrawl</link>
-      <description>Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.</description>
+      <description>Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.</description>
     </item>
     <item>
       <title>cursor /plugins</title>

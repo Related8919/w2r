@@ -6,22 +6,7 @@
     <description>Latest posts from https://www.cve.org/Media/News/AllNews. follow.is: feedId:91496105774919680+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 15:44:18 +0000</lastBuildDate>
-    <item>
-      <title>CYVIATION Added as CVE Numbering Authority (CNA)</title>
-      <link>https://www.cve.org/Media/News/item/news/2026/11/10/CYVIATION-Added-as-CNA</link>
-      <description>CYVIATION Added as CVE Numbering Authority (CNA)newsNovember 10, 2026CYVIATION Ltd.is now aCVE Numbering Authority (CNA)for vulnerabilities in aviation and avionics products, components, and systems that CYVIATION is researching or coordinating, unless they are otherwise covered by another CNA’s scope.</description>
-    </item>
-    <item>
-      <title>iFAX Solutions Added as CVE Numbering Authority (CNA)</title>
-      <link>https://www.cve.org/Media/News/item/news/2026/11/10/iFAX-Solutions-Added-as-CNA</link>
-      <description>iFAX Solutions Added as CVE Numbering Authority (CNA)newsNovember 10, 2026iFAX Solutions, Inc.is now aCVE Numbering Authority (CNA)for iFAX Solutions’ products and services, open-source projects maintained by iFAX Solutions (including HylaFAX), and vulnerabilities discovered by iFAX Solutions that are not in another CNA’s scope.</description>
-    </item>
-    <item>
-      <title>CVE Program Report for Quarter 3 Calendar Year (Q3 CY) 2026</title>
-      <link>https://www.cve.org/Media/News/item/blog/2026/11/17/CVE-Program-Report-for-Q3</link>
-      <description>CVE Program Report for Quarter 3 Calendar Year (Q3 CY) 2026blogBy CVE Program|November 17, 2026The CVE Program’s quarterly summary of program milestones and metrics for Q3 CY 2026.</description>
-    </item>
+    <lastBuildDate>Wed, 02 Dec 2026 21:17:47 +0000</lastBuildDate>
     <item>
       <title>Kevin Donovan of CISA Joins the CVE Board as the “CISA CVE Board Liaison”</title>
       <link>https://www.cve.org/Media/News/item/blog/2026/11/17/Kevin-Donovan-CISA-CVE-Board</link>
@@ -56,6 +41,21 @@
       <title>Call for Speakers Now Open forCVE/FIRST VulnCon 2027on March 30 - April 2, 2027!</title>
       <link>https://www.cve.org/Media/News/item/blog/2026/11/24/Call-Speakers-Open-VulnCon-2027</link>
       <description>Call for Speakers Now Open forCVE/FIRST VulnCon 2027on March 30 - April 2, 2027!blogBy CVE Program|November 24, 2026CVE/FIRST VulnCon 2027</description>
+    </item>
+    <item>
+      <title>Yealink Added as CVE Numbering Authority (CNA)</title>
+      <link>https://www.cve.org/Media/News/item/news/2026/12/02/Yealink-Added-as-CNA</link>
+      <description>Yealink Added as CVE Numbering Authority (CNA)newsDecember 2, 2026Yealink Network Technology Co., Ltd.is now aCVE Numbering Authority (CNA)for Yealink products only excluding End-of-Life products as listed athttps://www.yealink.com/en.</description>
+    </item>
+    <item>
+      <title>Passbolt Added as CVE Numbering Authority (CNA)</title>
+      <link>https://www.cve.org/Media/News/item/news/2026/12/02/Passbolt-Added-as-CNA</link>
+      <description>Passbolt Added as CVE Numbering Authority (CNA)newsDecember 2, 2026Passbolt SAis now aCVE Numbering Authority (CNA)for vulnerabilities affecting products developed and maintained by Passbolt, including Passbolt open-source and commercial products.</description>
+    </item>
+    <item>
+      <title>XWiki Added as CVE Numbering Authority (CNA)</title>
+      <link>https://www.cve.org/Media/News/item/news/2026/12/02/XWiki-Added-as-CNA</link>
+      <description>XWiki Added as CVE Numbering Authority (CNA)newsDecember 2, 2026XWiki SASis now aCVE Numbering Authority (CNA)for all products developed by XWiki SAS, which includes (but not only) XWiki Standard (XWiki Core and bundled contrib extensions), XWiki contrib extensions, XWiki paying apps, and CryptPad product; as well as vulnerabilities in third-party software discovered by XWiki SAS that are not in another CNA’s scope.</description>
     </item>
   </channel>
 </rss>

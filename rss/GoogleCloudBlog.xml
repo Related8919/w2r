@@ -6,27 +6,7 @@
     <description>Latest posts from https://cloud.google.com/blog. follow.is: feedId:91496300592943104+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 21:17:52 +0000</lastBuildDate>
-    <item>
-      <title>Google is named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM</title>
-      <link>https://cloud.google.com/blog/products/identity-security/google-is-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem</link>
-      <description>Security &amp; IdentityGoogle is named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEMBy Arie Zilberstein • 4-minute read</description>
-    </item>
-    <item>
-      <title>Data + AI Anywhere: AlloyDB Omni integration with local models</title>
-      <link>https://cloud.google.com/blog/products/databases/alloydb-omni-integration-with-local-models</link>
-      <description>DatabasesData + AI Anywhere: AlloyDB Omni integration with local modelsBy Rob Yavitch • 4-minute read</description>
-    </item>
-    <item>
-      <title>Enabling zero trust: ALLEN’s move to Chrome Enterprise Premium</title>
-      <link>https://cloud.google.com/blog/products/chrome-enterprise/enabling-zero-trust-allens-move-to-chrome-enterprise-premium</link>
-      <description>Chrome EnterpriseEnabling zero trust: ALLEN’s move to Chrome Enterprise PremiumBy Rishabh Chhajer • 3-minute read</description>
-    </item>
-    <item>
-      <title>Built for trust and control: Powering the next wave of AI agents across Google Workspace and Google Cloud</title>
-      <link>https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise</link>
-      <description>Security &amp; IdentityBuilt for trust and control: Powering the next wave of AI agents across Google Workspace and Google CloudBy Chandu Thota • 5-minute read</description>
-    </item>
+    <lastBuildDate>Fri, 04 Dec 2026 00:51:29 +0000</lastBuildDate>
     <item>
       <title>What’s new with Google Cloud</title>
       <link>https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud</link>
@@ -36,6 +16,11 @@
       <title>Ray-Kubernetes observability: Comprehensive logs, events, and TPU traces for Ray on GKE</title>
       <link>https://cloud.google.com/blog/products/containers-kubernetes/ray-on-gke-observability-logs-events-and-tpu-traces</link>
       <description>Containers &amp; KubernetesRay-Kubernetes observability: Comprehensive logs, events, and TPU traces for Ray on GKEBy Richa Banker • 8-minute read</description>
+    </item>
+    <item>
+      <title>Cloud CISO Perspectives: Security Summit 2026: A CISO's guide to machine-speed defense</title>
+      <link>https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-security-summit-ciso-guide-machine-speed-defense</link>
+      <description>Security &amp; IdentityCloud CISO Perspectives: Security Summit 2026: A CISO's guide to machine-speed defenseBy Sandra Joyce • 9-minute read</description>
     </item>
     <item>
       <title>Govern AI agents on GKE: a deep dive into Gemini platform agent governance</title>
@@ -56,6 +41,21 @@
       <title>Bridge app-to-network diagnostics with Network Services Monitoring</title>
       <link>https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics</link>
       <description>NetworkingBridge app-to-network diagnostics with Network Services MonitoringBy Mary Colley • 4-minute read</description>
+    </item>
+    <item>
+      <title>Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework</title>
+      <link>https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework</link>
+      <description>StartupsPrescribing innovation: Lessons from Myralis’ AI journey with Cortex FrameworkBy Everton Rodrigues • 4-minute read</description>
+    </item>
+    <item>
+      <title>Flattening PostgreSQL vector index memory with AlloyDB ScaNN</title>
+      <link>https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression</link>
+      <description>DatabasesFlattening PostgreSQL vector index memory with AlloyDB ScaNNBy Yunchao Hou • 5-minute read</description>
+    </item>
+    <item>
+      <title>How state health agencies can tackle complex workflows with Gemini</title>
+      <link>https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini</link>
+      <description>Public SectorHow state health agencies can tackle complex workflows with GeminiBy Gabby Burke • 4-minute read</description>
     </item>
   </channel>
 </rss>

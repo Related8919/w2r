@@ -6,7 +6,7 @@
     <description>Latest posts from https://developer.nvidia.com/zh-cn/blog/recent-posts/. follow.is: feedId:91497053095844864+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 00:51:40 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:20:57 +0000</lastBuildDate>
     <item>
       <title>使用 NVIDIA cuPhoton 运行 GPU 驱动的黑洞干涉测量</title>
       <link>https://developer.nvidia.cn/blog/run-gpu-powered-black-hole-interferometry-with-nvidia-cuphoton/</link>

@@ -19,6 +19,7 @@ from scripts.manual_version_monitor import (
     load_candidate_manifest,
     load_state,
     make_text_diff,
+    main as monitor_main,
     manual_pdf_url,
     pending_rss_entry,
     process_target,
@@ -172,6 +173,7 @@ def successful_session():
     response = Mock(status_code=200)
     response.json.return_value = {"code": 200}
     session.get.return_value = response
+    session.post.return_value = response
     return session
 
 
@@ -195,6 +197,41 @@ def run_target(session, target, state, state_dir, candidate):
 
 
 class ManualVersionMonitorTests(unittest.TestCase):
+    def test_production_monitor_queues_details_without_sending_before_artifact(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            candidate_dir = root / "candidate"
+            candidate_dir.mkdir()
+            target, _ = modely_targets(root / "feed.xml")
+            write_feed(target.rss_path, [feed_entry(target)])
+            raw = candidate_entry(candidate_dir, target)
+            write_manifest(candidate_dir, [raw])
+            result_path = root / "result.json"
+            environment = {
+                "MANUAL_VERSION_TEXT_PREFIX": VERSION_PREFIX,
+                "GEMINI_MODEL": "gemini-2.5-flash", "BARK_BASE_URL": "https://api.day.app",
+                "MANUAL_BARK_TITLE": "手册更新", "MANUAL_BARK_GROUP": "手册",
+            }
+            with patch.dict(os.environ, environment, clear=True), patch(
+                "scripts.manual_version_monitor.configured_targets", return_value=[target]
+            ), patch(
+                "scripts.manual_version_monitor.send_bark",
+                side_effect=AssertionError("Bark was sent before Artifact publication"),
+            ):
+                result = monitor_main([
+                    "--state-dir", str(root / "state"),
+                    "--candidate-dir", str(candidate_dir), "--result-file", str(result_path),
+                ])
+            self.assertEqual(result, 0)
+            data = json.loads(result_path.read_text())
+            self.assertTrue(data["state_saved"])
+            self.assertEqual(data["results"], {"modely_cn": "baseline"})
+            self.assertEqual(len(data["notifications"]), 1)
+            event = data["notifications"][0]
+            self.assertIn("Model Y 大陆版", event["title"])
+            self.assertIn(VERSION_OLD, event["title"])
+            self.assertIn("首次记录", event["description"])
+
     def test_hong_kong_url_derivation_changes_host_and_locale_only(self):
         mainland = "https://www.example.cn:8443/owners/zh_cn/?region=cn#cn"
         self.assertEqual(
@@ -655,7 +692,7 @@ class ManualVersionMonitorTests(unittest.TestCase):
 
     def test_bark_failure_does_not_block_baseline(self):
         session = Mock()
-        session.get.side_effect = __import__("requests").RequestException("failed")
+        session.post.side_effect = __import__("requests").RequestException("failed")
         state = {"schema_version": 2, "targets": {}}
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -863,6 +900,7 @@ class ManualVersionMonitorTests(unittest.TestCase):
                     "results": {"modely_cn": "updated"},
                     "errors": [],
                     "state_saved": True,
+                    "notifications": [],
                 },
             )
 

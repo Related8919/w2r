@@ -3,21 +3,26 @@ name: Check Manual PDF Changes
 on:
   workflow_dispatch:
     inputs:
+      resend_latest:
+        description: Only resend the latest recorded manual update; do not change RSS or baselines
+        required: false
+        default: false
+        type: boolean
       source_run_id:
         description: Source Generate RSS Feed run ID
-        required: true
+        required: false
         type: string
       source_run_number:
         description: Source Generate RSS Feed run number
-        required: true
+        required: false
         type: string
       source_run_attempt:
         description: Source Generate RSS Feed run attempt
-        required: true
+        required: false
         type: string
       source_commit:
         description: Source Generate RSS Feed head commit
-        required: true
+        required: false
         type: string
 
 concurrency:
@@ -43,6 +48,7 @@ env:
   BARK_BASE_URL: "https://api.day.app"
   MANUAL_BARK_TITLE: "车主手册更新"
   MANUAL_BARK_GROUP: "车主手册"
+  MANUAL_BARK_MAX_PAYLOAD_BYTES: "2048"
 
 jobs:
   diff-manuals:
@@ -65,6 +71,7 @@ jobs:
           python -m pip install --disable-pip-version-check -r requirements.txt
 
       - name: Validate source RSS run
+        if: inputs.resend_latest != true
         env:
           GH_TOKEN: ${{ github.token }}
           SOURCE_RUN_ID: ${{ inputs.source_run_id }}
@@ -122,6 +129,7 @@ jobs:
           fi
 
       - name: Download manual PDF candidates
+        if: inputs.resend_latest != true
         env:
           GH_TOKEN: ${{ github.token }}
           SOURCE_RUN_ID: ${{ inputs.source_run_id }}
@@ -202,6 +210,7 @@ jobs:
             }
 
       - name: Restore PDF baselines
+        if: inputs.resend_latest != true
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -237,9 +246,9 @@ jobs:
       - name: Diff PDFs and complete RSS
         id: pdf-diff
         continue-on-error: true
+        if: inputs.resend_latest != true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          BARK_TOKEN: ${{ secrets.BARK_TOKEN }}
           MANUAL_SOURCE_RUN_ID: ${{ inputs.source_run_id }}
           MANUAL_SOURCE_RUN_NUMBER: ${{ inputs.source_run_number }}
           MANUAL_SOURCE_RUN_ATTEMPT: ${{ inputs.source_run_attempt }}
@@ -252,7 +261,7 @@ jobs:
 
       - name: Save PDF baselines
         id: save-baselines
-        if: always()
+        if: always() && inputs.resend_latest != true
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -332,7 +341,7 @@ jobs:
 
       - name: Commit completed RSS
         id: commit-rss
-        if: steps.save-baselines.outcome == 'success'
+        if: inputs.resend_latest != true && steps.save-baselines.outcome == 'success'
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
@@ -353,6 +362,62 @@ jobs:
           done
           echo "Failed to push completed manual RSS after 3 attempts."
           exit 1
+
+      - name: Restore summaries for manual resend
+        id: restore-notifications
+        if: inputs.resend_latest == true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "${RUNNER_TEMP}/manual-notification-state"
+          gh release download "${MANUAL_STATE_RELEASE_TAG}" \
+            --dir "${RUNNER_TEMP}/manual-notification-state" \
+            --pattern "manual-version-state.json"
+
+      - name: Prepare notification details
+        id: prepare-notifications
+        if: >-
+          always() &&
+          (steps.commit-rss.outcome == 'success' ||
+           steps.restore-notifications.outcome == 'success')
+        env:
+          RESEND_LATEST: ${{ inputs.resend_latest }}
+        run: |
+          if [[ "${RESEND_LATEST}" == "true" ]]; then
+            source_args=(--state-file "${RUNNER_TEMP}/manual-notification-state/manual-version-state.json")
+          else
+            source_args=(--monitor-result "${MANUAL_RESULT_FILE}")
+          fi
+          python scripts/manual_bark_notify.py prepare \
+            "${source_args[@]}" \
+            --output-dir "${RUNNER_TEMP}/manual-notification-details"
+          count="$(jq '.notifications | length' \
+            "${RUNNER_TEMP}/manual-notification-details/notifications.json")"
+          echo "count=${count}" >> "${GITHUB_OUTPUT}"
+
+      - name: Upload complete notification details
+        id: notification-artifact
+        if: >-
+          always() && steps.prepare-notifications.outcome == 'success' &&
+          steps.prepare-notifications.outputs.count != '0'
+        uses: actions/upload-artifact@v4
+        with:
+          name: manual-update-details-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/manual-notification-details/
+          if-no-files-found: error
+          retention-days: 90
+
+      - name: Send Bark notifications once
+        if: always() && steps.notification-artifact.outcome == 'success'
+        env:
+          BARK_TOKEN: ${{ secrets.BARK_TOKEN }}
+          DETAIL_ARTIFACT_URL: ${{ steps.notification-artifact.outputs.artifact-url }}
+        run: |
+          python scripts/manual_bark_notify.py send \
+            --notifications-file "${RUNNER_TEMP}/manual-notification-details/notifications.json" \
+            --artifact-url "${DETAIL_ARTIFACT_URL}" \
+            --result-file "${RUNNER_TEMP}/manual-bark-result.json"
+          cat "${RUNNER_TEMP}/manual-bark-result.json"
 
       - name: Report PDF diff failure
         if: steps.pdf-diff.outcome == 'failure'

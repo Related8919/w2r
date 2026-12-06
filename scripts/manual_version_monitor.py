@@ -14,7 +14,7 @@ import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Dict, List, Mapping, Optional, Sequence, Tuple
+from typing import Callable, Dict, List, Mapping, Optional, Sequence, Tuple
 from urllib.parse import quote, urlencode, urljoin, urlsplit, urlunsplit
 
 import requests
@@ -641,24 +641,48 @@ def send_bark(
     link_url: str,
     group: str,
     timeout: int,
-) -> None:
+    max_payload_bytes: int = 2048,
+) -> str:
     if not token:
         raise RuntimeError("BARK_TOKEN GitHub Secret is not configured")
-    bark_url = build_bark_url(base_url, token, title, body, link_url, group)
+    if not 512 <= max_payload_bytes <= 3072:
+        raise RuntimeError("Bark payload budget must be between 512 and 3072 bytes")
+    payload = {
+        "device_key": token, "title": title, "body": body,
+        "url": link_url, "group": group,
+    }
+
+    def encode() -> bytes:
+        return json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+
+    encoded = encode()
+    mode = "full"
+    if len(encoded) > max_payload_bytes:
+        mode = "link"
+        payload["body"] = "摘要较长，点击下载 Artifact 查看完整详情（需登录 GitHub）。"
+        encoded = encode()
+    if len(encoded) > max_payload_bytes:
+        raise RuntimeError("Bark title and detail URL exceed the payload budget")
     try:
-        response = session.get(bark_url, timeout=timeout)
+        response = session.post(
+            f"{base_url.rstrip('/')}/push",
+            data=encoded,
+            headers={"Content-Type": "application/json; charset=utf-8"},
+            timeout=timeout,
+        )
     except requests.RequestException as error:
         raise RuntimeError(f"Bark request failed: {type(error).__name__}") from None
     if not 200 <= response.status_code < 300:
         raise RuntimeError(f"Bark returned HTTP {response.status_code}")
     try:
-        payload = response.json()
+        response_payload = response.json()
     except ValueError:
-        return
-    if not isinstance(payload, Mapping):
+        raise RuntimeError("Bark returned an invalid JSON response") from None
+    if not isinstance(response_payload, Mapping):
         raise RuntimeError("Bark returned an invalid JSON response")
-    if payload.get("code") not in (None, 200):
+    if response_payload.get("code") != 200:
         raise RuntimeError("Bark rejected the notification")
+    return mode
 
 
 def bark_body(
@@ -668,7 +692,7 @@ def bark_body(
     deletions: int,
     summary: str,
 ) -> str:
-    compact_summary = re.sub(r"\s+", " ", summary).strip()[:500]
+    compact_summary = re.sub(r"\s+", " ", summary).strip()
     return (
         f"{old_version} -> {new_version}；"
         f"PDF 新增 {additions} 行，删除 {deletions} 行。{compact_summary}"
@@ -1347,6 +1371,7 @@ def process_target(
     bark_token: str,
     bark_title: str,
     bark_group: str,
+    notification_sink: Optional[Callable[[Dict[str, str]], None]] = None,
 ) -> str:
     version_text_prefix = version_prefix_for_target(target, version_text_prefix)
     targets_state = state["targets"]
@@ -1354,6 +1379,24 @@ def process_target(
     rss_entry = _validate_rss_for_candidate(target, candidate)
     _reject_stale_source(previous, source_run)
     asset_path = state_dir / target.pdf_asset
+
+    def notify(body: str, description: str) -> None:
+        title = f"{bark_title} - {target.display_name} {candidate.version}"
+        if notification_sink is not None:
+            notification_sink({
+                "target_key": target.key, "title": title, "body": body,
+                "description": description, "pdf_url": candidate.pdf_url,
+                "version": candidate.version,
+            })
+            print(f"{target.display_name}: notification queued for Artifact publication")
+            return
+        try:
+            send_bark(session, bark_base_url, bark_token, title, body,
+                      candidate.pdf_url, bark_group, timeout)
+            print(f"{target.display_name}: Bark notification sent")
+        except RuntimeError as error:
+            print(f"::warning::{target.display_name}: {error}")
+
     if previous is not None and not baseline_source_matches(previous, target):
         print(
             f"{target.display_name}: manual source changed; establishing a fresh "
@@ -1440,19 +1483,7 @@ def process_target(
         targets_state[target.key] = _state_record(
             target, candidate, source_run, description
         )
-        try:
-            send_bark(
-                session,
-                bark_base_url,
-                bark_token,
-                f"{bark_title} - {target.display_name}",
-                description,
-                candidate.pdf_url,
-                bark_group,
-                timeout,
-            )
-        except RuntimeError as error:
-            print(f"::warning::{target.display_name}: {error}")
+        notify(description, description)
         print(
             f"{target.display_name}: baseline created and RSS completed "
             f"({candidate.version})"
@@ -1500,22 +1531,7 @@ def process_target(
     targets_state[target.key] = _state_record(
         target, candidate, source_run, description
     )
-    try:
-        send_bark(
-            session,
-            bark_base_url,
-            bark_token,
-            f"{bark_title} - {target.display_name}",
-            bark_body(
-                old_version, candidate.version, additions, deletions, summary
-            ),
-            candidate.pdf_url,
-            bark_group,
-            timeout,
-        )
-        print(f"{target.display_name}: Bark notification sent")
-    except RuntimeError as error:
-        print(f"::warning::{target.display_name}: {error}")
+    notify(bark_body(old_version, candidate.version, additions, deletions, summary), description)
     print(
         f"{target.display_name}: updated {old_version} -> {candidate.version}"
     )
@@ -1544,6 +1560,7 @@ def write_monitor_result(
     results: Mapping[str, str],
     errors: Sequence[str],
     state_saved: bool,
+    notifications: Sequence[Mapping[str, str]] = (),
 ) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(
@@ -1552,6 +1569,7 @@ def write_monitor_result(
                 "results": dict(results),
                 "errors": list(errors),
                 "state_saved": state_saved,
+                "notifications": list(notifications),
             },
             ensure_ascii=False,
             indent=2,
@@ -1566,6 +1584,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     state_path = args.state_dir / "manual-version-state.json"
     errors: List[str] = []
     results: Dict[str, str] = {}
+    notifications: List[Dict[str, str]] = []
     try:
         state = load_state(state_path)
         targets = configured_targets()
@@ -1621,6 +1640,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
                 os.environ.get("BARK_TOKEN", "").strip(),
                 bark_title,
                 bark_group,
+                notification_sink=notifications.append,
             )
         except Exception as error:
             message = f"{target.display_name}: {type(error).__name__}: {error}"
@@ -1636,7 +1656,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         message = f"State: {type(error).__name__}: {error}"
         print(f"::error::{message}")
         errors.append(message)
-    write_monitor_result(args.result_file, results, errors, state_saved)
+    write_monitor_result(args.result_file, results, errors, state_saved, notifications)
     return 1 if errors else 0
 
 

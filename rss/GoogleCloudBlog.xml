@@ -6,17 +6,7 @@
     <description>Latest posts from https://cloud.google.com/blog. follow.is: feedId:91496300592943104+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 07:44:37 +0000</lastBuildDate>
-    <item>
-      <title>Bridge app-to-network diagnostics with Network Services Monitoring</title>
-      <link>https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics</link>
-      <description>NetworkingBridge app-to-network diagnostics with Network Services MonitoringBy Mary Colley • 4-minute read</description>
-    </item>
-    <item>
-      <title>Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework</title>
-      <link>https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework</link>
-      <description>StartupsPrescribing innovation: Lessons from Myralis’ AI journey with Cortex FrameworkBy Everton Rodrigues • 4-minute read</description>
-    </item>
+    <lastBuildDate>Tue, 08 Dec 2026 10:43:50 +0000</lastBuildDate>
     <item>
       <title>Flattening PostgreSQL vector index memory with AlloyDB ScaNN</title>
       <link>https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression</link>
@@ -56,6 +46,16 @@
       <title>What’s new with Google Cloud</title>
       <link>https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud</link>
       <description>Inside Google CloudWhat’s new with Google CloudBy Google Cloud Content &amp; Editorial  • 54-minute read</description>
+    </item>
+    <item>
+      <title>Automating CI/CD and AgentOps for BigQuery data agents</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents</link>
+      <description>Data AnalyticsAutomating CI/CD and AgentOps for BigQuery data agentsBy Kash Arcot • 5-minute read</description>
+    </item>
+    <item>
+      <title>How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud</title>
+      <link>https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud</link>
+      <description>AI &amp; Machine LearningHow enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google CloudBy Reah Miyara • 6-minute read</description>
     </item>
   </channel>
 </rss>

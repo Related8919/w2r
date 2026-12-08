@@ -6,31 +6,21 @@
     <description>Latest posts from https://github.com/trending. follow.is: feedId:91495667982848000+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 07:44:23 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:43:36 +0000</lastBuildDate>
     <item>
       <title>BitterSecurity /Decepticon</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
       <description>Autonomous Hacking Agent for Red Team</description>
     </item>
     <item>
-      <title>ArnasDon /wacrm</title>
-      <link>https://github.com/ArnasDon/wacrm</link>
-      <description>Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.</description>
+      <title>tt-a1i /archify</title>
+      <link>https://github.com/tt-a1i/archify</link>
+      <description>Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.</description>
     </item>
     <item>
-      <title>thesysdev /openui</title>
-      <link>https://github.com/thesysdev/openui</link>
-      <description>The Open Standard for Generative UI</description>
-    </item>
-    <item>
-      <title>unslothai /unsloth</title>
-      <link>https://github.com/unslothai/unsloth</link>
-      <description>Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.</description>
-    </item>
-    <item>
-      <title>RinDig /icm-architect</title>
-      <link>https://github.com/RinDig/icm-architect</link>
-      <description>Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one</description>
+      <title>avelino /awesome-go</title>
+      <link>https://github.com/avelino/awesome-go</link>
+      <description>A curated list of awesome Go frameworks, libraries and software</description>
     </item>
     <item>
       <title>ChromeDevTools /chrome-devtools-mcp</title>
@@ -38,9 +28,34 @@
       <description>Chrome DevTools for coding agents</description>
     </item>
     <item>
-      <title>Infisical /infisical</title>
-      <link>https://github.com/Infisical/infisical</link>
-      <description>Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.</description>
+      <title>jackwener /OpenCLI</title>
+      <link>https://github.com/jackwener/OpenCLI</link>
+      <description>Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.</description>
+    </item>
+    <item>
+      <title>flectar /mail</title>
+      <link>https://github.com/flectar/mail</link>
+      <description>Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.</description>
+    </item>
+    <item>
+      <title>lukasz-madon /awesome-remote-job</title>
+      <link>https://github.com/lukasz-madon/awesome-remote-job</link>
+      <description>A curated list of awesome remote jobs and resources. Inspired byhttps://github.com/vinta/awesome-python</description>
+    </item>
+    <item>
+      <title>jundot /omlx</title>
+      <link>https://github.com/jundot/omlx</link>
+      <description>LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar</description>
+    </item>
+    <item>
+      <title>unslothai /unsloth</title>
+      <link>https://github.com/unslothai/unsloth</link>
+      <description>Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.</description>
+    </item>
+    <item>
+      <title>magnitudedev /magnitude</title>
+      <link>https://github.com/magnitudedev/magnitude</link>
+      <description>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</description>
     </item>
     <item>
       <title>jesdga95 /basalt</title>
@@ -48,9 +63,14 @@
       <description>Local inference engine optimized for NVIDIA Blackwell</description>
     </item>
     <item>
-      <title>jundot /omlx</title>
-      <link>https://github.com/jundot/omlx</link>
-      <description>LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar</description>
+      <title>Infisical /infisical</title>
+      <link>https://github.com/Infisical/infisical</link>
+      <description>Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.</description>
+    </item>
+    <item>
+      <title>thesysdev /openui</title>
+      <link>https://github.com/thesysdev/openui</link>
+      <description>The Open Standard for Generative UI</description>
     </item>
     <item>
       <title>bitcoin /bitcoin</title>
@@ -61,6 +81,11 @@
       <title>Niko1221 /Strata</title>
       <link>https://github.com/Niko1221/Strata</link>
       <description>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.</description>
+    </item>
+    <item>
+      <title>RinDig /icm-architect</title>
+      <link>https://github.com/RinDig/icm-architect</link>
+      <description>Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one</description>
     </item>
   </channel>
 </rss>

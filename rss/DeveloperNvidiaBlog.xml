@@ -6,17 +6,7 @@
     <description>Latest posts from https://developer.nvidia.com/zh-cn/blog/recent-posts/. follow.is: feedId:91497053095844864+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 07:44:48 +0000</lastBuildDate>
-    <item>
-      <title>使用 NVIDIA cuPhoton 运行 GPU 驱动的黑洞干涉测量</title>
-      <link>https://developer.nvidia.cn/blog/run-gpu-powered-black-hole-interferometry-with-nvidia-cuphoton/</link>
-      <description>2026年 11月 13日使用 NVIDIA cuPhoton 运行 GPU 驱动的黑洞干涉测量黑洞的成像极具挑战性，因为它们很遥远，在天空中看起来很小，例如，M87+ 的观测环只跨越 42 微角秒。黑洞本身不会发出任何光线，3 MIN READ</description>
-    </item>
-    <item>
-      <title>在 NVIDIA cuBLAS 中使用新的 FP64 算法加快科学模拟速度</title>
-      <link>https://developer.nvidia.cn/blog/faster-scientific-simulations-with-new-fp64-algorithms-in-nvidia-cublas/</link>
-      <description>2026年 11月 13日在 NVIDIA cuBLAS 中使用新的 FP64 算法加快科学模拟速度从分子化学到材料科学，许多科学模拟的大部分执行时间都在计算高精度密集通用矩阵乘法 (GEMM) 。这些运算称为 DGEMM (用于真实的…4 MIN READ</description>
-    </item>
+    <lastBuildDate>Tue, 08 Dec 2026 10:44:01 +0000</lastBuildDate>
     <item>
       <title>对 NVIDIA Nemotron 进行后训练，提高科学领域的准确性</title>
       <link>https://developer.nvidia.cn/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/</link>
@@ -86,6 +76,16 @@
       <title>从全程占用到按需分配：CAPE 的 GPU 调度设计</title>
       <link>https://developer.nvidia.cn/blog/cape-gpu-scheduling-from-exclusive-reservation-to-on-demand-allocation/</link>
       <description>2026年 12月 3日从全程占用到按需分配：CAPE 的 GPU 调度设计开发 GPU kernel 时，Agent 要反复读代码、编译和分析结果。在这些步骤里，只有一部分命令需要用到 GPU。4 MIN READ</description>
+    </item>
+    <item>
+      <title>使用 NVIDIA CUDA Tile 在一个内核中结合使用平铺代码和 SIMT 库调用</title>
+      <link>https://developer.nvidia.cn/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/</link>
+      <description>2026年 12月 3日使用 NVIDIA CUDA Tile 在一个内核中结合使用平铺代码和 SIMT 库调用借助 NVIDIA CUDA Tile，您可以按图块 (而不是线程) 编写 GPU 核函数。加载数据图块，对其进行整体操作，然后存储结果。5 MIN READ</description>
+    </item>
+    <item>
+      <title>借助 NVIDIA Tensor Flop 利用率大规模测量 GPU 计算效率</title>
+      <link>https://developer.nvidia.cn/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/</link>
+      <description>2026年 12月 4日借助 NVIDIA Tensor Flop 利用率大规模测量 GPU 计算效率在 LLM 训练中，模型 FLOPS 利用率 (MFU) 和硬件 FLOPS 利用率 (HFU) 是衡量 ML 训练效率的关键指标。4 MIN READ</description>
     </item>
   </channel>
 </rss>

@@ -6,47 +6,7 @@
     <description>Latest posts from https://www.cve.org/Media/News/AllNews. follow.is: feedId:91496105774919680+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 10:43:44 +0000</lastBuildDate>
-    <item>
-      <title>Videos and Meeting Notes fromCNA Technical Workshop 2026Now Available</title>
-      <link>https://www.cve.org/Media/News/item/blog/2026/11/17/CNA-Workshop-2026-Notes-and</link>
-      <description>Videos and Meeting Notes fromCNA Technical Workshop 2026Now AvailableblogBy CVE Program|November 17, 2026Videos from 11 sessions of the virtualCNA Technical Workshop 2026, held October 29, 2026, are now available on theCVE Program Channel on YouTube. Meeting notes are availablehere. CVE Program workshops are a way for theCVE Numbering Authority (CNA)community to regularly collaborate on specific topics in a focused manner. Discussions are always informative, and many sessions result in creative recommendations from community members that directly impact and enhance the program.</description>
-    </item>
-    <item>
-      <title>Symfony Added as CVE Numbering Authority (CNA)</title>
-      <link>https://www.cve.org/Media/News/item/news/2026/11/17/Symfony-Added-as-CNA</link>
-      <description>Symfony Added as CVE Numbering Authority (CNA)newsNovember 17, 2026Symfonyis now aCVE Numbering Authority (CNA)for all software published by the Symfony project in the symfony, twigphp, symfony-cli, symfony-tools, and symfonycorp GitHub organizations, including the corresponding packages distributed through Packagist under the symfony and twig vendor namespaces. This covers all versions, including end-of-life branches. Third-party packages that merely depend on Symfony or Twig, such as community bundles, are out of scope.</description>
-    </item>
-    <item>
-      <title>Pydantic Added as CVE Numbering Authority (CNA)</title>
-      <link>https://www.cve.org/Media/News/item/news/2026/11/17/Pydantic-Added-as-CNA</link>
-      <description>Pydantic Added as CVE Numbering Authority (CNA)newsNovember 17, 2026Pydantic Services Inc.is now aCVE Numbering Authority (CNA)for vulnerabilities in open-source projects maintained by Pydantic, including Pydantic, Pydantic AI, Monty, and httpx2.</description>
-    </item>
-    <item>
-      <title>Knight Squad Academy Added as CVE Numbering Authority (CNA)</title>
-      <link>https://www.cve.org/Media/News/item/news/2026/11/17/Knight-Squad-Academy-Added-as</link>
-      <description>Knight Squad Academy Added as CVE Numbering Authority (CNA)newsNovember 17, 2026Knight Squad Academyis now aCVE Numbering Authority (CNA)for vulnerabilities discovered by, or reported to, Knight Squad Academy that are not in another CNA’s scope.</description>
-    </item>
-    <item>
-      <title>National Cyber Security Centre - United Kingdom Added as CVE Numbering Authority (CNA)</title>
-      <link>https://www.cve.org/Media/News/item/news/2026/11/17/NCSC-UK-Added-as-CNA</link>
-      <description>National Cyber Security Centre - United Kingdom Added as CVE Numbering Authority (CNA)newsNovember 17, 2026National Cyber Security Centre - United Kingdom(NCSC-UK) is now aCVE Numbering Authority (CNA)and may assign a CVE ID and publish a CVE Record where all of the following apply: the vulnerability affects an industrial control system (ICS) or operational technology (OT) product; the affected product is developed or maintained by a UK-based company; the vulnerability is reported to, identified by, researched by or coordinated by the NCSC-UK; the NCSC-UK has reasonable evidence that a CVE-eligible vulnerability exists; the vulnerability has been, or is expected to be, publicly disclosed; and, no CNA with more appropriate scope is handling the assignment, or the case has been referred or escalated to the NCSC-UK in accordance with CVE Program processes. The NCSC-UK will not assign a CVE ID outside of the above scope. Where another CNA has more appropriate scope, the NCSC-UK will refer the request or coordinate with that CNA.</description>
-    </item>
-    <item>
-      <title>Call for Speakers Now Open forCVE/FIRST VulnCon 2027on March 30 - April 2, 2027!</title>
-      <link>https://www.cve.org/Media/News/item/blog/2026/11/24/Call-Speakers-Open-VulnCon-2027</link>
-      <description>Call for Speakers Now Open forCVE/FIRST VulnCon 2027on March 30 - April 2, 2027!blogBy CVE Program|November 24, 2026CVE/FIRST VulnCon 2027</description>
-    </item>
-    <item>
-      <title>Yealink Added as CVE Numbering Authority (CNA)</title>
-      <link>https://www.cve.org/Media/News/item/news/2026/12/02/Yealink-Added-as-CNA</link>
-      <description>Yealink Added as CVE Numbering Authority (CNA)newsDecember 2, 2026Yealink Network Technology Co., Ltd.is now aCVE Numbering Authority (CNA)for Yealink products only excluding End-of-Life products as listed athttps://www.yealink.com/en.</description>
-    </item>
-    <item>
-      <title>Passbolt Added as CVE Numbering Authority (CNA)</title>
-      <link>https://www.cve.org/Media/News/item/news/2026/12/02/Passbolt-Added-as-CNA</link>
-      <description>Passbolt Added as CVE Numbering Authority (CNA)newsDecember 2, 2026Passbolt SAis now aCVE Numbering Authority (CNA)for vulnerabilities affecting products developed and maintained by Passbolt, including Passbolt open-source and commercial products.</description>
-    </item>
+    <lastBuildDate>Wed, 09 Dec 2026 10:58:05 +0000</lastBuildDate>
     <item>
       <title>XWiki Added as CVE Numbering Authority (CNA)</title>
       <link>https://www.cve.org/Media/News/item/news/2026/12/02/XWiki-Added-as-CNA</link>
@@ -56,6 +16,46 @@
       <title>European Union Agency for Cybersecurity (ENISA) Is Now a Top-Level Root in the CVE Program</title>
       <link>https://www.cve.org/Media/News/item/blog/2026/12/03/ENISA-TL-Root-CVE-Program</link>
       <description>European Union Agency for Cybersecurity (ENISA) Is Now a Top-Level Root in the CVE ProgramblogBy CVE Program|December 3, 2026TheCVE™ Programis expanding its partnership with theEuropean Union Agency for Cybersecurity (ENISA)with ENISA’s designation as aTop-Level Root (TL-Root). As a TL-Root, ENISA will be responsible for the governance and administration ofRoots,CNAs of Last Resort (CNA-LRs), andCVE Numbering Authorities (CNAs)onboarded by or assigned to the ENISA TL-Root hierarchy through CVE Program processes. Read the ENISAnews release.</description>
+    </item>
+    <item>
+      <title>Vulnerability Data Enrichment for CVE Records: 314 CNAs on the Enrichment Recognition List for December 7, 2026</title>
+      <link>https://www.cve.org/Media/News/item/blog/2026/12/08/CNA-Enrichment-Recognition-List-Update</link>
+      <description>Vulnerability Data Enrichment for CVE Records: 314 CNAs on the Enrichment Recognition List for December 7, 2026blogBy CVE Program|December 8, 2026</description>
+    </item>
+    <item>
+      <title>Verkada Added as CVE Numbering Authority (CNA)</title>
+      <link>https://www.cve.org/Media/News/item/news/2026/12/08/Verkada-Added-as-CNA</link>
+      <description>Verkada Added as CVE Numbering Authority (CNA)newsDecember 8, 2026Verkadais now aCVE Numbering Authority (CNA)for vulnerabilities in all Verkada hardware devices and their firmware, Verkada software and cloud platform, including end-of-life products, and third-party components used in Verkada products that are not in another CNA’s scope.</description>
+    </item>
+    <item>
+      <title>Vim Added as CVE Numbering Authority (CNA)</title>
+      <link>https://www.cve.org/Media/News/item/news/2026/12/08/Vim-Added-as-CNA</link>
+      <description>Vim Added as CVE Numbering Authority (CNA)newsDecember 8, 2026Vimis now aCVE Numbering Authority (CNA)for all products made and managed by the Vim project, this includes Vim, xxd and runtime files distributed with Vim.</description>
+    </item>
+    <item>
+      <title>Bareos Added as CVE Numbering Authority (CNA)</title>
+      <link>https://www.cve.org/Media/News/item/news/2026/12/08/Bareos-Added-as-CNA</link>
+      <description>Bareos Added as CVE Numbering Authority (CNA)newsDecember 8, 2026Bareos GmbH &amp; Co. KGis now aCVE Numbering Authority (CNA)for vulnerabilities in Bareos and its associated imported dependencies listed onhttps://github.com/bareos/bareos/security/policythat are not covered by another CNA’s scope.</description>
+    </item>
+    <item>
+      <title>Mesalvo Added as CVE Numbering Authority (CNA)</title>
+      <link>https://www.cve.org/Media/News/item/news/2026/12/08/Mesalvo-Added-as-CNA</link>
+      <description>Mesalvo Added as CVE Numbering Authority (CNA)newsDecember 8, 2026Mesalvois now aCVE Numbering Authority (CNA)for all products and cloud and software services of Mesalvo and its subsidiaries including end-of-life/end-of-service products.</description>
+    </item>
+    <item>
+      <title>Cyberwatch Added as CVE Numbering Authority (CNA)</title>
+      <link>https://www.cve.org/Media/News/item/news/2026/12/08/Cyberwatch-Added-as-CNA</link>
+      <description>Cyberwatch Added as CVE Numbering Authority (CNA)newsDecember 8, 2026Cyberwatch SASis now aCVE Numbering Authority (CNA)for all Cyberwatch products, including end-of-life products, and vulnerabilities discovered by Cyberwatch, if the product is not in another CNA’s scope.</description>
+    </item>
+    <item>
+      <title>RasterSec Added as CVE Numbering Authority (CNA)</title>
+      <link>https://www.cve.org/Media/News/item/news/2026/12/08/RasterSec-Added-as-CNA</link>
+      <description>RasterSec Added as CVE Numbering Authority (CNA)newsDecember 8, 2026RasterSecis now aCVE Numbering Authority (CNA)for all RasterSec products, as well as vulnerabilities in third-party software discovered by RasterSec that are not in another CNA’s scope.</description>
+    </item>
+    <item>
+      <title>Satel Added as CVE Numbering Authority (CNA)</title>
+      <link>https://www.cve.org/Media/News/item/news/2026/12/08/Satel-Added-as-CNA</link>
+      <description>Satel Added as CVE Numbering Authority (CNA)newsDecember 8, 2026Satel Sp. z o.o.is now aCVE Numbering Authority (CNA)for all products developed, manufactured, or maintained by SATEL sp. z o.o., including hardware, firmware, software, and associated applications.</description>
     </item>
   </channel>
 </rss>

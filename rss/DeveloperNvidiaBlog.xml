@@ -6,52 +6,7 @@
     <description>Latest posts from https://developer.nvidia.com/zh-cn/blog/recent-posts/. follow.is: feedId:91497053095844864+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 10:58:22 +0000</lastBuildDate>
-    <item>
-      <title>对 NVIDIA Nemotron 进行后训练，提高科学领域的准确性</title>
-      <link>https://developer.nvidia.cn/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/</link>
-      <description>2026年 11月 16日对 NVIDIA Nemotron 进行后训练，提高科学领域的准确性代理式 AI 正在重塑科学研究和创新。研究人员使用自然语言传达复杂的科学假设，让自主智能体能够独立规划任务、执行模拟、评估结果，5 MIN READ</description>
-    </item>
-    <item>
-      <title>NVIDIA Vera Rubin NVL72 在 MLPerf Endpoints v1.0 上实现领先的代理式推理性能</title>
-      <link>https://developer.nvidia.cn/blog/nvidia-vera-rubin-nvl72-leads-agentic-inference-performance-on-mlperf-endpoints-v1-0/</link>
-      <description>2026年 11月 16日NVIDIA Vera Rubin NVL72 在 MLPerf Endpoints v1.0 上实现领先的代理式推理性能代理式工作负载对推理系统的要求越来越高。AI 智能体轮流传输不断增长的对话记录，并生成推理、工具调用和响应的组合。3 MIN READ</description>
-    </item>
-    <item>
-      <title>NVIDIA Vera Rubin NVL72 在 MLPerf Training v6.1 中实现高达 2 倍的 Blackwell Ultra 性能</title>
-      <link>https://developer.nvidia.cn/blog/nvidia-vera-rubin-nvl72-achieves-up-to-2x-blackwell-ultra-performance-in-mlperf-training-v6-1/</link>
-      <description>2026年 11月 16日NVIDIA Vera Rubin NVL72 在 MLPerf Training v6.1 中实现高达 2 倍的 Blackwell Ultra 性能随着 AI 智能体处理日益复杂的工作流程，缩短训练时间对于快速迭代模型及其驱动的智能体至关重要。MLPerf Training v6.1…4 MIN READ</description>
-    </item>
-    <item>
-      <title>使用 NVIDIA cuPotential 通过准确、灵活的基元加速分子动力学模拟</title>
-      <link>https://developer.nvidia.cn/blog/accelerate-molecular-dynamics-simulations-with-accurate-flexible-primitives-using-nvidia-cupotential/</link>
-      <description>2026年 11月 16日使用 NVIDIA cuPotential 通过准确、灵活的基元加速分子动力学模拟分子动力学 (MD) 是物理学、化学、生物学和材料科学领域不可或缺的工具。由于 MD 代码的算术结构，尤其是对许多原子对相互作用的并行评估，4 MIN READ</description>
-    </item>
-    <item>
-      <title>把“人造太阳”搬上 GPU：用 CUDA C++ 加速聚变等离子体的回旋动理学模拟</title>
-      <link>https://developer.nvidia.cn/blog/accelerating-fusion-plasma-gyrokinetic-simulations/</link>
-      <description>2026年 11月 17日把“人造太阳”搬上 GPU：用 CUDA C++ 加速聚变等离子体的回旋动理学模拟聚变堆里的 α 粒子既负责加热等离子体，又可能激发不稳定性，把自己“踢”出去。为了预测这一过程，4 MIN READ</description>
-    </item>
-    <item>
-      <title>使用 Slurm HRES 插件将 QPU 集成到超级计算中心</title>
-      <link>https://developer.nvidia.cn/blog/integrating-qpus-into-supercomputing-centers-using-slurm-hres-plugins/</link>
-      <description>2026年 11月 17日使用 Slurm HRES 插件将 QPU 集成到超级计算中心世界各地的超级计算中心都在集成量子处理器。北美、欧洲和亚洲的国家项目正在推动量子处理器 (QPU) 与高性能计算 (HPC) 系统的安装。3 MIN READ</description>
-    </item>
-    <item>
-      <title>共同设计稀疏注意力以实现高效的长上下文推理</title>
-      <link>https://developer.nvidia.cn/blog/co-designing-sparse-attention-for-efficient-long-context-inference/</link>
-      <description>2026年 11月 17日共同设计稀疏注意力以实现高效的长上下文推理代理式工作负载、长文档和大型代码库正在将上下文长度从数万个 token 推向数十万个 token。在这些长度下，6 MIN READ</description>
-    </item>
-    <item>
-      <title>在 DGX Spark 上使用 NVIDIA cuVS 扩展 OpenViking 的智能体记忆检索能力</title>
-      <link>https://developer.nvidia.cn/blog/scale-openviking-agent-memory-search-with-nvidia-cuvs-on-dgx-spark/</link>
-      <description>2026年 11月 18日在 DGX Spark 上使用 NVIDIA cuVS 扩展 OpenViking 的智能体记忆检索能力假设你让一个项目助手找出上个月做过的一项部署决策。答案可能藏在历史对话、发布说明或项目文档中。助手不仅要找到相关上下文，3 MIN READ</description>
-    </item>
-    <item>
-      <title>利用 K-Point 批处理和混合精度解决平面波 DFT 中的 GPU 瓶颈</title>
-      <link>https://developer.nvidia.cn/blog/tackling-gpu-bottlenecks-in-plane-wave-dft-with-k-point-batching-and-mixed-precision/</link>
-      <description>2026年 11月 18日利用 K-Point 批处理和混合精度解决平面波 DFT 中的 GPU 瓶颈训练新一代机器学习原子间相互作用势 (MLIP) 需要真值：对不同结构和化学中的能量、力和应力进行数千万到数亿的密度泛函理论 (DFT)…5 MIN READ</description>
-    </item>
+    <lastBuildDate>Thu, 10 Dec 2026 14:11:36 +0000</lastBuildDate>
     <item>
       <title>在 NVIDIA Cosmos 中使用两个提示词构建可供训练的物理 AI 数据集</title>
       <link>https://developer.nvidia.cn/blog/build-training-ready-physical-ai-datasets-with-two-prompts-in-nvidia-cosmos/</link>
@@ -73,9 +28,49 @@
       <description>2026年 11月 19日借助 NVIDIA Dynamo 减少强化学习中的部署瓶颈强化学习 (RL) 使用奖励来训练模型来解决问题并更成功地完成任务。 推理推动了这一过程。工作者生成的数据发布：模型输出、2 MIN READ</description>
     </item>
     <item>
+      <title>NVIDIA Aerial Sense：在蜂窝网络中实现高保真传感</title>
+      <link>https://developer.nvidia.cn/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/</link>
+      <description>2026年 12月 1日NVIDIA Aerial Sense：在蜂窝网络中实现高保真传感蜂窝网络不断与设备交换无线电信号。这些信号还会反射车辆、建筑物和移动的物体。集成传感和通信 (ISAC) 是一种无线技术，3 MIN READ</description>
+    </item>
+    <item>
+      <title>借助 NVIDIA 参考架构扩展代理式工作负载的数据处理</title>
+      <link>https://developer.nvidia.cn/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/</link>
+      <description>2026年 12月 1日借助 NVIDIA 参考架构扩展代理式工作负载的数据处理要完成有用的工作， AI 智能体需要访问公司知识和相应工具。分布在企业应用、数据库和数据湖中的专有数据增强了这两种功能，2 MIN READ</description>
+    </item>
+    <item>
+      <title>NVIDIA 空间计算平台扩展 Orbit 计算并加速地理空间智能体</title>
+      <link>https://developer.nvidia.cn/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/</link>
+      <description>2026年 12月 1日NVIDIA 空间计算平台扩展 Orbit 计算并加速地理空间智能体根据麦肯锡公司的数据，到 2035 年，全球空间经济预计将达到 1.8 万亿美元。随着基于空间的应用和服务的扩展，4 MIN READ</description>
+    </item>
+    <item>
+      <title>借助 NVIDIA Groq 3 LPX 降低智能体安全的决策模型延迟</title>
+      <link>https://developer.nvidia.cn/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/</link>
+      <description>2026年 12月 1日借助 NVIDIA Groq 3 LPX 降低智能体安全的决策模型延迟代理式 AI 现在正在跨业务职能部门开展实际工作，从编码改变软件工程的智能体，到进行深入研究、构建电子表格和起草文件的智能体。3 MIN READ</description>
+    </item>
+    <item>
+      <title>在 NVIDIA Groq 3 LPX 上运行低延迟量子工作负载</title>
+      <link>https://developer.nvidia.cn/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/</link>
+      <description>2026年 12月 2日在 NVIDIA Groq 3 LPX 上运行低延迟量子工作负载NVIDIA Groq 3 LPX 中的语言处理单元 (LPU) 专为低延迟 AI 推理而设计，提供了一种新的量子纠错解码方法。3 MIN READ</description>
+    </item>
+    <item>
+      <title>使用 CodonFM 5B 提升蛋白质表达并预测变体效应</title>
+      <link>https://developer.nvidia.cn/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/</link>
+      <description>2026年 12月 2日使用 CodonFM 5B 提升蛋白质表达并预测变体效应不同的 RNA 序列可以编码相同的蛋白质，但产生的数量不同，这使得序列选择成为 RNA 治疗设计的主要挑战。3 MIN READ</description>
+    </item>
+    <item>
       <title>从全程占用到按需分配：CAPE 的 GPU 调度设计</title>
       <link>https://developer.nvidia.cn/blog/cape-gpu-scheduling-from-exclusive-reservation-to-on-demand-allocation/</link>
       <description>2026年 12月 3日从全程占用到按需分配：CAPE 的 GPU 调度设计开发 GPU kernel 时，Agent 要反复读代码、编译和分析结果。在这些步骤里，只有一部分命令需要用到 GPU。4 MIN READ</description>
+    </item>
+    <item>
+      <title>借助 NVIDIA Alpamayo 实现基于推理的机器人导航</title>
+      <link>https://developer.nvidia.cn/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/</link>
+      <description>2026年 12月 3日借助 NVIDIA Alpamayo 实现基于推理的机器人导航随着机器人在复杂环境中承担更多样的任务，推理模型在使用任务意图和场景上下文指导其移动性方面变得越来越重要。4 MIN READ</description>
+    </item>
+    <item>
+      <title>如何在硬件交付之前验证 AI 工厂软件堆栈</title>
+      <link>https://developer.nvidia.cn/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/</link>
+      <description>2026年 12月 3日如何在硬件交付之前验证 AI 工厂软件堆栈使用 NVIDIA Mokka 在不使用 GPU 硬件的情况下测试 GPU 堆栈，然后在 NVIDIA DSX Air 模拟平台上运行。3 MIN READ</description>
     </item>
     <item>
       <title>使用 NVIDIA CUDA Tile 在一个内核中结合使用平铺代码和 SIMT 库调用</title>
@@ -86,6 +81,11 @@
       <title>借助 NVIDIA Tensor Flop 利用率大规模测量 GPU 计算效率</title>
       <link>https://developer.nvidia.cn/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/</link>
       <description>2026年 12月 4日借助 NVIDIA Tensor Flop 利用率大规模测量 GPU 计算效率在 LLM 训练中，模型 FLOPS 利用率 (MFU) 和硬件 FLOPS 利用率 (HFU) 是衡量 ML 训练效率的关键指标。4 MIN READ</description>
+    </item>
+    <item>
+      <title>镜头对准聚变装置内部，究竟会看到什么？</title>
+      <link>https://developer.nvidia.cn/blog/what-a-camera-sees-inside-a-fusion-reactor/</link>
+      <description>2026年 12月 10日镜头对准聚变装置内部，究竟会看到什么？想象定格一次聚变装置内的等离子体放电瞬间。透过观察窗，你在相机画面里看到一处亮斑。镜头的位置和朝向都没变，只把观测波段换一换，5 MIN READ</description>
     </item>
   </channel>
 </rss>

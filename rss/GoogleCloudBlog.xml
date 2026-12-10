@@ -6,22 +6,7 @@
     <description>Latest posts from https://cloud.google.com/blog. follow.is: feedId:91496300592943104+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 10:58:10 +0000</lastBuildDate>
-    <item>
-      <title>Flattening PostgreSQL vector index memory with AlloyDB ScaNN</title>
-      <link>https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression</link>
-      <description>DatabasesFlattening PostgreSQL vector index memory with AlloyDB ScaNNBy Yunchao Hou • 5-minute read</description>
-    </item>
-    <item>
-      <title>Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less</title>
-      <link>https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes</link>
-      <description>Containers &amp; KubernetesAnnouncing GKE self-service scaling to 5,000 nodes, in five minutes or lessBy Bo Fu • 4-minute read</description>
-    </item>
-    <item>
-      <title>How state health agencies can tackle complex workflows with Gemini</title>
-      <link>https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini</link>
-      <description>Public SectorHow state health agencies can tackle complex workflows with GeminiBy Gabby Burke • 4-minute read</description>
-    </item>
+    <lastBuildDate>Thu, 10 Dec 2026 14:11:24 +0000</lastBuildDate>
     <item>
       <title>What’s new with Google Data Cloud</title>
       <link>https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud</link>
@@ -43,9 +28,14 @@
       <description>Inside Google CloudWhat’s new with Google CloudBy Google Cloud Content &amp; Editorial  • 54-minute read</description>
     </item>
     <item>
-      <title>Automating CI/CD and AgentOps for BigQuery data agents</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents</link>
-      <description>Data AnalyticsAutomating CI/CD and AgentOps for BigQuery data agentsBy Kash Arcot • 5-minute read</description>
+      <title>How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud</title>
+      <link>https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud</link>
+      <description>AI &amp; Machine LearningHow enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google CloudBy Reah Miyara • 6-minute read</description>
+    </item>
+    <item>
+      <title>How Airwallex ships real-time AI with Zipline and Bigtable</title>
+      <link>https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable</link>
+      <description>DatabasesHow Airwallex ships real-time AI with Zipline and BigtableBy Yusup Aixirefu • 6-minute read</description>
     </item>
     <item>
       <title>Building Twist, a multimodal content understanding platform</title>
@@ -53,9 +43,19 @@
       <description>Media &amp; EntertainmentBuilding Twist, a multimodal content understanding platformBy Lion Schulz, Ph.D. • 9-minute read</description>
     </item>
     <item>
-      <title>How Airwallex ships real-time AI with Zipline and Bigtable</title>
-      <link>https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable</link>
-      <description>DatabasesHow Airwallex ships real-time AI with Zipline and BigtableBy Yusup Aixirefu • 6-minute read</description>
+      <title>One year of Gemini on GenAI.mil</title>
+      <link>https://cloud.google.com/blog/topics/public-sector/one-year-of-gemini-on-genaimil</link>
+      <description>Public SectorOne year of Gemini on GenAI.milBy Jim Kelly • 4-minute read</description>
+    </item>
+    <item>
+      <title>Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake</link>
+      <description>Data AnalyticsSynchronizing Data between Delta Lake and Borderless Lakehouse using Cloud DataflowBy Chamikara Jayalath • 5-minute read</description>
+    </item>
+    <item>
+      <title>Decision models in ADK</title>
+      <link>https://cloud.google.com/blog/topics/developers-practitioners/decision-models-in-adk</link>
+      <description>Developers &amp; PractitionersDecision models in ADKBy Yuhan Gao • 9-minute read</description>
     </item>
   </channel>
 </rss>

@@ -6,37 +6,7 @@
     <description>Latest posts from https://cloud.google.com/blog. follow.is: feedId:91496300592943104+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 14:11:24 +0000</lastBuildDate>
-    <item>
-      <title>What’s new with Google Data Cloud</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud</link>
-      <description>Data AnalyticsWhat’s new with Google Data CloudBy The Google Cloud Data Analytics, BI, and Database teams  • 36-minute read</description>
-    </item>
-    <item>
-      <title>Modernizing cross-border payment settlement with Google Cloud Universal Ledger</title>
-      <link>https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger</link>
-      <description>Financial ServicesModernizing cross-border payment settlement with Google Cloud Universal LedgerBy Mona Al-Sayed • 7-minute read</description>
-    </item>
-    <item>
-      <title>A guide to improve your brand safety</title>
-      <link>https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks</link>
-      <description>Google Cloud ConsultingA guide to improve your brand safetyBy Casey Justus • 6-minute read</description>
-    </item>
-    <item>
-      <title>What’s new with Google Cloud</title>
-      <link>https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud</link>
-      <description>Inside Google CloudWhat’s new with Google CloudBy Google Cloud Content &amp; Editorial  • 54-minute read</description>
-    </item>
-    <item>
-      <title>How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud</title>
-      <link>https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud</link>
-      <description>AI &amp; Machine LearningHow enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google CloudBy Reah Miyara • 6-minute read</description>
-    </item>
-    <item>
-      <title>How Airwallex ships real-time AI with Zipline and Bigtable</title>
-      <link>https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable</link>
-      <description>DatabasesHow Airwallex ships real-time AI with Zipline and BigtableBy Yusup Aixirefu • 6-minute read</description>
-    </item>
+    <lastBuildDate>Fri, 11 Dec 2026 14:47:11 +0000</lastBuildDate>
     <item>
       <title>Building Twist, a multimodal content understanding platform</title>
       <link>https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale</link>
@@ -56,6 +26,36 @@
       <title>Decision models in ADK</title>
       <link>https://cloud.google.com/blog/topics/developers-practitioners/decision-models-in-adk</link>
       <description>Developers &amp; PractitionersDecision models in ADKBy Yuhan Gao • 9-minute read</description>
+    </item>
+    <item>
+      <title>From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework</title>
+      <link>https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework</link>
+      <description>Threat IntelligenceFrom Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only FrameworkBy Google Threat Intelligence Group  • 54-minute read</description>
+    </item>
+    <item>
+      <title>How to make your agentic workloads in BigQuery cost-effective with fluid scaling</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/bigquery-fluid-scaling</link>
+      <description>Data AnalyticsHow to make your agentic workloads in BigQuery cost-effective with fluid scalingBy Vinay Balasubramaniam • 5-minute read</description>
+    </item>
+    <item>
+      <title>Dataflow in 2026: Scaling AI inference, resilient streaming, and open lakehouse workloads</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/dataflow-in-2026-new-ai-streaming-compute-and-lakehouse-tools</link>
+      <description>Data AnalyticsDataflow in 2026: Scaling AI inference, resilient streaming, and open lakehouse workloadsBy Efesa Origbo • 6-minute read</description>
+    </item>
+    <item>
+      <title>Build and query Looker from Antigravity</title>
+      <link>https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin</link>
+      <description>Business IntelligenceBuild and query Looker from AntigravityBy Mike DeAngelo • 6-minute read</description>
+    </item>
+    <item>
+      <title>Securing the agentic era against complex threats</title>
+      <link>https://cloud.google.com/blog/topics/public-sector/securing-the-agentic-era-against-complex-threats</link>
+      <description>Public SectorSecuring the agentic era against complex threatsBy Ron Bushar • 3-minute read</description>
+    </item>
+    <item>
+      <title>What’s new with Google Data Cloud</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud</link>
+      <description>Data AnalyticsWhat’s new with Google Data CloudBy The Google Cloud Data Analytics, BI, and Database teams  • 37-minute read</description>
     </item>
   </channel>
 </rss>

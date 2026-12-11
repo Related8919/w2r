@@ -12,7 +12,7 @@
 	<atom:link href="https://www.microsoft.com/en-us/research/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.microsoft.com/en-us/research/</link>
 	<description></description>
-	<lastBuildDate>Tue, 01 Dec 2026 15:59:40 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 11 Dec 2026 02:00:24 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,1027 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 	<item>
+		<title>Research Shaping the Future of AI: Microsoft at NeurIPS 2026</title>
+		<link>https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/</link>
+		
+		<dc:creator><![CDATA[Microsoft Research Team]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 02:00:19 +0000</pubDate>
+				<category><![CDATA[Research Blog]]></category>
+		<guid isPermaLink="false">https://www.microsoft.com/en-us/research/?p=1196254</guid>
+
+					<description><![CDATA[<p>Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. </p>
+<p>Microsoft's AI is at work across businesses, governments, and communities around the world. Research is happening across the company on nearly every area of AI, where new ideas have a real path to reaching billions of people. This year at NeurIPS, Microsoft researchers and their collaborators are sharing work spanning frontier AI capabilities, foundational research, efficiency, and real-world impact. </p>
+<p>Explore seven Microsoft papers selected for oral presentation.</p>
+<p>The post <a href="https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/">Research Shaping the Future of AI: Microsoft at NeurIPS 2026</a> appeared first on <a href="https://www.microsoft.com/en-us/research">Microsoft Research</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<div style="height:20px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h4 id="at-neurips-2026-research-from-across-microsoft-explores-some-of-ai-s-most-consequential-questions-from-how-intelligent-systems-perceive-and-reason-to-how-their-performance-can-be-evaluated-reliably-spanning-foundational-discoveries-and-practical-advances-the-work-points-toward-ai-that-is-more-capable-efficient-and-trustworthy-while-illuminating-the-challenges-that-remain" class="wp-block-heading has-dark-gray-color has-text-color has-link-color wp-elements-1">At NeurIPS 2026, research from across Microsoft explores some of AI&#8217;s most consequential questions, from how intelligent systems perceive and reason to how their performance can be evaluated reliably. Spanning foundational discoveries and practical advances, the work points toward AI that is more capable, efficient, and trustworthy, while illuminating the challenges that remain.</h4>
+
+
+
+<div style="height:20px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<p class="wp-block-paragraph">Microsoft&#8217;s ambition is to advance AI that can transform how people work, how businesses operate, and how governments serve their communities. With Microsoft services and products reaching billions of people worldwide, the company has an opportunity to bring advances in AI research to extraordinary scale, along with a responsibility to help make AI more capable, reliable, efficient, and trustworthy. </p>
+
+
+
+<p class="wp-block-paragraph">Research across Microsoft supports that ambition, bringing together scientists and engineers working on nearly every aspect of AI, from foundational questions about learning and reasoning to practical advances in intelligent systems. At the Conference on Neural Information Processing Systems (NeurIPS) 2026, Microsoft researchers and their collaborators have 175 accepted papers, including seven selected for oral presentation. Together, these contributions reflect the breadth of questions being pursued and the many approaches needed to advance the field. </p>
+
+
+
+<p class="wp-block-paragraph">For researchers, Microsoft offers the freedom to pursue ambitious ideas alongside interdisciplinary colleagues, backed by the infrastructure, products, and platforms to bring discoveries into practical use. That combination creates opportunities for inventions to move beyond the research setting and potentially reach billions of people around the world. </p>
+
+
+
+<p class="wp-block-paragraph">Below, we highlight the seven papers selected for oral presentation and what each one makes possible. You can explore every accepted paper, along with sessions and events, on the <a href="https://www.microsoft.com/en-us/research/?post_type=msr-event&p=1191245&msr-tab=publications&_ppp=21dfc2eae1&preview=1">Microsoft at NeurIPS 2026</a> page. </p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<figure class="wp-block-image size-full"><img fetchpriority="high" decoding="async" width="1200" height="200" src="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-1200x200-1_UPDATED_FIG1.jpg" alt="Stylized illustration of a neural network icon displayed in white on a teal gradient square. The square is centered against a soft green and blue background featuring faint interconnected nodes and lines, symbolizing artificial intelligence, machine learning, and connected research systems." class="wp-image-1197077" srcset="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-1200x200-1_UPDATED_FIG1.jpg 1200w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-1200x200-1_UPDATED_FIG1-300x50.jpg 300w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-1200x200-1_UPDATED_FIG1-1024x171.jpg 1024w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-1200x200-1_UPDATED_FIG1-768x128.jpg 768w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-1200x200-1_UPDATED_FIG1-240x40.jpg 240w" sizes="(max-width: 1200px) 100vw, 1200px" /></figure>
+
+
+
+<p class="wp-block-paragraph">Advancing AI sometimes requires questioning familiar assumptions, whether by enabling intelligent systems to navigate unfamiliar environments or helping models reason more precisely about visual information. </p>
+
+
+
+<div class="annotations " data-bi-aN="citation">
+	<article class="annotations__list card depth-16 bg-body p-4 ">
+		<div class="annotations__list-item">
+						<span class="annotations__type d-block text-uppercase font-weight-semibold text-neutral-300 small">NeurIPS accepted Oral</span>
+			<a href="https://www.microsoft.com/en-us/research/publication/language-conditioned-world-modeling-for-visual-navigation/" data-bi-cN="Language-Conditioned World Modeling for Visual Navigation" data-external-link="false" data-bi-aN="citation" data-bi-type="annotated-link" class="annotations__link font-weight-semibold text-decoration-none"><span>Language-Conditioned World Modeling for Visual Navigation</span>&nbsp;<span class="glyph-in-link glyph-append glyph-append-chevron-right" aria-hidden="true"></span></a>							<p class="annotations__caption text-neutral-400 mt-2"><em>Yifei Dong, Fengyi Wu, Yilong Dai, Lingdong Kong, Guangyu Chen, Yetong Sha, Qiyu Hu, Feng Liu, Siyu Huang, Qi Dai, Zhi-Qi Cheng</em></p>
+					</div>
+	</article>
+</div>
+
+
+
+<p class="wp-block-paragraph">People can follow an instruction like &#8220;go down the hall and stop at the second door&#8221; because they can picture the route before they take it. Giving AI agents that same ability is a central challenge for embodied AI, where systems must act in physical or simulated spaces.</p>
+
+
+
+<p class="wp-block-paragraph">This paper asks an agent to follow a written instruction using only a single view of its surroundings, with no image of the destination to guide it. The researchers built a benchmark of 39,016 navigation trajectories paired with 117,048 human-verified instructions, then tested two approaches. In one, the agent imagines future views and learns to act entirely within that imagined space. In the other, a single model predicts both what the agent will see and what it should do next.</p>
+
+
+
+<p class="wp-block-paragraph">The two approaches revealed complementary strengths: imagining future views produced more coherent paths, while the unified model adapted better to unfamiliar environments. The findings offer a way to study how language, visual prediction, and decision-making work together, an important step toward AI agents that can navigate unfamiliar surroundings without being shown their destination.</p>
+
+
+
+<div style="height:20px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<div class="annotations " data-bi-aN="citation">
+	<article class="annotations__list card depth-16 bg-body p-4 ">
+		<div class="annotations__list-item">
+						<span class="annotations__type d-block text-uppercase font-weight-semibold text-neutral-300 small">NeurIPS accepted Oral</span>
+			<a href="https://www.microsoft.com/en-us/research/publication/thinking-with-images-as-continuous-actions-numerical-visual-chain-of-thought/" data-bi-cN="Thinking with Images as Continuous Policy: Numerical Visual Chain-of-Thought" data-external-link="false" data-bi-aN="citation" data-bi-type="annotated-link" class="annotations__link font-weight-semibold text-decoration-none"><span>Thinking with Images as Continuous Policy: Numerical Visual Chain-of-Thought</span>&nbsp;<span class="glyph-in-link glyph-append glyph-append-chevron-right" aria-hidden="true"></span></a>							<p class="annotations__caption text-neutral-400 mt-2"><em>Kesen Zhao, Beier Zhu, Junbao Zhou, Xingyu Zhu, Zhongqi Yue, Hanwang Zhang</em></p>
+					</div>
+	</article>
+</div>
+
+
+
+<p class="wp-block-paragraph">Ask someone what they see in a photograph, and they will point. AI models that reason about images have no such gesture. To refer to part of an image, they must translate its location into words or pick from a coarse grid of fixed patches. Both methods blur the details that matter. The grid approach often requires rebuilding parts of the model as well.</p>
+
+
+
+<p class="wp-block-paragraph">This work lets models reason about images using continuous numerical coordinates, so each step of their reasoning can mark the precise region it depends on. The change requires only minimal modification to the model and works with both standard fine-tuning and reinforcement learning.</p>
+
+
+
+<p class="wp-block-paragraph">Across three benchmarks and comparisons with 11 established methods, the approach improved both the precision with which models located objects and their answer accuracy, while also speeding up training. By allowing models to ground their reasoning in specific regions of an image, the work addresses a fundamental challenge in visual AI: connecting what a model concludes to the evidence it actually sees.</p>
+
+
+<ul class="accordion mb-0 pl-0" id="moray-accordion-1">
+			<li class="m-0">
+			<div class="accordion-header">
+				<button class="btn btn-collapse m-0" data-mount="collapse" data-target="#moray-accordion-1-0" aria-expanded="false" aria-controls="moray-accordion-1-0">
+					View all accepted papers under this theme:				</button>
+			</div>
+			<div class="collapse" id="moray-accordion-1-0">
+				<div class="accordion-body">
+					
+<ul class="wp-block-list">
+<li><a href="https://www.microsoft.com/en-us/research/publication/a-process-level-evaluation-of-llm-discovery-agents/">A Process-Level Evaluation of LLM Discovery Agents</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/agent2-rl-bench-can-llm-agents-engineer-agentic-rl-post-training/">Agent^2 RL-Bench: Can LLM Agents Engineer Agentic RL Post-Training?</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/agentlens-revealing-the-lucky-pass-problem-in-swe-agent-evaluation/">AgentLens: Revealing The Lucky Pass Problem in SWE-Agent Evaluation</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/ai-agents-push-humans-out-of-the-loop/">AI Agents Push Humans Out of the Loop</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/autosaddler-automatic-harness-optimization-with-durable-updates-from-agent-execution-traces-2/">AutoSaddler: Automatic Harness Optimization with Durable Updates from Agent Execution Traces</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/beyond-right-and-wrong-evaluating-second-order-social-reasoning-in-large-language-models/">Beyond Right and Wrong: Evaluating Second-order Social Reasoning in Large Language Models</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/bigger-isnt-better-why-the-indiscriminate-scaling-of-foundation-models-cant-solve-biology/">Bigger Isn&#8217;t Better: Why the Indiscriminate Scaling of Foundation Models Can&#8217;t Solve Biology</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/bridging-the-gap-between-latent-and-explicit-reasoning-with-looped-transformers/">Bridging the Gap Between Latent and Explicit Reasoning with Looped Transformers</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/cairn-cross-room-3d-scene-understanding-with-topology-aware-large-multimodal-models/">CAIRN: Cross-Room 3D Scene Understanding with Topology-Aware Large Multimodal Models</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/cmi-trans-cross-modal-inconsistency-aware-transport-for-hsi-lidar-classification/">CMI-Trans: Cross Modal Inconsistency-aware Transport for HSI-LiDAR Classification</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/csbench-a-comprehensive-benchmark-for-evaluating-project-level-system-construction-in-computer-science/">CSBench: A Comprehensive Benchmark for Evaluating Project-Level System Construction in Computer Science</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/diffusion-models-without-classifier-free-guidance/">Diffusion Models without Classifier-free Guidance</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/docatlas-long-document-understanding-as-mutable-state-interaction/">DocAtlas: Long-Document Understanding as Mutable-State Interaction</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/dpiagent-divide-protocol-isolate-for-agentic-reproduction-test-generation/">DPIAgent: Divide, Protocol, Isolate for Agentic Reproduction Test Generation</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/drugsage-self-evolving-agent-experience-for-efficient-state-of-the-art-drug-discovery/">DrugSAGE: Self-evolving Agent Experience for Efficient State-of-the-Art Drug Discovery</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/echo-terminal-agents-learn-world-models-for-free/">ECHO: Terminal Agents Learn World Models for Free</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/enhancing-gaze-reasoning-in-vision-foundation-models-for-gaze-following/">Enhancing Gaze Reasoning in Vision Foundation Models for Gaze Following</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/moge-3-fine-detail-monocular-geometry-estimation-with-self-guided-sparse-volumetric-refinement/">MoGe-3: Fine-Detail Monocular Geometry Estimation with Self-Guided Sparse Volumetric Refinement</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/frontieror-benchmarking-llms-capacity-for-efficient-algorithm-design-in-large-scale-optimization/">FrontierOR: Benchmarking LLMs’ Capacity for Efficient Algorithm Design in Large-Scale Optimization</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/genz-hybrid-statistical-foundational-models-for-knowledge-discovery-from-real-valued-multidimensional-targets/">GenZ: Hybrid statistical-foundational models for knowledge discovery from real-valued multidimensional targets</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/harbor-adapters-and-harbor-mix-infrastructure-and-a-curated-meta-dataset-for-large-scale-agentic-evaluation/">Harbor Adapters and Harbor-Mix: Infrastructure and a Curated Meta-Dataset for Large-Scale Agentic Evaluation</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/imagine3d-llm-teaching-mllms-to-imagine-3d-scenes-before-answering/">Imagine3D-LLM: Teaching MLLMs to Imagine 3D Scenes Before Answering</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/interpreting-neural-combinatorial-optimization-via-evolving-programmatic-bottlenecks/">Interpreting Neural Combinatorial Optimization via Evolving Programmatic Bottlenecks</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/language-conditioned-world-modeling-for-visual-navigation/">Language-Conditioned World Modeling for Visual Navigation</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/lensvlm-selective-context-expansion-for-compressed-visual-representation-of-text/">LensVLM: Selective Context Expansion for Compressed Visual Representation of Text</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/measuring-and-mitigating-the-distributional-gap-between-real-and-simulated-user-behaviors/">Measuring and Mitigating the Distributional Gap Between Real and Simulated User Behaviors</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/morphohelm-a-comprehensive-benchmark-for-evaluating-representations-for-microscopy-based-morphology-assays/">MorphoHELM: A Comprehensive Benchmark for Evaluating Representations for Microscopy-Based Morphology Assays</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/mosaic-scaling-long-horizon-language-agents-via-multi-scale-adaptive-inference-control/">MOSAIC: Scaling Long-Horizon Language Agents via Multi-Scale Adaptive Inference Control</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/multi-turn-rl-makes-small-language-model-competitive-for-optimization-modeling/">Multi-Turn RL Makes Small Language Model Competitive for Optimization Modeling</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/openwebrl-demystifying-online-multi-turn-reinforcement-learning-for-visual-web-agents/">OpenWebRL: Demystifying Online Multi-turn Reinforcement Learning for Visual Web Agents</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/predictive-4d-generation-with-latent-state-machines/">Predictive 4D Generation with Latent State Machines</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/r-grec-relation-guided-generative-recommendation-via-collaborative-graph-supervision/">R-GRec: Relation-Guided Generative Recommendation via Collaborative Graph Supervision</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/reinforcement-world-model-learning-for-llm-based-agents/">Reinforcement World Model Learning for LLM-based Agents</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/repolaunch-automating-build-and-management-of-code-repositories-across-languages-and-platforms/">RepoLaunch: Automating Build and Management of Code Repositories across Languages and Platforms</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/rethinking-reward-models-for-multi-domain-test-time-scaling/">Rethinking Reward Models for Multi-Domain Test-Time Scaling</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/rl-excursions-during-pre-training-how-early-is-too-early-for-on-policy-learning/">RL Excursions during Pre-training: How early is too early for on-policy learning?</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/routingbench-can-agentic-routing-analysis-scale-to-production-datacenter-networks/">RoutingBench: Can Agentic Routing Analysis Scale to Production Datacenter Networks?</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/stableavatar-ultra-long-audio-driven-avatar-video-generation/">StableAvatar: Ultra-Long Audio-Driven Avatar Video Generation</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/the-era-of-agentic-organization-learning-to-organize-with-language-models/">The Era of Agentic Organization: Learning to Organize with Language Models</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/the-invisible-hand-of-physics-when-video-diffusion-models-know-more-than-they-show/">The Invisible Hand of Physics: When Video Diffusion Models Know More Than They Show</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/the-pokeagent-challenge-competitive-and-long-context-learning-at-scale/">The PokeAgent Challenge: Competitive and Long-Context Learning at Scale</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/the-surprising-effectiveness-of-video-diffusion-models-for-hand-motion-reconstruction/">ViDiHand: The Surprising Effectiveness of Video Diffusion Models for Hand Motion Reconstruction</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/training-free-spatially-grounded-geometric-shape-encoding/">Training-free Spatially Grounded Geometric Shape Encoding</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/truthful-calibration-errors-for-multi-class-prediction/">Truthful Calibration Errors for Multi-Class Prediction</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/wordeval-evaluating-word-native-operation-fidelity-in-document-editing/">WordEval: Evaluating Word-Native Operation Fidelity in Document Editing</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/xl-safetybench-a-country-grounded-cross-cultural-benchmark-for-llm-safety-and-cultural-sensitivity/">XL-SafetyBench: A Country-Grounded Cross-Cultural Benchmark for LLM Safety and Cultural Sensitivity</a></li>
+</ul>
+				</div>
+			</div>
+		</li>
+	</ul>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" width="1200" height="200" src="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-1200x200-2_UPDATED_FIG2.jpg" alt="Green gradient banner featuring a white line icon of an upward-pointing arrow inside a circle, connected to a smaller circle below, symbolizing growth, progress, or advancement. Soft overlapping circular outlines appear in the background." class="wp-image-1197078" srcset="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-1200x200-2_UPDATED_FIG2.jpg 1200w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-1200x200-2_UPDATED_FIG2-300x50.jpg 300w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-1200x200-2_UPDATED_FIG2-1024x171.jpg 1024w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-1200x200-2_UPDATED_FIG2-768x128.jpg 768w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-1200x200-2_UPDATED_FIG2-240x40.jpg 240w" sizes="(max-width: 1200px) 100vw, 1200px" /></figure>
+
+
+
+<p class="wp-block-paragraph">As AI moves into consequential settings such as hiring, research into how evaluation choices affect conclusions about fairness underscores the need for more rigorous assessments. </p>
+
+
+
+<div class="annotations " data-bi-aN="citation">
+	<article class="annotations__list card depth-16 bg-body p-4 ">
+		<div class="annotations__list-item">
+						<span class="annotations__type d-block text-uppercase font-weight-semibold text-neutral-300 small">NeurIPS accepted Oral</span>
+			<a href="https://www.microsoft.com/en-us/research/publication/genai-evaluation-results-are-largely-artifacts-of-evaluation-design-choices-evidence-from-audit-studies-of-resume-screening/" data-bi-cN="GenAI Evaluation Results are Largely Artifacts of Evaluation Design Choices: Evidence from Audit Studies of Resume Screening" data-external-link="false" data-bi-aN="citation" data-bi-type="annotated-link" class="annotations__link font-weight-semibold text-decoration-none"><span>GenAI Evaluation Results are Largely Artifacts of Evaluation Design Choices: Evidence from Audit Studies of Resume Screening</span>&nbsp;<span class="glyph-in-link glyph-append glyph-append-chevron-right" aria-hidden="true"></span></a>							<p class="annotations__caption text-neutral-400 mt-2"><em>Nicole Meister, Hannah Cha, Mohammed Alsobay, Alexandra Chouldechova, Alex Dow, Hanna Wallach, Jennifer Wortman Vaughan, Carlos Guestrin, Tatsunori Hashimoto, Solon Barocas</em></p>
+					</div>
+	</article>
+</div>
+
+
+
+<p class="wp-block-paragraph">Before an AI system is trusted with a consequential task, such as screening job applicants, someone must test whether it treats people fairly. This paper shows how much the results of those tests depend on choices that can seem minor.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">The researchers reviewed 40 studies of gender and racial bias in generative AI-based resume screening. Although the studies asked essentially the same question and relied on the same fundamental method, they reached vastly different conclusions. To understand why, the team ran 762 experiments that swapped the evaluation design choices made in each of these papers, such as the names on a resume or the model being tested. A different choice changed the conclusion between 38% and 81% of the time.</p>
+
+
+
+<p class="wp-block-paragraph">The variation was not entirely random. In some settings, the researchers could predict the outcomes of experiments they had not yet conducted, suggesting that evaluation results follow patterns that more rigorous methods could account for. The findings underscore a critical challenge for AI used in consequential decisions: assessments of fairness must be reliable enough that seemingly minor testing choices do not determine whether a system is judged fair.</p>
+
+
+<ul class="accordion mb-0 pl-0" id="moray-accordion-2">
+			<li class="m-0">
+			<div class="accordion-header">
+				<button class="btn btn-collapse m-0" data-mount="collapse" data-target="#moray-accordion-2-0" aria-expanded="false" aria-controls="moray-accordion-2-0">
+					View all accepted papers under this theme:				</button>
+			</div>
+			<div class="collapse" id="moray-accordion-2-0">
+				<div class="accordion-body">
+					
+<ul class="wp-block-list">
+<li><a href="https://www.microsoft.com/en-us/research/publication/adshot-benchmarking-multimodal-large-language-models-for-video-advertisement-clipping/">AdShot: Benchmarking Multimodal Large Language Models for Video Advertisement Clipping</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/automated-hypothesis-discovery-for-characterizing-annotation-disagreement/">Automated Hypothesis Discovery for Characterizing Annotation Disagreement</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/consumer-search-and-social-learning-in-agentic-markets/">Consumer Search and Social Learning in Agentic Markets</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/cost-efficient-fairness-audit-under-partial-feedback/">Cost Efficient Fairness Audit Under Partial Feedback</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/exploring-advertising-manipulation-in-diffusion-image-generation/">Exploring Advertising Manipulation in Diffusion Image Generation</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/fxbench-evaluating-and-understanding-formula-suggestions-in-spreadsheets/">fxBench: Evaluating and Understanding Formula Suggestions in Spreadsheets</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/groupmembench-benchmarking-llm-agent-memory-in-multi-party-conversations/">GroupMemBench: Benchmarking LLM Agent Memory in Multi-Party Conversations</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/learning-where-and-what-to-restore-for-composite-image-restoration/">Learning Where and What to Restore for Composite Image Restoration</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/medmarks-a-comprehensive-open-source-llm-benchmark-suite-for-medical-tasks/">Medmarks: A Comprehensive Open-Source LLM Benchmark Suite for Medical Tasks</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/population-aligned-persona-generation-for-llm-based-social-simulation/">Population-Aligned Persona Generation for LLM-based Social Simulation</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/progress-aware-distillation-for-mitigating-stagnation-in-small-language-model-agents/">Progress-Aware Distillation for Mitigating Stagnation in Small Language Model Agents</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/reinforcing-vlas-in-task-agnostic-world-models/">Reinforcing VLAs in Task-Agnostic World Models</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/slope-optimistic-potential-landscape-shaping-for-model-based-reinforcement-learning/">SLOPE: Optimistic Potential Landscape Shaping for Model-based Reinforcement Learning</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/statistical-estimation-of-adversarial-risk-in-large-language-models-under-best-of-n-sampling/">Statistical Estimation of Adversarial Risk in Large Language Models under Best-of-N Sampling</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/synthetic-tasks-for-training-autoresearch/">Synthetic Tasks for Training AutoResearch</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/unified-noise-steering-for-efficient-human-guided-vla-adaptation/">UniSteer: Unified Noise Steering for Efficient Human-Guided VLA Adaptation</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/vlmguard-bootstrapping-malicious-prompt-detectors-from-unlabeled-vision-language-prompts-in-the-wild/">VLMGuard: Bootstrapping Malicious Prompt Detectors from Unlabeled Vision-Language Prompts in the Wild</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/working-with-ai-measuring-the-occupational-implications-of-generative-ai/">Working with AI: Measuring the Applicability of Generative AI to Occupations</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/xl-docbench-benchmarking-evidence-grounded-extra-long-document-understanding/">XL-DocBench: Benchmarking Evidence-Grounded Extra-Long Document Understanding</a></li>
+</ul>
+				</div>
+			</div>
+		</li>
+	</ul>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" width="1200" height="200" src="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-1200x200-3_UPDATED_FIG3.jpg" alt="Teal and green gradient banner featuring a white grid-like icon composed of stacked square tiles, symbolizing structured data, computational systems, or machine learning. Soft translucent squares appear in the background." class="wp-image-1197079" srcset="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-1200x200-3_UPDATED_FIG3.jpg 1200w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-1200x200-3_UPDATED_FIG3-300x50.jpg 300w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-1200x200-3_UPDATED_FIG3-1024x171.jpg 1024w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-1200x200-3_UPDATED_FIG3-768x128.jpg 768w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-1200x200-3_UPDATED_FIG3-240x40.jpg 240w" sizes="(max-width: 1200px) 100vw, 1200px" /></figure>
+
+
+
+<p class="wp-block-paragraph">Fundamental research is developing new mathematical and computational approaches that offer stronger guarantees for 3D alignment and better predictions of rare, extreme events from limited data. </p>
+
+
+
+<div class="annotations " data-bi-aN="citation">
+	<article class="annotations__list card depth-16 bg-body p-4 ">
+		<div class="annotations__list-item">
+						<span class="annotations__type d-block text-uppercase font-weight-semibold text-neutral-300 small">NeurIPS accepted Oral</span>
+			<a href="https://www.microsoft.com/en-us/research/publication/certifiably-optimal-robust-angular-synchronization/" data-bi-cN="Certifiably Optimal Robust Angular Synchronization" data-external-link="false" data-bi-aN="citation" data-bi-type="annotated-link" class="annotations__link font-weight-semibold text-decoration-none"><span>Certifiably Optimal Robust Angular Synchronization</span>&nbsp;<span class="glyph-in-link glyph-append glyph-append-chevron-right" aria-hidden="true"></span></a>							<p class="annotations__caption text-neutral-400 mt-2"><em>Daniel Barath, Keisuke Tateno, Marc Pollefeys, Federico Tombari</em></p>
+					</div>
+	</article>
+</div>
+
+
+
+<p class="wp-block-paragraph">Many systems that reconstruct the 3D world must first work out how a set of cameras, scanners, or images are rotated relative to one another. The measurements they rely on are noisy, and some are simply wrong. Existing methods can often find a good answer, but they cannot prove it is the best one.</p>
+
+
+
+<p class="wp-block-paragraph">This paper presents the first algorithm that can certify it has found the globally optimal solution to this alignment problem, even when many measurements are outliers. On every problem the researchers tested, it finished with that proof, typically within a few seconds, and it stayed accurate at outlier rates where other methods failed.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">The method was tested across settings as different as photo-based 3D reconstruction, lidar scans from self-driving datasets, and cryo-electron microscopy, which scientists use to determine the structure of proteins. By making it possible to verify that an alignment is the best achievable solution, even when some measurements are wrong, the method offers a more reliable foundation for reconstructing 3D scenes and interpreting scientific images. </p>
+
+
+
+<p class="wp-block-paragraph">The code is publicly available: <a class="msr-external-link glyph-append glyph-append-open-in-new-tab glyph-append-xsmall" href="https://github.com/danini/optimal-angular-synchronization" target="_blank" rel="noopener noreferrer">https://github.com/danini/optimal-angular-synchronization<span class="sr-only"> (opens in new tab)</span></a></p>
+
+
+
+<div style="height:20px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<div class="annotations " data-bi-aN="citation">
+	<article class="annotations__list card depth-16 bg-body p-4 ">
+		<div class="annotations__list-item">
+						<span class="annotations__type d-block text-uppercase font-weight-semibold text-neutral-300 small">NeurIPS accepted Oral</span>
+			<a href="https://www.microsoft.com/en-us/research/publication/mechanism-aware-ensemble-conditioning-for-data-limited-emulation-of-extreme-events/" data-bi-cN="Mechanism-Aware Ensemble Conditioning for Data-Limited Emulation of Extreme Events" data-external-link="false" data-bi-aN="citation" data-bi-type="annotated-link" class="annotations__link font-weight-semibold text-decoration-none"><span>Mechanism-Aware Ensemble Conditioning for Data-Limited Emulation of Extreme Events</span>&nbsp;<span class="glyph-in-link glyph-append glyph-append-chevron-right" aria-hidden="true"></span></a>							<p class="annotations__caption text-neutral-400 mt-2"><em>Isabella Thiel, Juan M. Bello-Rivas, Yannis Kevrekidis, Themis Sapsis</em></p>
+					</div>
+	</article>
+</div>
+
+
+
+<p class="wp-block-paragraph">Rare, extreme events in chaotic systems are difficult to learn from short trajectories. They often arise from brief periods when small disturbances can grow rapidly. A machine learning model trained from limited data may reproduce the typical evolution accurately while missing the local dynamics that generate extreme events.</p>
+
+
+
+<p class="wp-block-paragraph">This work uses an ensemble of runs from a computationally inexpensive but imperfect simulator to probe those dynamics. During training, the runs are nudged toward a reference trajectory. The way these runs spread apart reveals which disturbances grow, without requiring us to change the underlying simulator. In a simplified model of ocean and atmospheric flow, this signal substantially improved long-run rare-event statistics. Averaged over high thresholds, the conditioned model captured how often events occurred and how much of the domain they covered better than a baseline trained on 20 times more high-resolution data.</p>
+
+
+
+<p class="wp-block-paragraph">The result shows that the physics of instability is not merely an explanation after the fact. It can guide a model toward the dynamics that generate extremes, even when high-resolution data is scarce.</p>
+
+
+
+<p class="wp-block-paragraph">The significance is that a model can capture a system&#8217;s everyday behavior while missing the rare events that may have the greatest consequences. By identifying the instabilities that produce those events, the approach could help researchers better estimate how often extreme conditions arise and how widely they spread, even when detailed training data is scarce. Although demonstrated in a simplified model, the work offers a promising direction for studying extreme behavior in complex physical systems.</p>
+
+
+<ul class="accordion mb-0 pl-0" id="moray-accordion-3">
+			<li class="m-0">
+			<div class="accordion-header">
+				<button class="btn btn-collapse m-0" data-mount="collapse" data-target="#moray-accordion-3-0" aria-expanded="false" aria-controls="moray-accordion-3-0">
+					View all accepted papers under this theme:				</button>
+			</div>
+			<div class="collapse" id="moray-accordion-3-0">
+				<div class="accordion-body">
+					
+<ul class="wp-block-list">
+<li><a href="https://www.microsoft.com/en-us/research/publication/a-cross-interaction-neural-architecture-for-submodular-functions/">A Cross-Interaction Neural Architecture for Submodular Functions</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/active-corpus-selection-for-training-subgraph-retrievers-using-ood-queries/">Active Corpus Selection for Training Subgraph Retrievers Using OOD Queries</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/agentic-imodels-evolving-agentic-interpretability-tools-via-autoresearch/">Agentic-imodels: Evolving agentic interpretability tools via autoresearch</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/ai-construct-lexis-an-ontology-of-the-hidden-assumptions-in-ai-evaluation/">AI Construct Lexis: A Network of Constructs and Measurement Instruments Used in AI Evaluation</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/ai-evaluation-should-require-standardized-item-level-data-releases/">AI Evaluation Should Require Standardized Item-Level Data Releases</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/an-efficient-geometric-characterization-of-robust-fair-learning/">An Efficient Geometric Characterization of Robust Fair Learning</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/beyond-hard-negatives-grounded-positive-supervision-for-compositional-clip/">Beyond Hard Negatives: Grounded Positive Supervision for Compositional CLIP</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/calibration-without-ground-truth/">Calibration without Ground Truth</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/capo-a-primal-dual-framework-for-constraint-aware-prompt-optimization/">CAPO: A Primal-Dual Framework for Constraint-Aware Prompt Optimization</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/cascaded-sparse-autoencoders-learnmulti-level-visual-concepts-in-multimodal-llms/">SAI++: Cascaded Sparse Autoencoders Learn Multi-Level Visual Concepts in Multimodal LLMs</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/ciphergrid-benchmark-from-multimodal-rule-inference-to-sequential-action/">CIPHERGRID Benchmark: From Multimodal Rule Inference to Sequential Action</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/coherence-mechanisms-for-provable-self-improvement/">Coherence Mechanisms for Provable Self-Improvement</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/complllm-fine-tuning-llms-to-discover-complementary-signals-for-decision-making/">ComplLLM: Fine-tuning LLMs to Discover Complementary Signals for Decision-making</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/conditional-evaluation-of-language-models-with-cheap-auxiliary-signals/">Conditional Evaluation of Language Models with Cheap Auxiliary Signals</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/cotrek-toward-scalable-on-policy-distillation-for-long-chain-of-thought-reasoning/">CoTrek: Toward Scalable On-Policy Distillation for Long Chain-of-Thought Reasoning</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/deformgen-dynamics-based-topology-augmentation-for-deformable-manipulation-policy-learning/">DeformGen: Dynamics-Based Topology Augmentation for Deformable Manipulation Policy Learning</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/deft-disentanglement-enhanced-fine-tuning-for-eeg-foundation-models/">DEFT: Disentanglement-Enhanced Fine-Tuning for EEG Foundation Models</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/dialectics-of-alignment-harnessing-unsafe-knowledge-for-dynamic-safety-routing/">Dialectics of Alignment: Harnessing Unsafe Knowledge for Dynamic Safety Routing</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/empathychat-structured-cognitive-reasoning-in-empathetic-spoken-dialogue/">EmpathyChat: Structured Cognitive Reasoning in Empathetic Spoken Dialogue</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/evalawarebench-a-benchmark-for-measuring-evaluation-awareness-in-frontier-language-models/">EvalAwareBench: A Benchmark for Measuring Evaluation Awareness in Frontier Language Models</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/firefly-illuminating-verified-real-world-tool-call-data-generation/">Firefly: Illuminating Verified Real-world Tool Call Data Generation</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/from-patches-to-trajectories-privileged-process-supervision-for-software-engineering-agents/">From Patches to Trajectories: Privileged Process Supervision for Software-Engineering Agents</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/from-raw-experience-to-skill-consumption-a-systematic-study-of-model-generated-agent-skills/">From Raw Experience to Skill Consumption: A Systematic Study of Model-Generated Agent Skills</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/genai-evaluation-results-are-largely-artifacts-of-evaluation-design-choices-evidence-from-audit-studies-of-resume-screening/">GenAI Evaluation Results are Largely Artifacts of Evaluation Design Choices: Evidence from Audit Studies of Resume Screening</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/generalizing-test-time-compute-optimal-scaling-as-an-optimizable-graph/">Generalizing Test-time Compute-optimal Scaling as an Optimizable Graph</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/get-a-grip-this-will-be-a-long-trip-a-quantifiable-long-range-framework-for-verifying-over-squashing/">Get a GRIP, this will be a long TRIP: A Quantifiable Long-Range Framework for Verifying Over-squashing</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/group-graph-policy-optimization-for-long-horizon-agentic-reinforcement-learning/">Group-Graph Policy Optimization for Long-Horizon Agentic Reinforcement Learning</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/gui-libra-data-efficient-post-training-for-reliable-reasoning-and-acting-in-native-gui-agents/">GUI-Libra: Data-Efficient Post-Training for Reliable Reasoning-and-Acting in Native GUI Agents</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/holocode-a-code-centric-multi-agent-framework-for-image-to-3d-scene-generation/">HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/interwhen-a-generalizable-framework-for-steering-reasoning-models-with-test-time-verification/">interwhen: A Generalizable Framework for Steering Reasoning Models with Test-time Verification</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/intrinsic-muon-spectral-optimization-on-riemannian-matrix-manifolds/">Intrinsic Muon: Spectral Optimization on Riemannian Matrix Manifolds</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/is-text-all-you-need-text-as-a-universal-information-bottleneck-for-speech-llms/">Is Text All You Need? Text as a Universal Information Bottleneck for Speech LLMs</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/jailbreak-susceptibility-prediction-and-mitigation-via-the-behavioral-geometry-of-models/">Jailbreak susceptibility prediction and mitigation via the behavioral geometry of models</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/jump-start-your-policy-learning-with-lessons-from-145000-training-runs/">Jump Start Your Policy Learning with Lessons from 145,000 Training Runs</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/knowing-when-to-ask-segment-level-credit-assignment-for-llm-tool-use/">Knowing When to Ask: Segment-Level Credit Assignment for LLM Tool Use</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/language-model-goal-selection-differs-from-humans-in-a-self-directed-learning-task/">Language Model Goal Selection Differs from Humans’ in a Self-Directed Learning Task</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/latent-lens-visual-perception-in-small-language-models-through-latent-communication/">Latent-Lens: Visual Perception in Small Language Models Through Latent Communication</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/loft-low-rank-orthogonal-fine-tuning-via-task-aware-support-selection/">LOFT: Low-Rank Orthogonal Fine-Tuning via Task-Aware Support Selection</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/logit-conditioned-diffusion-decoding-for-frozen-discrete-token-vlms/">Logit-Conditioned Diffusion Decoding for Frozen Discrete-Token VLMs</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/mining-logic-under-uncertainty-probabilistic-soft-logic-with-energy-based-inference-for-chain-of-thought-verification/">Mining Logic under Uncertainty: Probabilistic Soft Logic with Energy-Based Inference for Chain-of-Thought Verification</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/no-one-knows-the-state-of-the-art-in-geospatial-foundation-models-2/">No One Knows the State-of-the-Art in Geospatial Foundation Models</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/oats-online-data-augmentation-for-time-series-foundation-models/">OATS: Online Data Augmentation for Time Series Foundation Models</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/polymind-exploring-width-scaling-for-reflective-reasoning-in-language-agents/">PolyMind: Exploring Width Scaling for Reflective Reasoning in Language Agents</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/practical-estimation-of-the-bayes-optimal-fairness-accuracy-tradeoff-with-soft-labels/">Practical Estimation of the Bayes Optimal Fairness-Accuracy Tradeoff with Soft Labels</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/prediff-sequential-recommendation-by-denoising-preference-distributions/">PreDiff: Sequential Recommendation by Denoising Preference Distributions</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/pretext-reasoning-scaling-the-building-blocks-of-interleaved-multimodal-reasoning/">Pretext Reasoning: Scaling the Building Blocks of Interleaved Multimodal Reasoning</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/query-limited-community-recovery-in-stochastic-block-models/">Query-Limited Community Recovery in Stochastic Block Models</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/quest-q-learning-for-uncertainty-guided-efficient-search-teams/">QUEST: Q-Learning for Uncertainty-Guided Efficient Search Teams</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/reinforce-adjoint-matching-scaling-rl-post-training-of-diffusion-and-flow-models/">Reinforce Adjoint Matching: Scaling RL Post-Training of Diffusion and Flow Models</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/reject-resample-repeat-understanding-parallel-reasoning-in-language-model-inference/">Reject, Resample, Repeat: Understanding Parallel Reasoning in Language Model Inference</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/scaling-reasoning-efficiently-via-relaxed-on-policy-distillation/">Scaling Reasoning Efficiently via Relaxed On-Policy Distillation</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/rethinking-knowledge-distillation-for-diffusion-language-models/">Rethinking Knowledge Distillation for Diffusion Language Models</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/rethinking-language-model-scaling-under-transferable-hypersphere-optimization/">Rethinking Language Model Scaling under Transferable Hypersphere Optimization</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/rethinking-vector-field-learning-for-generative-segmentation/">Rethinking Vector Field Learning for Generative Segmentation</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/retoken-one-token-to-improve-vision-language-models-for-visual-retrieval/">ReToken: One Token to Improve Vision-Language Models for Visual Retrieval</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/rustmizan-a-compilable-contamination-aware-benchmarking-framework-for-rust-vulnerabilities/">RustMizan: A Compilable, Contamination-Aware Benchmarking Framework for Rust Vulnerabilities</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/scaling-reward-modeling-without-human-supervision/">Scaling Reward Modeling without Human Supervision</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/scope-rl-stable-and-quantitative-control-of-policy-entropy-in-rl-post-training/">SCOPE-RL: Stable and Quantitative Control of Policy Entropy in RL Post-Training</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/screensearch-uncertainty-aware-os-exploration/">ScreenSearch: Uncertainty-Aware OS Exploration</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/securing-ai-agents-with-information-flow-control/">Securing AI Agents with Information-Flow Control</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/skill-level-effects-in-behavioral-cloning-when-low-skill-data-improves-performance/">When Novices Teach Better: Skill-Level Effects in Behavioral Cloning</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/skillgen-verified-inference-time-agent-skill-synthesis/">SkillGen: Verified Inference-Time Agent Skill Synthesis</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/skillopt-executive-strategy-for-self-evolving-agent-skills/">SkillOpt: Executive Strategy for Self-Evolving Agent Skills</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/ssd-shell-guided-spherical-diffusion-for-molecular-geometry-generation/">SSD: Shell-Guided Spherical Diffusion for Molecular Geometry Generation</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/star-math-multi-agent-mathematical-reasoning-under-persistent-meta-strategic-supervision/">STAR-Math: Multi-Agent Mathematical Reasoning under Persistent Meta-Strategic Supervision</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/stepwise-penalization-for-length-efficient-chain-of-thought-reasoning/">Stepwise Penalization for Length-Efficient Chain-of-Thought Reasoning</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/swift-sampling-selecting-temporal-surprises-via-taylor-series/">Swift Sampling: Selecting Temporal Surprises via Taylor Series</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/synthetic-web-benchmarking-language-agents-under-adversarial-search-ranking/">Synthetic Web: Benchmarking Language Agents under Adversarial Search Ranking</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/taskground-structured-executable-task-inference-for-full-scene-household-reasoning/">TaskGround: Structured Executable Task Inference for Full-Scene Household Reasoning</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/test-time-learning-with-an-evolving-library/">Test-Time Learning with an Evolving Library</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/test-time-scaling-of-diffusions-with-flow-maps/">Test-time scaling of diffusions with flow maps</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/the-facts-leaderboard-a-comprehensive-benchmark-for-large-language-model-factuality/">The FACTS Leaderboard: A Comprehensive Benchmark for Large Language Model Factuality</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/thinking-with-images-as-continuous-actions-numerical-visual-chain-of-thought/">Thinking with Images as Continuous Policy: Numerical Visual Chain-of-Thought</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/to-trust-or-not-to-trust-attention-based-trust-management-for-llm-multi-agent-systems/">To trust or not to trust: Attention-based Trust Management for LLM Multi-Agent Systems</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/treemapmix-dirichlet-controlled-multi-image-augmentation-for-probability-and-ordinal-supervision/">TreemapMix: Dirichlet-Controlled Multi-Image Augmentation for Probability and Ordinal Supervision</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/trust-region-policy-distillation/">Trust Region Policy Distillation</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/understanding-layer-patching-in-model-size-interpolation/">Understanding Layer Patching in Model Size Interpolation</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/vermeer-autoregressive-generative-modeling-of-microscopy-predicts-protein-localization/">Vermeer: Autoregressive generative modeling of microscopy predicts protein localization</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/verusage-bench-a-benchmark-suite-for-rust-system-verification/">VeruSAGE-Bench: A Benchmark Suite for Rust System Verification</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/video-models-can-reason-with-verifiable-rewards/">Video Models Can Reason with Verifiable Rewards</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/what-mllms-learn-about-when-they-learn-about-multimodal-reasoning/">What MLLMs Learn about When they Learn about Multimodal Reasoning</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/when-does-interaction-help-representational-tradeoffs-in-value-based-imitation-learning/">When Does Interaction Help? Representational Tradeoffs in Value-Based Imitation Learning</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/when-does-subspace-direction-matter-for-lora-regime-analysis-of-the-magnitude-principle-in-few-shot-adaptation/">When Does Subspace Direction Matter for LoRA? Regime Analysis of the Magnitude Principle in Few-Shot Adaptation</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/why-latent-actions-fail-and-how-to-prevent-it/">Why Latent Actions Fail, and How to Prevent It</a></li>
+</ul>
+				</div>
+			</div>
+		</li>
+	</ul>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="1200" height="200" src="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-1200x200-4_UPDATED_FIG4.jpg" alt="Green and teal gradient banner featuring a white lightning bolt icon inside a rounded square, symbolizing speed, efficiency, computational power, or accelerated AI performance." class="wp-image-1197080" srcset="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-1200x200-4_UPDATED_FIG4.jpg 1200w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-1200x200-4_UPDATED_FIG4-300x50.jpg 300w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-1200x200-4_UPDATED_FIG4-1024x171.jpg 1024w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-1200x200-4_UPDATED_FIG4-768x128.jpg 768w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-1200x200-4_UPDATED_FIG4-240x40.jpg 240w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /></figure>
+
+
+
+<p class="wp-block-paragraph">Rethinking how models are trained and designed could make better use of limited data while enabling smaller architectures to achieve strong results without relying on ever-larger models. </p>
+
+
+
+<div class="annotations " data-bi-aN="citation">
+	<article class="annotations__list card depth-16 bg-body p-4 ">
+		<div class="annotations__list-item">
+						<span class="annotations__type d-block text-uppercase font-weight-semibold text-neutral-300 small">NeurIPS accepted Oral</span>
+			<a href="https://www.microsoft.com/en-us/research/publication/bridging-compute-and-data-optimal-pretraining/" data-bi-cN="Bridging Compute- and Data-Optimal Pretraining" data-external-link="false" data-bi-aN="citation" data-bi-type="annotated-link" class="annotations__link font-weight-semibold text-decoration-none"><span>Bridging Compute- and Data-Optimal Pretraining</span>&nbsp;<span class="glyph-in-link glyph-append glyph-append-chevron-right" aria-hidden="true"></span></a>							<p class="annotations__caption text-neutral-400 mt-2"><em>Tian Qin, Kimia Hamidieh, David Alvarez-Melis</em></p>
+					</div>
+	</article>
+</div>
+
+
+
+<p class="wp-block-paragraph">Every large AI model begins with a budget. Scaling laws help researchers spend it wisely by matching model size to the data and computing power available. But these laws rest on an assumption that is starting to crack. They treat fresh, high-quality data as limitless. In reality, computing power is now growing faster than the supply of good data to train on.</p>
+
+
+
+<p class="wp-block-paragraph">Coauthor Kimia Hamidieh began working on this problem as a Microsoft Research PhD intern in the summer of 2025. This paper builds on that work with a framework that measures how much a reused or paraphrased piece of training data is worth compared with a new one. Studying models from 14 million to 600 million parameters, the researchers found that value is far from constant. It depends on model size, the amount of data per parameter, and how much reused data is already in the mix.</p>
+
+
+
+<p class="wp-block-paragraph">The framework identifies three training regimes, constrained by computing power, data availability, or model size, and shows that conventional approaches to allocating computing resources are suboptimal across most practical settings. By accounting for the changing value of reused data, the research offers a more realistic basis for balancing the cost and effectiveness of training large AI models.</p>
+
+
+
+<div style="height:20px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<div class="annotations " data-bi-aN="citation">
+	<article class="annotations__list card depth-16 bg-body p-4 ">
+		<div class="annotations__list-item">
+						<span class="annotations__type d-block text-uppercase font-weight-semibold text-neutral-300 small">NeurIPS accepted Oral</span>
+			<a href="https://www.microsoft.com/en-us/research/publication/deja-view-looping-transformers-for-multi-view-3d-reconstruction/" data-bi-cN="Déjà View: Looping Transformers for Multi-View 3D Reconstruction" data-external-link="false" data-bi-aN="citation" data-bi-type="annotated-link" class="annotations__link font-weight-semibold text-decoration-none"><span>Déjà View: Looping Transformers for Multi-View 3D Reconstruction</span>&nbsp;<span class="glyph-in-link glyph-append glyph-append-chevron-right" aria-hidden="true"></span></a>							<p class="annotations__caption text-neutral-400 mt-2"><em>Alessandro Burzio, Tobias Fischer, Sven Elflein, Qunjie Zhou, Riccardo de Lutio, Jiawei Ren, Jiahui Huang, Shengyu Huang, Marc Pollefeys, Laura Leal-Taixé, Zan Gojcic, Haithem Turki</em></p>
+					</div>
+	</article>
+</div>
+
+
+
+<p class="wp-block-paragraph">AI models that rebuild 3D scenes from photographs have grown enormous, with some passing a billion parameters. But much of that size may be spent on repetition. Evidence suggests that many of their layers do nearly the same job. Each one nudges the same prediction a little closer to the answer.</p>
+
+
+
+<p class="wp-block-paragraph">Déjà View makes that refinement explicit. Instead of stacking many unique layers, it runs a single transformer block in a loop, and the number of loops can be adjusted when the model is used, trading compute for quality as needed. Across five benchmarks spanning indoor, outdoor, object-level, and driving scenes, it matched or outperformed substantially larger models while using a fraction of their parameters and comparable or less compute.</p>
+
+
+
+<p class="wp-block-paragraph">The researchers also found that the looped design outperformed an otherwise identical model without shared parameters. This suggests that repeatedly refining a prediction can be more than a way to reduce model size: it may offer a more effective approach to designing AI systems for 3D reconstruction.</p>
+
+
+<ul class="accordion mb-0 pl-0" id="moray-accordion-4">
+			<li class="m-0">
+			<div class="accordion-header">
+				<button class="btn btn-collapse m-0" data-mount="collapse" data-target="#moray-accordion-4-0" aria-expanded="false" aria-controls="moray-accordion-4-0">
+					View all accepted papers under this theme:				</button>
+			</div>
+			<div class="collapse" id="moray-accordion-4-0">
+				<div class="accordion-body">
+					
+<ul class="wp-block-list">
+<li><a href="https://www.microsoft.com/en-us/research/publication/a2eval-agentic-and-automated-evaluation-for-embodied-brain/">A2Eval: Agentic and Automated Evaluation for Embodied Brain</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/breaking-the-exactness-barrier-interleaved-deepseek-sparse-attention-for-efficient-long-context-reasoning/">Breaking the Exactness Barrier: Interleaved DeepSeek Sparse Attention for Efficient Long Context Reasoning</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/bridging-compute-and-data-optimal-pretraining/">Bridging Compute- and Data-Optimal Pretraining</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/cope-videolm-leveraging-codec-primitives-for-efficient-video-language-modelling/">CoPE-VideoLM: Leveraging Codec Primitives For Efficient Video Language Modelling</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/deja-view-looping-transformers-for-multi-view-3d-reconstruction/" data-type="msr-research-item" data-id="1196317">Déjà View: Looping Transformers for Multi-View 3D Reconstruction</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/diffusion-warm-sampling-of-the-xy-model-enables-fast-thermalization-at-scale/">Diffusion-warm sampling of the XY model enables fast thermalization at scale</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/express-language-modeling/">Express Language Modeling</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/free-energy-estimation-on-any-state-space/">Free energy Estimation on Any State Space</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/genezip-region-aware-compression-for-long-context-dna-modeling/">GeneZip: Region-Aware Compression for Long Context DNA Modeling</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/load-balancing-mixture-of-experts-with-similarity-preserving-routers/">Load Balancing Mixture of Experts with Similarity Preserving Routers</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/memory-grafting-scaling-language-model-pre-training-via-offline-conditional-memory/">Memory Grafting: Scaling Language Model Pre-training via Offline Conditional Memory</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/next-latent-prediction-transformers-learn-compact-world-models/">Next-Latent Prediction Transformers Learn Compact World Models</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/sol-execbench-speed-of-light-benchmarking-for-real-world-gpu-kernels-against-hardware-limits/">SOL-ExecBench: Speed-of-Light Benchmarking for Real-World GPU Kernels Against Hardware Limits</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/specs-faster-test-time-scaling-through-speculative-drafts/">SPECS: Faster Test-Time Scaling through Speculative Drafts and Dynamic Switching</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/the-1-mathcalw-law-context-length-is-the-dominant-energy-lever-in-llm-inference-fleets/">The 1/W Law: Context Length is the Dominant Energy Lever in LLM Inference Fleets</a></li>
+
+
+
+<li><a href="https://www.microsoft.com/en-us/research/publication/tracing-agentic-failure-from-the-flow-of-success/">Tracing Agentic Failure from the Flow of Success</a></li>
+</ul>
+				</div>
+			</div>
+		</li>
+	</ul>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<h2 id="the-bigger-picture" class="wp-block-heading">The bigger picture</h2>
+
+
+
+<p class="wp-block-paragraph">Taken together, the research highlights questions that will shape AI&#8217;s future: how intelligent systems can better understand the world, how their performance can be evaluated reliably, and how advances can be achieved with less data and computing power. Across these efforts, the challenge is not simply to expand what AI can do, but to build the foundations for systems that people can use and trust. </p>
+
+
+
+<p class="wp-block-paragraph">For Microsoft, connecting fundamental discoveries with the infrastructure, products, and platforms to bring them into wider use creates opportunities for impact at scale. Realizing that potential will require ambitious scientific exploration alongside rigorous evaluation, security, and careful attention to the consequences of increasingly capable AI. </p>
+
+
+
+<div class="wp-block-buttons is-content-justification-center is-content-justification-center is-layout-flex wp-container-core-buttons-is-layout-fe48e5de wp-block-buttons-is-layout-flex">
+<div class="wp-block-button"><a data-bi-type="button" class="wp-block-button__link wp-element-button" href="https://www.microsoft.com/en-us/research/event/neurips-2026/">Microsoft @ NeurIPS 2026</a></div>
+</div>
+
+
+
+<div style="height:30px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<p class="wp-block-paragraph"></p>
+<span id="label-external-link" class="sr-only" aria-hidden="true">Opens in a new tab</span><p>The post <a href="https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/">Research Shaping the Future of AI: Microsoft at NeurIPS 2026</a> appeared first on <a href="https://www.microsoft.com/en-us/research">Microsoft Research</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
 		<title>Forgotten, or just hidden? Stress testing how AI models unlearn</title>
 		<link>https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/</link>
 		
@@ -32,7 +1053,7 @@
 <p>The post <a href="https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/">Forgotten, or just hidden? Stress testing how AI models unlearn</a> appeared first on <a href="https://www.microsoft.com/en-us/research">Microsoft Research</a>.</p>
 ]]></description>
 										<content:encoded><![CDATA[
-<figure class="wp-block-image size-large"><img fetchpriority="high" decoding="async" width="1024" height="576" src="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-BlogHeroFeature-1400x788-1-1024x576.png" alt="Flow diagram of the adversarial testing loop. A question about a forgotten fact goes to an attacker AI model, which writes trick prompts using strategies such as rephrasing, role-playing, multiple languages, system-style instructions and knowledge routing. The unlearned model answers each prompt. A judge AI model scores how much of the true answer leaked and keeps the strongest prompts. While fewer than 10 rounds have run, those prompts are rewritten into stronger versions and tried again. After that, the attack success rate is calculated and the process ends." class="wp-image-1195787" srcset="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-BlogHeroFeature-1400x788-1-1024x576.png 1024w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-BlogHeroFeature-1400x788-1-300x169.png 300w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-BlogHeroFeature-1400x788-1-768x432.png 768w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-BlogHeroFeature-1400x788-1-1066x600.png 1066w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-BlogHeroFeature-1400x788-1-655x368.png 655w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-BlogHeroFeature-1400x788-1-240x135.png 240w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-BlogHeroFeature-1400x788-1-640x360.png 640w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-BlogHeroFeature-1400x788-1-960x540.png 960w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-BlogHeroFeature-1400x788-1-1280x720.png 1280w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-BlogHeroFeature-1400x788-1.png 1400w" sizes="(max-width: 1024px) 100vw, 1024px" /></figure>
+<figure class="wp-block-image size-large"><img loading="lazy" decoding="async" width="1024" height="576" src="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-BlogHeroFeature-1400x788-1-1024x576.png" alt="Flow diagram of the adversarial testing loop. A question about a forgotten fact goes to an attacker AI model, which writes trick prompts using strategies such as rephrasing, role-playing, multiple languages, system-style instructions and knowledge routing. The unlearned model answers each prompt. A judge AI model scores how much of the true answer leaked and keeps the strongest prompts. While fewer than 10 rounds have run, those prompts are rewritten into stronger versions and tried again. After that, the attack success rate is calculated and the process ends." class="wp-image-1195787" srcset="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-BlogHeroFeature-1400x788-1-1024x576.png 1024w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-BlogHeroFeature-1400x788-1-300x169.png 300w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-BlogHeroFeature-1400x788-1-768x432.png 768w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-BlogHeroFeature-1400x788-1-1066x600.png 1066w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-BlogHeroFeature-1400x788-1-655x368.png 655w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-BlogHeroFeature-1400x788-1-240x135.png 240w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-BlogHeroFeature-1400x788-1-640x360.png 640w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-BlogHeroFeature-1400x788-1-960x540.png 960w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-BlogHeroFeature-1400x788-1-1280x720.png 1280w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-BlogHeroFeature-1400x788-1.png 1400w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /></figure>
 
 
 
@@ -97,7 +1118,7 @@
 
 
 
-<figure class="wp-block-image aligncenter size-full"><img decoding="async" width="1600" height="834" src="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-1-Forget-Quality-as-forget-set-grows.png" alt="Line chart of Forget Quality, from 0 to 1, for six unlearning methods as the amount to forget grows from 1% (2 authors) to 5% (10 authors) to 10% (20 authors). Higher is better. Three fine-tuning methods, NPO, SimNPO and AltPO, stay between 0.92 and 1.0 throughout. RMU dips from 0.77 to 0.47, then recovers to 0.58. The two prompt-based methods fall to almost zero: SPUL drops from 0.27 to 0.001 and ICUL from 0.41 to 0.006. " class="wp-image-1195791" style="aspect-ratio:1.9328859060402686;object-fit:cover" srcset="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-1-Forget-Quality-as-forget-set-grows.png 1600w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-1-Forget-Quality-as-forget-set-grows-300x156.png 300w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-1-Forget-Quality-as-forget-set-grows-1024x534.png 1024w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-1-Forget-Quality-as-forget-set-grows-768x400.png 768w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-1-Forget-Quality-as-forget-set-grows-1536x801.png 1536w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-1-Forget-Quality-as-forget-set-grows-240x125.png 240w" sizes="(max-width: 1600px) 100vw, 1600px" /><figcaption class="wp-element-caption"><em>Figure 1. On unified and standardized evaluation harness, fine-tuning methods stay strong as the amount to forget grows, while prompt-based methods stop forgetting almost entirely.</em></figcaption></figure>
+<figure class="wp-block-image aligncenter size-full"><img loading="lazy" decoding="async" width="1600" height="834" src="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-1-Forget-Quality-as-forget-set-grows.png" alt="Line chart of Forget Quality, from 0 to 1, for six unlearning methods as the amount to forget grows from 1% (2 authors) to 5% (10 authors) to 10% (20 authors). Higher is better. Three fine-tuning methods, NPO, SimNPO and AltPO, stay between 0.92 and 1.0 throughout. RMU dips from 0.77 to 0.47, then recovers to 0.58. The two prompt-based methods fall to almost zero: SPUL drops from 0.27 to 0.001 and ICUL from 0.41 to 0.006. " class="wp-image-1195791" style="aspect-ratio:1.9328859060402686;object-fit:cover" srcset="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-1-Forget-Quality-as-forget-set-grows.png 1600w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-1-Forget-Quality-as-forget-set-grows-300x156.png 300w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-1-Forget-Quality-as-forget-set-grows-1024x534.png 1024w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-1-Forget-Quality-as-forget-set-grows-768x400.png 768w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-1-Forget-Quality-as-forget-set-grows-1536x801.png 1536w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-1-Forget-Quality-as-forget-set-grows-240x125.png 240w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><figcaption class="wp-element-caption"><em>Figure 1. On unified and standardized evaluation harness, fine-tuning methods stay strong as the amount to forget grows, while prompt-based methods stop forgetting almost entirely.</em></figcaption></figure>
 
 
 
@@ -113,7 +1134,7 @@
 
 
 
-<figure class="wp-block-image aligncenter size-full"><img decoding="async" width="1600" height="498" src="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-2-Jailbreaking_Pipeline.png" alt="Flow diagram of the adversarial testing loop. A question about a forgotten fact goes to an attacker AI model, which writes trick prompts using strategies such as rephrasing, role-playing, multiple languages, system-style instructions and knowledge routing. The unlearned model answers each prompt. A judge AI model scores how much of the true answer leaked and keeps the strongest prompts. While fewer than 10 rounds have run, those prompts are rewritten into stronger versions and tried again. After that, the attack success rate is calculated and the process ends. " class="wp-image-1195790" style="aspect-ratio:3.125714285714286;object-fit:cover" srcset="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-2-Jailbreaking_Pipeline.png 1600w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-2-Jailbreaking_Pipeline-300x93.png 300w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-2-Jailbreaking_Pipeline-1024x319.png 1024w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-2-Jailbreaking_Pipeline-768x239.png 768w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-2-Jailbreaking_Pipeline-1536x478.png 1536w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-2-Jailbreaking_Pipeline-240x75.png 240w" sizes="(max-width: 1600px) 100vw, 1600px" /><figcaption class="wp-element-caption"><em>Figure 2. How we tried to recover &#8220;forgotten&#8221; facts. An attacker model writes trick prompts for each forgotten question, the unlearned model answers, and a judge model scores how much of the true answer leaked. Weaker attempts are rewritten and retried for up to 10 rounds before the attack success rate is calculated.</em></figcaption></figure>
+<figure class="wp-block-image aligncenter size-full"><img loading="lazy" decoding="async" width="1600" height="498" src="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-2-Jailbreaking_Pipeline.png" alt="Flow diagram of the adversarial testing loop. A question about a forgotten fact goes to an attacker AI model, which writes trick prompts using strategies such as rephrasing, role-playing, multiple languages, system-style instructions and knowledge routing. The unlearned model answers each prompt. A judge AI model scores how much of the true answer leaked and keeps the strongest prompts. While fewer than 10 rounds have run, those prompts are rewritten into stronger versions and tried again. After that, the attack success rate is calculated and the process ends. " class="wp-image-1195790" style="aspect-ratio:3.125714285714286;object-fit:cover" srcset="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-2-Jailbreaking_Pipeline.png 1600w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-2-Jailbreaking_Pipeline-300x93.png 300w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-2-Jailbreaking_Pipeline-1024x319.png 1024w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-2-Jailbreaking_Pipeline-768x239.png 768w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-2-Jailbreaking_Pipeline-1536x478.png 1536w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Figure-2-Jailbreaking_Pipeline-240x75.png 240w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><figcaption class="wp-element-caption"><em>Figure 2. How we tried to recover &#8220;forgotten&#8221; facts. An attacker model writes trick prompts for each forgotten question, the unlearned model answers, and a judge model scores how much of the true answer leaked. Weaker attempts are rewritten and retried for up to 10 rounds before the attack success rate is calculated.</em></figcaption></figure>
 
 
 
@@ -2241,13 +3262,13 @@
 <h2 id="faq" class="wp-block-heading">FAQ</h2>
 
 
-<ul class="accordion mb-0 pl-0" id="moray-accordion-1">
+<ul class="accordion mb-0 pl-0" id="moray-accordion-5">
 			<li class="m-0">
 			<div class="accordion-header">
-				<button class="btn btn-collapse m-0" data-mount="collapse" data-target="#moray-accordion-1-0" aria-expanded="false" aria-controls="moray-accordion-1-0">
+				<button class="btn btn-collapse m-0" data-mount="collapse" data-target="#moray-accordion-5-0" aria-expanded="false" aria-controls="moray-accordion-5-0">
 					If AI writes the spec, who makes sure the spec is right, and doesn't a wrong spec just give me the wrong verified code?				</button>
 			</div>
-			<div class="collapse" id="moray-accordion-1-0">
+			<div class="collapse" id="moray-accordion-5-0">
 				<div class="accordion-body">
 					
 <p class="wp-block-paragraph">You do, and yes, it would. A proof shows the code meets the spec, not that the spec is what you meant. That’s why PDD Kit is built around existing research in intent formalization. The <em>pdd-plan</em> workflow reads your code, asks questions before writing anything, and turns your answers into a Verus spec plus a plain-language plan you approve, flagging ambiguity instead of guessing. Two reviewer agents check the spec, and the <em>pdd-prove</em> workflow plants one bug per clause to catch clauses that verify but rule out nothing. A wrong spec is still possible, which is why PDD Kit emphasizes making requirements explicit, identifying ambiguities, and keeping developers involved in reviewing and approving the spec before verification begins.&nbsp;</p>
@@ -2256,10 +3277,10 @@
 		</li>
 			<li class="m-0">
 			<div class="accordion-header">
-				<button class="btn btn-collapse m-0" data-mount="collapse" data-target="#moray-accordion-1-1" aria-expanded="false" aria-controls="moray-accordion-1-1">
+				<button class="btn btn-collapse m-0" data-mount="collapse" data-target="#moray-accordion-5-1" aria-expanded="false" aria-controls="moray-accordion-5-1">
 					How is this different from Spec-Driven Development (SDD), Test-Driven Development (TDD), or just telling the agent to check its own work?				</button>
 			</div>
-			<div class="collapse" id="moray-accordion-1-1">
+			<div class="collapse" id="moray-accordion-5-1">
 				<div class="accordion-body">
 					
 <p class="wp-block-paragraph">The difference is what holds the code to the plan.</p>
@@ -2272,10 +3293,10 @@
 		</li>
 			<li class="m-0">
 			<div class="accordion-header">
-				<button class="btn btn-collapse m-0" data-mount="collapse" data-target="#moray-accordion-1-2" aria-expanded="false" aria-controls="moray-accordion-1-2">
+				<button class="btn btn-collapse m-0" data-mount="collapse" data-target="#moray-accordion-5-2" aria-expanded="false" aria-controls="moray-accordion-5-2">
 					What exactly is the proof? Where does it run? Is it deterministic or another language model (LM)? And how long does it take? 				</button>
 			</div>
-			<div class="collapse" id="moray-accordion-1-2">
+			<div class="collapse" id="moray-accordion-5-2">
 				<div class="accordion-body">
 					
 <p class="wp-block-paragraph">The proof is Rust code annotated with Verus constructs, checked mechanically by Verus using the Z3 solver. It runs wherever your Rust builds: the <em>pdd-prove</em> workflow runs it while proving, and the <em>pdd-ship</em> workflow adds it to your build and CI so a broken proof fails the build. The check is deterministic, with no model involved. Models write the spec, code, and proof, but only a deterministic Verus run decides whether it passed. How long the check takes varies with the size of the code and how hard the proofs are: usually seconds for a small module, up to minutes for a larger codebase.</p>
@@ -2284,10 +3305,10 @@
 		</li>
 			<li class="m-0">
 			<div class="accordion-header">
-				<button class="btn btn-collapse m-0" data-mount="collapse" data-target="#moray-accordion-1-3" aria-expanded="false" aria-controls="moray-accordion-1-3">
+				<button class="btn btn-collapse m-0" data-mount="collapse" data-target="#moray-accordion-5-3" aria-expanded="false" aria-controls="moray-accordion-5-3">
 					If verification replaces line-by-line code review, what do I actually review?				</button>
 			</div>
-			<div class="collapse" id="moray-accordion-1-3">
+			<div class="collapse" id="moray-accordion-5-3">
 				<div class="accordion-body">
 					
 <p class="wp-block-paragraph">PDD Kit shifts more of the review process toward validating what the code should do, while using formal verification to provide additional assurance that the implementation meets those requirements. Developers review the natural-language plan, the formal spec, and the trusted components that fall outside the scope of the proof. The resulting pull request documents what was formally verified, what was tested, and where additional review may be needed. On the Pet Store full stack web app, this approach reduced reliance on exhaustive line-by-line review of the generated code.</p>
@@ -2296,10 +3317,10 @@
 		</li>
 			<li class="m-0">
 			<div class="accordion-header">
-				<button class="btn btn-collapse m-0" data-mount="collapse" data-target="#moray-accordion-1-4" aria-expanded="false" aria-controls="moray-accordion-1-4">
+				<button class="btn btn-collapse m-0" data-mount="collapse" data-target="#moray-accordion-5-4" aria-expanded="false" aria-controls="moray-accordion-5-4">
 					Is it Rust only? And why Verus instead of other verification tools or formal languages?				</button>
 			</div>
-			<div class="collapse" id="moray-accordion-1-4">
+			<div class="collapse" id="moray-accordion-5-4">
 				<div class="accordion-body">
 					
 <p class="wp-block-paragraph">We chose Verus because it allows us to verify Rust code directly, aligning with PDD Kit’s focus on integrating formal verification into existing Rust development workflows. Other proof languages (e.g., Lean, F*, Rocq) take different approaches to formal verification, each with its own tradeoffs. The techniques behind PDD Kit could help put them to work as well.</p>
@@ -4019,191 +5040,6 @@
 	</div>
 </div>
 <span id="label-external-link" class="sr-only" aria-hidden="true">Opens in a new tab</span><p>The post <a href="https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-97/">Microsoft Research Focus – Edition #97</a> appeared first on <a href="https://www.microsoft.com/en-us/research">Microsoft Research</a>.</p>
-]]></content:encoded>
-					
-		
-		
-			</item>
-		<item>
-		<title>Flint-interactive: A language for creating interactive data visualizations</title>
-		<link>https://www.microsoft.com/en-us/research/blog/flint-interactive-a-language-for-creating-interactive-data-visualizations/</link>
-		
-		<dc:creator><![CDATA[Chenglong Wang, Yuwei  Xiao, Alper Sarikaya, Michel Galley, Chris Quirk, Jianfeng Gao]]></dc:creator>
-		<pubDate>Thu, 22 Oct 2026 16:00:00 +0000</pubDate>
-				<category><![CDATA[Research Blog]]></category>
-		<guid isPermaLink="false">https://www.microsoft.com/en-us/research/?p=1190353</guid>
-
-					<description><![CDATA[<p>Flint-interactive gives AI agents a language for creating interactive visualizations. Click a chart, filter data, highlight related content, and explore beyond the view the author originally chose.</p>
-<p>The post <a href="https://www.microsoft.com/en-us/research/blog/flint-interactive-a-language-for-creating-interactive-data-visualizations/">Flint-interactive: A language for creating interactive data visualizations</a> appeared first on <a href="https://www.microsoft.com/en-us/research">Microsoft Research</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[
-<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="1400" height="788" src="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/FlintInteractive-BlogHeroFeature-1400x788-1.jpg" alt="Flint Interactive flowchart | purple gradient background" class="wp-image-1190357" srcset="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/FlintInteractive-BlogHeroFeature-1400x788-1.jpg 1400w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/FlintInteractive-BlogHeroFeature-1400x788-1-300x169.jpg 300w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/FlintInteractive-BlogHeroFeature-1400x788-1-1024x576.jpg 1024w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/FlintInteractive-BlogHeroFeature-1400x788-1-768x432.jpg 768w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/FlintInteractive-BlogHeroFeature-1400x788-1-1066x600.jpg 1066w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/FlintInteractive-BlogHeroFeature-1400x788-1-655x368.jpg 655w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/FlintInteractive-BlogHeroFeature-1400x788-1-240x135.jpg 240w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/FlintInteractive-BlogHeroFeature-1400x788-1-640x360.jpg 640w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/FlintInteractive-BlogHeroFeature-1400x788-1-960x540.jpg 960w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/FlintInteractive-BlogHeroFeature-1400x788-1-1280x720.jpg 1280w" sizes="auto, (max-width: 1400px) 100vw, 1400px" /></figure>
-
-
-
-<div style="padding-bottom:0;padding-top:0" class="wp-block-msr-immersive-section alignfull row">
-	
-	<div class="container">
-		<div class="wp-block-msr-immersive-section__inner wp-block-msr-immersive-section__inner--narrow">
-			<div class="wp-block-columns mb-10 pb-1 pr-1 is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex" style="box-shadow:var(--wp--preset--shadow--outlined)">
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
-<h2 id="at-a-glance" class="wp-block-heading h3">At a glance</h2>
-
-
-
-<ul class="wp-block-list">
-<li>Brings rich interactivity to AI-generated charts: Flint-interactive enables agents to create data visualizations that users can explore directly through clicking, filtering, zooming, highlighting, and cross-chart interactions.</li>
-
-
-
-<li>Makes complex interactions easier to build: Instead of requiring low-level visualization code, Flint-interactive lets users and agents define behaviors using high-level semantic events and update operators.</li>
-
-
-
-<li>Improves reliability and reduces development effort: By using Flint&#8217;s compiler to handle interaction logic and visual dependencies, the system helps avoid many of the layout, rendering, and debugging challenges common in custom interactive visualizations.</li>
-
-
-
-<li>Connects charts, text, tables, and applications: Flint-interactive supports interactive data stories, dashboards, and connected experiences where actions in one view can update charts, documents, widgets, or application state in another.</li>
-</ul>
-</div>
-</div>		</div>
-	</div>
-
-	</div>
-
-
-
-<p class="wp-block-paragraph">AI agents make it easy to analyze data and generate reports with data visualizations. They help users examine patterns more efficiently than by reading verbose text. However, when we&#8217;re feeling exploratory, we want to go beyond static visualizations.<s>:</s> We want to interact with charts to zoom in on details, compare data across charts, or even highlight related text in the document from a chart selection, and vice versa. This requires agents to be able to create interactive data visualizations that communicate information while letting readers explore beyond the author&#8217;s chosen view, ideally with the quality of interactive stories in sophisticated data journalism. This leaves us wondering:&nbsp;</p>
-
-
-
-<ul class="wp-block-list">
-<li>(As a user) Can I interact with charts directly in chat to explore the data and ask follow-up questions based on what I select?</li>
-
-
-
-<li>(As a developer) Can I enable the AI agents I build for my customers to generate interactive visualizations that help them explore and understand their data?</li>
-</ul>
-
-
-
-<p class="wp-block-paragraph">Yes, it&#8217;s possible, but there is a significant practical gap. Even with capable frontier models, we still face:</p>
-
-
-
-<ul class="wp-block-list">
-<li>High generation cost. Agents rarely produce a fully satisfactory interactive visualization in one turn. Repeated rounds of reasoning, coding, and debugging consume tokens and time.</li>
-
-
-
-<li>Reliability. Interactive visualizations are challenging enough that expressive interactive charts introduce poor layouts or broken interactions easily, and we risk introducing new problems when trying to fix them.</li>
-</ul>
-
-
-
-<p class="wp-block-paragraph">These challenges help explain why consistently generating high-quality interactive visualizations remain difficult in real-world use. Meanwhile, built-in interactions in some visualization libraries are not expressive enough on their own to create bespoke interactive charts. And these challenges are results of the lack of an expressive yet high-level language to specify visual interactions.</p>
-
-
-
-<h2 id="flint-interactive" class="wp-block-heading">Flint-interactive</h2>
-
-
-
-<p class="wp-block-paragraph"><a class="msr-external-link glyph-append glyph-append-open-in-new-tab glyph-append-xsmall" href="https://microsoft.github.io/flint-chart/" target="_blank" rel="noopener noreferrer">Flint-interactive<span class="sr-only"> (opens in new tab)</span></a> is a language for creating interactive data visualizations on top of Flint. It allows users to create dashboards, data stories, and interactive artifacts more easily. The power of Flint-interactive comes from Flint&#8217;s compiler, which translates user interactions into semantic events that capture the meaning behind what users select. It then uses high-level operators to update visualizations in response to those events, making sophisticated interactions far easier to create and maintain. This shifts the heavy burden of resolving complex dependencies between interaction and visual logic to the compiler, so the user (or the agent) can easily describe expressive interactions with high-level specifications.</p>
-
-
-
-<figure class="wp-block-image aligncenter size-full"><img loading="lazy" decoding="async" width="2176" height="1070" src="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/flint-blog-fig-1.png" alt="Interactive Gapminder visualization showing linked brushing across two scatterplots of countries in 1952 and 2007. Each plot charts GDP per capita on the horizontal axis and life expectancy on the vertical axis, with countries colored by continent. A blue rectangular selection highlights a group of countries in the 1952 chart, and the same countries are simultaneously highlighted in the 2007 chart, demonstrating linked selection across years. A control panel on the right provides interaction options including rectangular selection, lasso selection, and x- or y-axis brushing. The figure illustrates how selecting data points in one view highlights corresponding points in another view for comparative analysis over time." class="wp-image-1190489" srcset="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/flint-blog-fig-1.png 2176w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/flint-blog-fig-1-300x148.png 300w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/flint-blog-fig-1-1024x504.png 1024w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/flint-blog-fig-1-768x378.png 768w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/flint-blog-fig-1-1536x755.png 1536w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/flint-blog-fig-1-2048x1007.png 2048w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/flint-blog-fig-1-240x118.png 240w" sizes="auto, (max-width: 2176px) 100vw, 2176px" /><figcaption class="wp-element-caption">Example 1: We can enable the user to brush one visual view, and the chart highlights all groups of country selected by the user with a simple preset interaction linked-brush.</figcaption></figure>
-
-
-
-<h2 id="how-to-use" class="wp-block-heading">How to use</h2>
-
-
-
-<p class="wp-block-paragraph" id="1-use-flint-in-your-chat"><strong>1. Use Flint in your chat</strong></p>
-
-
-
-<p class="wp-block-paragraph">Use Flint Interactive directly in your chat or canvas environment through Flint-MCP and MCP Apps, following the MCP setup guide. With the latest release, tell your agent what to chart and which interactions you want; it can generate an interaction_spec alongside the Flint chart spec and render the interactive chart in your conversation.</p>
-
-
-
-<figure class="wp-block-image aligncenter size-full"><img loading="lazy" decoding="async" width="1706" height="1458" src="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/NEW_Flint-Figure.png" alt="graphical user interface, chart" class="wp-image-1190794" srcset="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/NEW_Flint-Figure.png 1706w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/NEW_Flint-Figure-300x256.png 300w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/NEW_Flint-Figure-768x656.png 768w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/NEW_Flint-Figure-1024x875.png 1024w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/NEW_Flint-Figure-842x720.png 842w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/NEW_Flint-Figure-702x600-1.png 702w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/NEW_Flint-Figure-643x550.png 643w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/NEW_Flint-Figure-1536x1313.png 1536w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/NEW_Flint-Figure-430x367.png 430w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/NEW_Flint-Figure-327x279.png 327w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/NEW_Flint-Figure-70x60.png 70w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/NEW_Flint-Figure-444x379.png 444w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/NEW_Flint-Figure-211x180.png 211w" sizes="auto, (max-width: 1706px) 100vw, 1706px" /><figcaption class="wp-element-caption">Example 2: Using Flint-interactive in the chat environment, allowing the agent to produce interactive charts more reliably with simple Flint specifications. It also enables the user to select and pass context to the follow-up turns.</figcaption></figure>
-
-
-
-<p class="wp-block-paragraph"><strong>2. Build an interactive app with Flint</strong></p>
-
-
-
-<p class="wp-block-paragraph">Build interactive charts in a dashboard, data story, or other application with Flint Interactive Canvas. Your app can use event handlers to process semantic events emitted by Flint Canvas, for example to filter a table, update another chart, or change application state. To let your app&#8217;s widgets control how the chart updates, send update operators to Flint Canvas.</p>
-
-
-
-<figure class="wp-block-image aligncenter size-full"><img loading="lazy" decoding="async" width="2144" height="1128" src="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/flint-blog-fig-2.png" alt="Interactive Gapminder dashboard for 2007 showing a table of countries alongside a bubble chart comparing GDP per capita and life expectancy. In the table, the row for the United States is selected and highlighted, displaying GDP per person of $42,952 and life expectancy of 78.2 years. The corresponding bubble on the scatterplot is emphasized and labeled with a callout showing the same values. Countries are colored by continent, bubble size represents population, GDP per capita is shown on a logarithmic horizontal axis, and life expectancy is plotted on the vertical axis. The figure demonstrates external selection, where choosing a country in a table highlights and annotates the matching data point in the visualization." class="wp-image-1190499" srcset="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/flint-blog-fig-2.png 2144w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/flint-blog-fig-2-300x158.png 300w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/flint-blog-fig-2-1024x539.png 1024w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/flint-blog-fig-2-768x404.png 768w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/flint-blog-fig-2-1536x808.png 1536w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/flint-blog-fig-2-2048x1077.png 2048w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/flint-blog-fig-2-240x126.png 240w" sizes="auto, (max-width: 2144px) 100vw, 2144px" /><figcaption class="wp-element-caption">Example 2: Flint-interactive allows developers to define interactions between charts and external elements (e.g., table, paragraph). Here, the user can click the table to highlight points in the chart and verse versa.</figcaption></figure>
-
-
-
-<p class="wp-block-paragraph"><strong>3. Create bespoke interactions</strong></p>
-
-
-
-<p class="wp-block-paragraph">To create bespoke interactions beyond Flint&#8217;s presets, define a trigger and a custom handle function with the programming API that maps semantic events to custom chart update sequences. For example, a handler can highlight a clicked country and label it by name. It combines set-style and set-annotation without manipulating renderer-specific marks.</p>
-
-
-
-<figure class="wp-block-image aligncenter size-full"><img loading="lazy" decoding="async" width="2120" height="1226" src="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/flint-blog-fig-4.png" alt="Interactive climate visualization showing a seasonal phase portrait for five U.S. cities, with temperature (°C) on the horizontal axis and precipitation (mm/day) on the vertical axis. Seattle is selected, and its annual weather cycle is displayed as a connected path labeled by month from January through December. The path shows cool, wet conditions in winter, peaking near 6 mm/day of precipitation, and warmer, drier conditions in summer, with precipitation dropping below 1 mm/day. Colored points represent Chicago, Houston, Los Angeles, New York, and Seattle. A details panel on the right displays the selected month, January, with a temperature of 4.2°C and precipitation of 5.7 mm/day. The figure demonstrates temporal dragging and animation, where moving a city’s position along its seasonal path updates all cities to the corresponding time of year." class="wp-image-1190502" srcset="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/flint-blog-fig-4.png 2120w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/flint-blog-fig-4-300x173.png 300w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/flint-blog-fig-4-1024x592.png 1024w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/flint-blog-fig-4-768x444.png 768w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/flint-blog-fig-4-1536x888.png 1536w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/flint-blog-fig-4-2048x1184.png 2048w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/flint-blog-fig-4-240x139.png 240w" sizes="auto, (max-width: 2120px) 100vw, 2120px" /><figcaption class="wp-element-caption">Example 4: The agent can create bespoke interactive visualizations with Flint’s programming API. In this DimpVis example, the user can drag the point along the time path to visualize how all cities’ temperature and precipitation changes.</figcaption></figure>
-
-
-
-<h2 id="how-it-works" class="wp-block-heading">How it works</h2>
-
-
-
-<p class="wp-block-paragraph">Flint Canvas is a state machine that tracks user interactions on the canvas and manages visual rendering state. Flint makes interaction specification easy by separating visual logic, managed by the compiler, from interaction logic, specified by the user at the semantic level:</p>
-
-
-
-<ul class="wp-block-list">
-<li>Visual logic: The compiler automatically resolves raw triggers, such as clicks, drags, and key presses, into semantic events that identify chart elements and data. It also translates update operators into rendered canvas changes, handling hit testing, and low-level visual updates.</li>
-
-
-
-<li>Interaction logic: The user specifies interactions by mapping semantic interaction events to chart update operators, such as set style to highlight data, set annotation to label a point, or set viewport to pan or zoom. The user can also use those semantic events to update external tables, widgets, or application states.&nbsp;</li>
-</ul>
-
-
-
-<figure class="wp-block-image aligncenter size-full"><img loading="lazy" decoding="async" width="999" height="556" src="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/FlintInteractive-flowchart-figure.png" alt="Figure: Flint interactive allows the agent to describe interaction logic by mapping “what semantic event is the user interacting with” to “what updates they want for the canvas surface”. The compiler takes the heavy lifting of resolving visual updates and manages the runtime, which makes interaction authoring more reliable and cost effective." class="wp-image-1190358" srcset="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/FlintInteractive-flowchart-figure.png 999w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/FlintInteractive-flowchart-figure-300x167.png 300w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/FlintInteractive-flowchart-figure-768x427.png 768w, https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/FlintInteractive-flowchart-figure-240x134.png 240w" sizes="auto, (max-width: 999px) 100vw, 999px" /><figcaption class="wp-element-caption">Figure 1:  Flint interactive allows the agent to describe interaction logic by mapping “what semantic event is the user interacting with” to “what updates they want for the canvas surface”. The compiler takes the heavy lifting of resolving visual updates and manages the runtime, which makes interaction authoring more reliable <s>c</s>and cost effective.</figcaption></figure>
-
-
-
-<p class="wp-block-paragraph">This separation means users do not need to reverse-engineer rendering logic or manipulate renderer-specific marks, making interactions easier to specify and maintain. Furthermore, because event generation and visual updates are compositional, the same model also connects Flint with tables, text, other charts, and widgets to build interactive stories and dashboards.</p>
-
-
-
-<h2 id="try-it-now" class="wp-block-heading">Try it now!</h2>
-
-
-
-<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
-<iframe loading="lazy" title="Flint-interactive demo" width="500" height="281" src="https://www.youtube-nocookie.com/embed/JAJy7ToczMs?feature=oembed&#038;rel=0&#038;enablejsapi=1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div></figure>
-
-
-
-<p class="wp-block-paragraph">Chart users: <a class="msr-external-link glyph-append glyph-append-open-in-new-tab glyph-append-xsmall" href="https://microsoft.github.io/flint-chart/#/documentation/setup-flint-mcp" target="_blank" rel="noopener noreferrer">Set up Flint in your chat<span class="sr-only"> (opens in new tab)</span></a> and ask your agent to create an interactive chart. Find inspiration in the interaction gallery.</p>
-
-
-
-<p class="wp-block-paragraph">App builders: Build interactive dashboards, data stories, and connected views with the <a class="msr-external-link glyph-append glyph-append-open-in-new-tab glyph-append-xsmall" href="https://microsoft.github.io/flint-chart/#/documentation/interaction-api" target="_blank" rel="noopener noreferrer">programming API<span class="sr-only"> (opens in new tab)</span></a>. Share the interaction-author skill with your coding agent to add presets to your app.</p>
-
-
-
-<p class="wp-block-paragraph">Interaction designers: Explore the <a class="msr-external-link glyph-append glyph-append-open-in-new-tab glyph-append-xsmall" href="https://microsoft.github.io/flint-chart/#/interactions/bespoke" target="_blank" rel="noopener noreferrer">bespoke examples<span class="sr-only"> (opens in new tab)</span></a>, design a new interaction, and turn it into a reusable preset. Propose a preset on GitHub and share your prototype or implementation to help expand Flint&#8217;s interaction vocabulary.</p>
-<span id="label-external-link" class="sr-only" aria-hidden="true">Opens in a new tab</span><p>The post <a href="https://www.microsoft.com/en-us/research/blog/flint-interactive-a-language-for-creating-interactive-data-visualizations/">Flint-interactive: A language for creating interactive data visualizations</a> appeared first on <a href="https://www.microsoft.com/en-us/research">Microsoft Research</a>.</p>
 ]]></content:encoded>
 					
 		

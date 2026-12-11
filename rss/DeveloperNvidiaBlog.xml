@@ -6,42 +6,7 @@
     <description>Latest posts from https://developer.nvidia.com/zh-cn/blog/recent-posts/. follow.is: feedId:91497053095844864+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 14:11:36 +0000</lastBuildDate>
-    <item>
-      <title>在 NVIDIA Cosmos 中使用两个提示词构建可供训练的物理 AI 数据集</title>
-      <link>https://developer.nvidia.cn/blog/build-training-ready-physical-ai-datasets-with-two-prompts-in-nvidia-cosmos/</link>
-      <description>2026年 11月 18日在 NVIDIA Cosmos 中使用两个提示词构建可供训练的物理 AI 数据集世界模型的准确性始于高质量、多样化的训练数据集。然而，捕获罕见缺陷、夜间事故和其他具有挑战性的场景不仅成本高昂，而且十分耗时。3 MIN READ</description>
-    </item>
-    <item>
-      <title>使用 AI 智能体在 Rust 中构建工具调用解析器</title>
-      <link>https://developer.nvidia.cn/blog/build-tool-calling-parsers-in-rust-with-ai-agents/</link>
-      <description>2026年 11月 19日使用 AI 智能体在 Rust 中构建工具调用解析器工具调用可以分块生成，参数可以被缩短，或者模型特定的标记可能会泄露到答案中。2 MIN READ</description>
-    </item>
-    <item>
-      <title>通过 GPU 原生数据采集为科学仪器实现实时 AI</title>
-      <link>https://developer.nvidia.cn/blog/enabling-real-time-ai-for-scientific-instruments-with-gpu-native-data-acquisition/</link>
-      <description>2026年 11月 19日通过 GPU 原生数据采集为科学仪器实现实时 AI在科学和工业领域，实时分析传感器测量结果有助于 AI 调整流程、指导实验并寻找更好的操作条件。然而，2 MIN READ</description>
-    </item>
-    <item>
-      <title>借助 NVIDIA Dynamo 减少强化学习中的部署瓶颈</title>
-      <link>https://developer.nvidia.cn/blog/reducing-rollout-bottlenecks-in-reinforcement-learning-with-nvidia-dynamo/</link>
-      <description>2026年 11月 19日借助 NVIDIA Dynamo 减少强化学习中的部署瓶颈强化学习 (RL) 使用奖励来训练模型来解决问题并更成功地完成任务。 推理推动了这一过程。工作者生成的数据发布：模型输出、2 MIN READ</description>
-    </item>
-    <item>
-      <title>NVIDIA Aerial Sense：在蜂窝网络中实现高保真传感</title>
-      <link>https://developer.nvidia.cn/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/</link>
-      <description>2026年 12月 1日NVIDIA Aerial Sense：在蜂窝网络中实现高保真传感蜂窝网络不断与设备交换无线电信号。这些信号还会反射车辆、建筑物和移动的物体。集成传感和通信 (ISAC) 是一种无线技术，3 MIN READ</description>
-    </item>
-    <item>
-      <title>借助 NVIDIA 参考架构扩展代理式工作负载的数据处理</title>
-      <link>https://developer.nvidia.cn/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/</link>
-      <description>2026年 12月 1日借助 NVIDIA 参考架构扩展代理式工作负载的数据处理要完成有用的工作， AI 智能体需要访问公司知识和相应工具。分布在企业应用、数据库和数据湖中的专有数据增强了这两种功能，2 MIN READ</description>
-    </item>
-    <item>
-      <title>NVIDIA 空间计算平台扩展 Orbit 计算并加速地理空间智能体</title>
-      <link>https://developer.nvidia.cn/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/</link>
-      <description>2026年 12月 1日NVIDIA 空间计算平台扩展 Orbit 计算并加速地理空间智能体根据麦肯锡公司的数据，到 2035 年，全球空间经济预计将达到 1.8 万亿美元。随着基于空间的应用和服务的扩展，4 MIN READ</description>
-    </item>
+    <lastBuildDate>Fri, 11 Dec 2026 14:47:23 +0000</lastBuildDate>
     <item>
       <title>借助 NVIDIA Groq 3 LPX 降低智能体安全的决策模型延迟</title>
       <link>https://developer.nvidia.cn/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/</link>
@@ -81,6 +46,41 @@
       <title>借助 NVIDIA Tensor Flop 利用率大规模测量 GPU 计算效率</title>
       <link>https://developer.nvidia.cn/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/</link>
       <description>2026年 12月 4日借助 NVIDIA Tensor Flop 利用率大规模测量 GPU 计算效率在 LLM 训练中，模型 FLOPS 利用率 (MFU) 和硬件 FLOPS 利用率 (HFU) 是衡量 ML 训练效率的关键指标。4 MIN READ</description>
+    </item>
+    <item>
+      <title>在 NVIDIA Vera Rubin 和 NVIDIA Blackwell 上使用 Amazon Ergo 扩展编码智能体</title>
+      <link>https://developer.nvidia.cn/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/</link>
+      <description>2026年 12月 8日在 NVIDIA Vera Rubin 和 NVIDIA Blackwell 上使用 Amazon Ergo 扩展编码智能体长期运行的编码任务需要智能体跨源文件工作，查阅文档，并反复编辑和测试更改。2 MIN READ</description>
+    </item>
+    <item>
+      <title>以 50 倍的能效运行全球公里级天气模拟</title>
+      <link>https://developer.nvidia.cn/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/</link>
+      <description>2026年 12月 8日以 50 倍的能效运行全球公里级天气模拟雷暴、暴风线和热带气旋的风眼墙相距数公里，但它们会产生世界上大部分极端降水。它们还塑造了气候：云层和对流如何随着地球变暖而变化，3 MIN READ</description>
+    </item>
+    <item>
+      <title>借助 NVIDIA Parabricks 和 DeepSAP 减少参考偏差并改进接合点检测</title>
+      <link>https://developer.nvidia.cn/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/</link>
+      <description>2026年 12月 8日借助 NVIDIA Parabricks 和 DeepSAP 减少参考偏差并改进接合点检测精准医学的基础是了解独特的基因特征如何改变个体。这些变化可以发生在整个中心法则中。更好地了解 DNA 和 RNA…2 MIN READ</description>
+    </item>
+    <item>
+      <title>借助 NVIDIA 运行状况验证评估 AI 工厂中的 GPU 节点运行状况</title>
+      <link>https://developer.nvidia.cn/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/</link>
+      <description>2026年 12月 8日借助 NVIDIA 运行状况验证评估 AI 工厂中的 GPU 节点运行状况在将工作负载分配给 GPU 节点或将修复的节点返回服务之前，评估节点的运行状况至关重要。单个不正常的节点会减慢或中断整个分布式训练作业，2 MIN READ</description>
+    </item>
+    <item>
+      <title>利用运行时诊断更快地解决 NCCL 通信问题</title>
+      <link>https://developer.nvidia.cn/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/</link>
+      <description>2026年 12月 9日利用运行时诊断更快地解决 NCCL 通信问题NVIDIA 集合通信库 ( NCCL ) 可实现针对 NVIDIA GPU 和网络进行优化的多 GPU 和多节点通信基元。3 MIN READ</description>
+    </item>
+    <item>
+      <title>使用 MockOptix 更快地开发 NVIDIA OptiX 应用</title>
+      <link>https://developer.nvidia.cn/blog/develop-nvidia-optix-applications-faster-with-mockoptix/</link>
+      <description>2026年 12月 10日使用 MockOptix 更快地开发 NVIDIA OptiX 应用AI 编码智能体可以快速重构您的 NVIDIA OptiX 应用或添加新功能。在 GPU 工作开始之前，3 MIN READ</description>
+    </item>
+    <item>
+      <title>如何使用 NVIDIA Halos SAFE 评估智能汽车行为和安全性能</title>
+      <link>https://developer.nvidia.cn/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/</link>
+      <description>2026年 12月 10日如何使用 NVIDIA Halos SAFE 评估智能汽车行为和安全性能智能汽车 (智能汽车) 的安全验证需要覆盖广泛的驾驶场景，包括罕见的高风险交互。3 MIN READ</description>
     </item>
     <item>
       <title>镜头对准聚变装置内部，究竟会看到什么？</title>

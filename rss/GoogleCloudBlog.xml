@@ -6,22 +6,7 @@
     <description>Latest posts from https://cloud.google.com/blog. follow.is: feedId:91496300592943104+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 11 Dec 2026 14:47:11 +0000</lastBuildDate>
-    <item>
-      <title>Building Twist, a multimodal content understanding platform</title>
-      <link>https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale</link>
-      <description>Media &amp; EntertainmentBuilding Twist, a multimodal content understanding platformBy Lion Schulz, Ph.D. • 9-minute read</description>
-    </item>
-    <item>
-      <title>One year of Gemini on GenAI.mil</title>
-      <link>https://cloud.google.com/blog/topics/public-sector/one-year-of-gemini-on-genaimil</link>
-      <description>Public SectorOne year of Gemini on GenAI.milBy Jim Kelly • 4-minute read</description>
-    </item>
-    <item>
-      <title>Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake</link>
-      <description>Data AnalyticsSynchronizing Data between Delta Lake and Borderless Lakehouse using Cloud DataflowBy Chamikara Jayalath • 5-minute read</description>
-    </item>
+    <lastBuildDate>Sat, 12 Dec 2026 14:35:33 +0000</lastBuildDate>
     <item>
       <title>Decision models in ADK</title>
       <link>https://cloud.google.com/blog/topics/developers-practitioners/decision-models-in-adk</link>
@@ -43,19 +28,34 @@
       <description>Data AnalyticsDataflow in 2026: Scaling AI inference, resilient streaming, and open lakehouse workloadsBy Efesa Origbo • 6-minute read</description>
     </item>
     <item>
-      <title>Build and query Looker from Antigravity</title>
-      <link>https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin</link>
-      <description>Business IntelligenceBuild and query Looker from AntigravityBy Mike DeAngelo • 6-minute read</description>
-    </item>
-    <item>
-      <title>Securing the agentic era against complex threats</title>
-      <link>https://cloud.google.com/blog/topics/public-sector/securing-the-agentic-era-against-complex-threats</link>
-      <description>Public SectorSecuring the agentic era against complex threatsBy Ron Bushar • 3-minute read</description>
-    </item>
-    <item>
       <title>What’s new with Google Data Cloud</title>
       <link>https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud</link>
       <description>Data AnalyticsWhat’s new with Google Data CloudBy The Google Cloud Data Analytics, BI, and Database teams  • 37-minute read</description>
+    </item>
+    <item>
+      <title>Build production-grade voice and video agents with Gemini with this reference architecture</title>
+      <link>https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents</link>
+      <description>Google Cloud ConsultingBuild production-grade voice and video agents with Gemini with this reference architectureBy Kartik Chaudhary • 3-minute read</description>
+    </item>
+    <item>
+      <title>Why AI pilots stall in the first few weeks, and how to keep them moving</title>
+      <link>https://cloud.google.com/blog/topics/consulting/why-ai-pilots-stall-in-the-first-few-weeks</link>
+      <description>Google Cloud ConsultingWhy AI pilots stall in the first few weeks, and how to keep them movingBy Kiran Reid • 4-minute read</description>
+    </item>
+    <item>
+      <title>Security intelligence: How Thales builds attack stories with BigQuery Graph and Gemini</title>
+      <link>https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini</link>
+      <description>PartnersSecurity intelligence: How Thales builds attack stories with BigQuery Graph and GeminiBy Amit Leibovitz • 7-minute read</description>
+    </item>
+    <item>
+      <title>What’s new with Google Cloud</title>
+      <link>https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud</link>
+      <description>Inside Google CloudWhat’s new with Google CloudBy Google Cloud Content &amp; Editorial  • 54-minute read</description>
+    </item>
+    <item>
+      <title>Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding</title>
+      <link>https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding</link>
+      <description>Developers &amp; PractitionersDesigning Better Loops: How to Build Reliable Guardrails for Multi-Agent CodingBy Joe Shirey • 10-minute read</description>
     </item>
   </channel>
 </rss>

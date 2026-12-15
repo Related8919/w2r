@@ -6,12 +6,7 @@
     <description>Latest posts from https://developer.nvidia.com/zh-cn/blog/recent-posts/. follow.is: feedId:91497053095844864+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 13:44:33 +0000</lastBuildDate>
-    <item>
-      <title>借助 NVIDIA Groq 3 LPX 降低智能体安全的决策模型延迟</title>
-      <link>https://developer.nvidia.cn/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/</link>
-      <description>2026年 12月 1日借助 NVIDIA Groq 3 LPX 降低智能体安全的决策模型延迟代理式 AI 现在正在跨业务职能部门开展实际工作，从编码改变软件工程的智能体，到进行深入研究、构建电子表格和起草文件的智能体。3 MIN READ</description>
-    </item>
+    <lastBuildDate>Tue, 15 Dec 2026 19:20:42 +0000</lastBuildDate>
     <item>
       <title>在 NVIDIA Groq 3 LPX 上运行低延迟量子工作负载</title>
       <link>https://developer.nvidia.cn/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/</link>
@@ -86,6 +81,11 @@
       <title>镜头对准聚变装置内部，究竟会看到什么？</title>
       <link>https://developer.nvidia.cn/blog/what-a-camera-sees-inside-a-fusion-reactor/</link>
       <description>2026年 12月 10日镜头对准聚变装置内部，究竟会看到什么？想象定格一次聚变装置内的等离子体放电瞬间。透过观察窗，你在相机画面里看到一处亮斑。镜头的位置和朝向都没变，只把观测波段换一换，5 MIN READ</description>
+    </item>
+    <item>
+      <title>NVIDIA 网络技术赋能 R-Xray：面向 RDMA 网卡、具备亚微秒级事件分辨率的传输层诊断</title>
+      <link>https://developer.nvidia.cn/blog/nvidia-networking-r-xray-sub-microsecond-transport-diagnostics-rdma-nics/</link>
+      <description>2026年 12月 15日NVIDIA 网络技术赋能 R-Xray：面向 RDMA 网卡、具备亚微秒级事件分辨率的传输层诊断在 AI 基础设施高速演进的今天，RDMA（远程直接内存访问）技术凭借超高带宽和超低延迟的传输性能，2 MIN READ</description>
     </item>
   </channel>
 </rss>

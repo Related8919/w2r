@@ -6,32 +6,7 @@
     <description>Latest posts from https://cloud.google.com/blog. follow.is: feedId:91496300592943104+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 13:44:22 +0000</lastBuildDate>
-    <item>
-      <title>From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework</title>
-      <link>https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework</link>
-      <description>Threat IntelligenceFrom Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only FrameworkBy Google Threat Intelligence Group  • 54-minute read</description>
-    </item>
-    <item>
-      <title>How to make your agentic workloads in BigQuery cost-effective with fluid scaling</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/bigquery-fluid-scaling</link>
-      <description>Data AnalyticsHow to make your agentic workloads in BigQuery cost-effective with fluid scalingBy Vinay Balasubramaniam • 5-minute read</description>
-    </item>
-    <item>
-      <title>Dataflow in 2026: Scaling AI inference, resilient streaming, and open lakehouse workloads</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/dataflow-in-2026-new-ai-streaming-compute-and-lakehouse-tools</link>
-      <description>Data AnalyticsDataflow in 2026: Scaling AI inference, resilient streaming, and open lakehouse workloadsBy Efesa Origbo • 6-minute read</description>
-    </item>
-    <item>
-      <title>What’s new with Google Data Cloud</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud</link>
-      <description>Data AnalyticsWhat’s new with Google Data CloudBy The Google Cloud Data Analytics, BI, and Database teams  • 37-minute read</description>
-    </item>
-    <item>
-      <title>Build production-grade voice and video agents with Gemini with this reference architecture</title>
-      <link>https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents</link>
-      <description>Google Cloud ConsultingBuild production-grade voice and video agents with Gemini with this reference architectureBy Kartik Chaudhary • 3-minute read</description>
-    </item>
+    <lastBuildDate>Tue, 15 Dec 2026 19:20:30 +0000</lastBuildDate>
     <item>
       <title>Why AI pilots stall in the first few weeks, and how to keep them moving</title>
       <link>https://cloud.google.com/blog/topics/consulting/why-ai-pilots-stall-in-the-first-few-weeks</link>
@@ -48,14 +23,39 @@
       <description>Inside Google CloudWhat’s new with Google CloudBy Google Cloud Content &amp; Editorial  • 54-minute read</description>
     </item>
     <item>
-      <title>Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding</title>
-      <link>https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding</link>
-      <description>Developers &amp; PractitionersDesigning Better Loops: How to Build Reliable Guardrails for Multi-Agent CodingBy Joe Shirey • 10-minute read</description>
+      <title>Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits</link>
+      <description>Data AnalyticsUnder the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commitsBy Tom Stepp • 8-minute read</description>
     </item>
     <item>
-      <title>Why “fast wrong answers” break autonomous AI — and the right approach to fix it</title>
-      <link>https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it</link>
-      <description>Media &amp; EntertainmentWhy “fast wrong answers” break autonomous AI — and the right approach to fix itBy John Abel • 10-minute read</description>
+      <title>How Snap cut reinforcement learning time 2.7x on GKE — with the same GPUs</title>
+      <link>https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke</link>
+      <description>Media &amp; EntertainmentHow Snap cut reinforcement learning time 2.7x on GKE — with the same GPUsBy Poonam Lamba • 6-minute read</description>
+    </item>
+    <item>
+      <title>Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud</link>
+      <description>Data AnalyticsQuery Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skillsBy Sarthak Ganguly • 9-minute read</description>
+    </item>
+    <item>
+      <title>Is your website AI-crawler ready? How to optimize content so bots can read it</title>
+      <link>https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn</link>
+      <description>NetworkingIs your website AI-crawler ready? How to optimize content so bots can read itBy Vinod Muralidhar • 9-minute read</description>
+    </item>
+    <item>
+      <title>Optimizing token usage with semantic caching</title>
+      <link>https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud</link>
+      <description>DatabasesOptimizing token usage with semantic cachingBy Chris Mague • 5-minute read</description>
+    </item>
+    <item>
+      <title>Introducing source-based NAT rules: Deterministic egress on one managed gateway</title>
+      <link>https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules</link>
+      <description>NetworkingIntroducing source-based NAT rules: Deterministic egress on one managed gatewayBy Udit Bhatia • 5-minute read</description>
+    </item>
+    <item>
+      <title>Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI</title>
+      <link>https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli</link>
+      <description>Developers &amp; PractitionersRunning LangGraph, Claude Agent SDK, and custom hooks with Agents CLIBy Pier Paolo Ippolito • 12-minute read</description>
     </item>
   </channel>
 </rss>

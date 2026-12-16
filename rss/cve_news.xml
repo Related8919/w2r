@@ -6,42 +6,7 @@
     <description>Latest posts from https://www.cve.org/Media/News/AllNews. follow.is: feedId:91496105774919680+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 19:20:26 +0000</lastBuildDate>
-    <item>
-      <title>XWiki Added as CVE Numbering Authority (CNA)</title>
-      <link>https://www.cve.org/Media/News/item/news/2026/12/02/XWiki-Added-as-CNA</link>
-      <description>XWiki Added as CVE Numbering Authority (CNA)newsDecember 2, 2026XWiki SASis now aCVE Numbering Authority (CNA)for all products developed by XWiki SAS, which includes (but not only) XWiki Standard (XWiki Core and bundled contrib extensions), XWiki contrib extensions, XWiki paying apps, and CryptPad product; as well as vulnerabilities in third-party software discovered by XWiki SAS that are not in another CNA’s scope.</description>
-    </item>
-    <item>
-      <title>European Union Agency for Cybersecurity (ENISA) Is Now a Top-Level Root in the CVE Program</title>
-      <link>https://www.cve.org/Media/News/item/blog/2026/12/03/ENISA-TL-Root-CVE-Program</link>
-      <description>European Union Agency for Cybersecurity (ENISA) Is Now a Top-Level Root in the CVE ProgramblogBy CVE Program|December 3, 2026TheCVE™ Programis expanding its partnership with theEuropean Union Agency for Cybersecurity (ENISA)with ENISA’s designation as aTop-Level Root (TL-Root). As a TL-Root, ENISA will be responsible for the governance and administration ofRoots,CNAs of Last Resort (CNA-LRs), andCVE Numbering Authorities (CNAs)onboarded by or assigned to the ENISA TL-Root hierarchy through CVE Program processes. Read the ENISAnews release.</description>
-    </item>
-    <item>
-      <title>Vulnerability Data Enrichment for CVE Records: 314 CNAs on the Enrichment Recognition List for December 7, 2026</title>
-      <link>https://www.cve.org/Media/News/item/blog/2026/12/08/CNA-Enrichment-Recognition-List-Update</link>
-      <description>Vulnerability Data Enrichment for CVE Records: 314 CNAs on the Enrichment Recognition List for December 7, 2026blogBy CVE Program|December 8, 2026</description>
-    </item>
-    <item>
-      <title>Verkada Added as CVE Numbering Authority (CNA)</title>
-      <link>https://www.cve.org/Media/News/item/news/2026/12/08/Verkada-Added-as-CNA</link>
-      <description>Verkada Added as CVE Numbering Authority (CNA)newsDecember 8, 2026Verkadais now aCVE Numbering Authority (CNA)for vulnerabilities in all Verkada hardware devices and their firmware, Verkada software and cloud platform, including end-of-life products, and third-party components used in Verkada products that are not in another CNA’s scope.</description>
-    </item>
-    <item>
-      <title>Vim Added as CVE Numbering Authority (CNA)</title>
-      <link>https://www.cve.org/Media/News/item/news/2026/12/08/Vim-Added-as-CNA</link>
-      <description>Vim Added as CVE Numbering Authority (CNA)newsDecember 8, 2026Vimis now aCVE Numbering Authority (CNA)for all products made and managed by the Vim project, this includes Vim, xxd and runtime files distributed with Vim.</description>
-    </item>
-    <item>
-      <title>Bareos Added as CVE Numbering Authority (CNA)</title>
-      <link>https://www.cve.org/Media/News/item/news/2026/12/08/Bareos-Added-as-CNA</link>
-      <description>Bareos Added as CVE Numbering Authority (CNA)newsDecember 8, 2026Bareos GmbH &amp; Co. KGis now aCVE Numbering Authority (CNA)for vulnerabilities in Bareos and its associated imported dependencies listed onhttps://github.com/bareos/bareos/security/policythat are not covered by another CNA’s scope.</description>
-    </item>
-    <item>
-      <title>Mesalvo Added as CVE Numbering Authority (CNA)</title>
-      <link>https://www.cve.org/Media/News/item/news/2026/12/08/Mesalvo-Added-as-CNA</link>
-      <description>Mesalvo Added as CVE Numbering Authority (CNA)newsDecember 8, 2026Mesalvois now aCVE Numbering Authority (CNA)for all products and cloud and software services of Mesalvo and its subsidiaries including end-of-life/end-of-service products.</description>
-    </item>
+    <lastBuildDate>Wed, 16 Dec 2026 11:38:45 +0000</lastBuildDate>
     <item>
       <title>Cyberwatch Added as CVE Numbering Authority (CNA)</title>
       <link>https://www.cve.org/Media/News/item/news/2026/12/08/Cyberwatch-Added-as-CNA</link>
@@ -56,6 +21,41 @@
       <title>Satel Added as CVE Numbering Authority (CNA)</title>
       <link>https://www.cve.org/Media/News/item/news/2026/12/08/Satel-Added-as-CNA</link>
       <description>Satel Added as CVE Numbering Authority (CNA)newsDecember 8, 2026Satel Sp. z o.o.is now aCVE Numbering Authority (CNA)for all products developed, manufactured, or maintained by SATEL sp. z o.o., including hardware, firmware, software, and associated applications.</description>
+    </item>
+    <item>
+      <title>REMINDER: Call for Speakers forCVE/FIRST VulnCon 2027Closes on December 22, 2026</title>
+      <link>https://www.cve.org/Media/News/item/blog/2026/12/15/VulnCon-2027-Call-Speakers-Closes</link>
+      <description>REMINDER: Call for Speakers forCVE/FIRST VulnCon 2027Closes on December 22, 2026blogBy CVE Program|December 15, 2026The Call for Speakers (CFS) forCVE/FIRST VulnCon 2027closes onDecember 22, 2026.VulnCon 2027will be held at the DoubleTree Resort by Hilton Hotel Paradise Valley – Scottsdale, in Scottsdale, Arizona, USA, on March 30 - April 2, 2027. Details about theCFSrequirements and submission process are availablehere.</description>
+    </item>
+    <item>
+      <title>OpenCloudOS Added as CVE Numbering Authority (CNA)</title>
+      <link>https://www.cve.org/Media/News/item/news/2026/12/15/OpenCloudOS-Added-as-CNA</link>
+      <description>OpenCloudOS Added as CVE Numbering Authority (CNA)newsDecember 15, 2026OpenCloudOS Communityis now aCVE Numbering Authority (CNA)for all OpenCloudOS releases (including OpenCloudOS Stream, OpenCloudOS 8, and OpenCloudOS 9) and components developed or maintained by the OpenCloudOS Community, including community-specific packages, patches, and build configurations, excluding end-of-life releases, as well as vulnerabilities in third-party software discovered by the OpenCloudOS Community that are not in another CNA’s scope.</description>
+    </item>
+    <item>
+      <title>TrueNAS Added as CVE Numbering Authority (CNA)</title>
+      <link>https://www.cve.org/Media/News/item/news/2026/12/15/TrueNAS-Added-as-CNA</link>
+      <description>TrueNAS Added as CVE Numbering Authority (CNA)newsDecember 15, 2026iXsystems dba TrueNASis now aCVE Numbering Authority (CNA)for all TrueNAS products and related drivers and providers.</description>
+    </item>
+    <item>
+      <title>NetFoundry Added as CVE Numbering Authority (CNA)</title>
+      <link>https://www.cve.org/Media/News/item/news/2026/12/15/NetFoundry-Added-as-CNA</link>
+      <description>NetFoundry Added as CVE Numbering Authority (CNA)newsDecember 15, 2026NetFoundryis now aCVE Numbering Authority (CNA)for all products of NetFoundry and all projects published under the OpenZiti organization of GitHub.</description>
+    </item>
+    <item>
+      <title>MottaSec Added as CVE Numbering Authority (CNA)</title>
+      <link>https://www.cve.org/Media/News/item/news/2026/12/15/MottaSec-Added-as-CNA</link>
+      <description>MottaSec Added as CVE Numbering Authority (CNA)newsDecember 15, 2026MottaSec SAis now aCVE Numbering Authority (CNA)for vulnerabilities that are researched and coordinated by MottaSec, unless they are covered by a CNA with more specific scope.</description>
+    </item>
+    <item>
+      <title>Dewaguard Added as CVE Numbering Authority (CNA)</title>
+      <link>https://www.cve.org/Media/News/item/news/2026/12/15/Dewaguard-Added-as-CNA</link>
+      <description>Dewaguard Added as CVE Numbering Authority (CNA)newsDecember 15, 2026PT Dewaguard Nusantara Siberis now aCVE Numbering Authority (CNA)for vulnerabilities in Dewaweb Group products, software, firmware and services as well as vulnerabilities reported to or discovered by PT Dewaguard Nusantara Siber that are not in the scope of another CNA.</description>
+    </item>
+    <item>
+      <title>CVE Program Introduces New ADP Policy and Application Form</title>
+      <link>https://www.cve.org/Media/News/item/blog/2026/12/15/ADP-Policy-and-Application-Form</link>
+      <description>CVE Program Introduces New ADP Policy and Application FormblogBy CVE Program|December 15, 2026TheCVE™ Programhas published a new “Authorized Data Publisher (ADP) Policy” andADP application formto support the expansion of approved enrichment withinCVE Records.</description>
     </item>
   </channel>
 </rss>

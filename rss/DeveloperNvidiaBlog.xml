@@ -6,7 +6,7 @@
     <description>Latest posts from https://developer.nvidia.com/zh-cn/blog/recent-posts/. follow.is: feedId:91497053095844864+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 19:20:42 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:39:01 +0000</lastBuildDate>
     <item>
       <title>在 NVIDIA Groq 3 LPX 上运行低延迟量子工作负载</title>
       <link>https://developer.nvidia.cn/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/</link>

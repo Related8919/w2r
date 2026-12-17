@@ -6,47 +6,7 @@
     <description>Latest posts from https://cloud.google.com/blog. follow.is: feedId:91496300592943104+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 11:38:49 +0000</lastBuildDate>
-    <item>
-      <title>Build production-grade voice and video agents with Gemini with this reference architecture</title>
-      <link>https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents</link>
-      <description>Google Cloud ConsultingBuild production-grade voice and video agents with Gemini with this reference architectureBy Kartik Chaudhary • 3-minute read</description>
-    </item>
-    <item>
-      <title>Why AI pilots stall in the first few weeks, and how to keep them moving</title>
-      <link>https://cloud.google.com/blog/topics/consulting/why-ai-pilots-stall-in-the-first-few-weeks</link>
-      <description>Google Cloud ConsultingWhy AI pilots stall in the first few weeks, and how to keep them movingBy Kiran Reid • 4-minute read</description>
-    </item>
-    <item>
-      <title>Security intelligence: How Thales builds attack stories with BigQuery Graph and Gemini</title>
-      <link>https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini</link>
-      <description>PartnersSecurity intelligence: How Thales builds attack stories with BigQuery Graph and GeminiBy Amit Leibovitz • 7-minute read</description>
-    </item>
-    <item>
-      <title>What’s new with Google Cloud</title>
-      <link>https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud</link>
-      <description>Inside Google CloudWhat’s new with Google CloudBy Google Cloud Content &amp; Editorial  • 54-minute read</description>
-    </item>
-    <item>
-      <title>Why “fast wrong answers” break autonomous AI — and the right approach to fix it</title>
-      <link>https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it</link>
-      <description>Media &amp; EntertainmentWhy “fast wrong answers” break autonomous AI — and the right approach to fix itBy John Abel • 10-minute read</description>
-    </item>
-    <item>
-      <title>GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets</title>
-      <link>https://cloud.google.com/blog/products/networking/gke-granular-nat</link>
-      <description>NetworkingGKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleetsBy Udit Bhatia • 3-minute read</description>
-    </item>
-    <item>
-      <title>Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits</link>
-      <description>Data AnalyticsUnder the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commitsBy Tom Stepp • 8-minute read</description>
-    </item>
-    <item>
-      <title>From Lean to everyday QA: Formal methods for technical docs</title>
-      <link>https://cloud.google.com/blog/topics/developers-practitioners/from-lean-to-everyday-qa-formal-methods-for-technical-docs</link>
-      <description>Developers &amp; PractitionersFrom Lean to everyday QA: Formal methods for technical docsBy Karl Weinmeister • 11-minute read</description>
-    </item>
+    <lastBuildDate>Thu, 17 Dec 2026 05:34:18 +0000</lastBuildDate>
     <item>
       <title>Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills</title>
       <link>https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud</link>
@@ -55,7 +15,47 @@
     <item>
       <title>Advancing sovereign hyperscaler innovation in Germany</title>
       <link>https://cloud.google.com/blog/products/identity-security/advancing-sovereign-hyperscaler-innovation-in-germany</link>
-      <description>Security &amp; IdentityAdvancing sovereign hyperscaler innovation in GermanyBy Marc Bachmann • 4-minute read</description>
+      <description>Security &amp; IdentityAdvancing sovereign hyperscaler innovation in GermanyBy Isabel Povoa • 4-minute read</description>
+    </item>
+    <item>
+      <title>Accelerating research and scientific discovery in the agentic era</title>
+      <link>https://cloud.google.com/blog/topics/public-sector/accelerating-research-and-scientific-discovery-in-the-agentic-era</link>
+      <description>Public SectorAccelerating research and scientific discovery in the agentic eraBy Chris Hein • 3-minute read</description>
+    </item>
+    <item>
+      <title>Run Swarm and Orchestrator in Google Antigravity as a team</title>
+      <link>https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team</link>
+      <description>Developers &amp; PractitionersRun Swarm and Orchestrator in Google Antigravity as a teamBy Kevin Flores • 6-minute read</description>
+    </item>
+    <item>
+      <title>Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI</title>
+      <link>https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui</link>
+      <description>Developers &amp; PractitionersConnect Gemini agents to any Oracle database with ADK, MCP, and A2UIBy Anwar Belayachi • 9-minute read</description>
+    </item>
+    <item>
+      <title>How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse</link>
+      <description>Data AnalyticsHow Moloco processes 1 trillion bid requests with Google Cloud’s borderless LakehouseBy Praveen Akunuru • 6-minute read</description>
+    </item>
+    <item>
+      <title>Which ADK runtime control to choose and when</title>
+      <link>https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when</link>
+      <description>Developers &amp; PractitionersWhich ADK runtime control to choose and whenBy Aniket Agrawal • 5-minute read</description>
+    </item>
+    <item>
+      <title>Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow</link>
+      <description>Data AnalyticsIntroducing Schedule-Based Autoscaling and Latency Tiers in Dataflow StreamingBy Naireen Hussain • 6-minute read</description>
+    </item>
+    <item>
+      <title>The best of Cyber Defense Summit 2026, now on demand</title>
+      <link>https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand</link>
+      <description>Security &amp; IdentityThe best of Cyber Defense Summit 2026, now on demandBy Ilan Lanz • 3-minute read</description>
+    </item>
+    <item>
+      <title>Closing the loop from AI insights to action with one semantic model</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions</link>
+      <description>Data AnalyticsClosing the loop from AI insights to action with one semantic modelBy Bei Li • 7-minute read</description>
     </item>
   </channel>
 </rss>

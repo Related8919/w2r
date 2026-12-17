@@ -6,12 +6,7 @@
     <description>Latest posts from https://developer.nvidia.com/zh-cn/blog/recent-posts/. follow.is: feedId:91497053095844864+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 11:39:01 +0000</lastBuildDate>
-    <item>
-      <title>在 NVIDIA Groq 3 LPX 上运行低延迟量子工作负载</title>
-      <link>https://developer.nvidia.cn/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/</link>
-      <description>2026年 12月 2日在 NVIDIA Groq 3 LPX 上运行低延迟量子工作负载NVIDIA Groq 3 LPX 中的语言处理单元 (LPU) 专为低延迟 AI 推理而设计，提供了一种新的量子纠错解码方法。3 MIN READ</description>
-    </item>
+    <lastBuildDate>Thu, 17 Dec 2026 05:34:29 +0000</lastBuildDate>
     <item>
       <title>使用 CodonFM 5B 提升蛋白质表达并预测变体效应</title>
       <link>https://developer.nvidia.cn/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/</link>
@@ -25,7 +20,7 @@
     <item>
       <title>借助 NVIDIA Alpamayo 实现基于推理的机器人导航</title>
       <link>https://developer.nvidia.cn/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/</link>
-      <description>2026年 12月 3日借助 NVIDIA Alpamayo 实现基于推理的机器人导航随着机器人在复杂环境中承担更多样的任务，推理模型在使用任务意图和场景上下文指导其移动性方面变得越来越重要。4 MIN READ</description>
+      <description>2026年 12月 3日借助 NVIDIA Alpamayo 实现基于推理的机器人导航随着机器人在复杂环境中承担更多样的任务，推理模型在根据任务意图和场景上下文指导机器人移动方面也越来越重要。4 MIN READ</description>
     </item>
     <item>
       <title>如何在硬件交付之前验证 AI 工厂软件堆栈</title>
@@ -73,14 +68,19 @@
       <description>2026年 12月 10日使用 MockOptix 更快地开发 NVIDIA OptiX 应用AI 编码智能体可以快速重构您的 NVIDIA OptiX 应用或添加新功能。在 GPU 工作开始之前，3 MIN READ</description>
     </item>
     <item>
-      <title>如何使用 NVIDIA Halos SAFE 评估智能汽车行为和安全性能</title>
+      <title>如何借助 NVIDIA Halos SAFE 评估辅助驾驶汽车的行为与安全性能</title>
       <link>https://developer.nvidia.cn/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/</link>
-      <description>2026年 12月 10日如何使用 NVIDIA Halos SAFE 评估智能汽车行为和安全性能智能汽车 (智能汽车) 的安全验证需要覆盖广泛的驾驶场景，包括罕见的高风险交互。3 MIN READ</description>
+      <description>2026年 12月 10日如何借助 NVIDIA Halos SAFE 评估辅助驾驶汽车的行为与安全性能辅助驾驶汽车（AV）的安全验证需要覆盖广泛的驾驶场景，包括罕见的高风险交互。要准确估算车辆在预期运行条件下的风险，往往需要大量测试，3 MIN READ</description>
     </item>
     <item>
       <title>镜头对准聚变装置内部，究竟会看到什么？</title>
       <link>https://developer.nvidia.cn/blog/what-a-camera-sees-inside-a-fusion-reactor/</link>
       <description>2026年 12月 10日镜头对准聚变装置内部，究竟会看到什么？想象定格一次聚变装置内的等离子体放电瞬间。透过观察窗，你在相机画面里看到一处亮斑。镜头的位置和朝向都没变，只把观测波段换一换，5 MIN READ</description>
+    </item>
+    <item>
+      <title>NVIDIA Nemotron 3.5 Decision 助力 AI 智能体快速、精准决策</title>
+      <link>https://developer.nvidia.cn/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/</link>
+      <description>2026年 12月 15日NVIDIA Nemotron 3.5 Decision 助力 AI 智能体快速、精准决策AI 智能体每执行一个步骤，都需要作出一些细微判断：这一步应使用哪种工具？执行该操作是否安全？检索到的段落是否真正相关？2 MIN READ</description>
     </item>
     <item>
       <title>NVIDIA 网络技术赋能 R-Xray：面向 RDMA 网卡、具备亚微秒级事件分辨率的传输层诊断</title>

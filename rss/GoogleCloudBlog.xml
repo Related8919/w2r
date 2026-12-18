@@ -6,11 +6,21 @@
     <description>Latest posts from https://cloud.google.com/blog. follow.is: feedId:91496300592943104+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 05:34:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 04:58:58 +0000</lastBuildDate>
     <item>
       <title>Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills</title>
       <link>https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud</link>
       <description>Data AnalyticsQuery Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skillsBy Sarthak Ganguly • 9-minute read</description>
+    </item>
+    <item>
+      <title>Is your website AI-crawler ready? How to optimize content so bots can read it</title>
+      <link>https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn</link>
+      <description>NetworkingIs your website AI-crawler ready? How to optimize content so bots can read itBy Vinod Muralidhar • 9-minute read</description>
+    </item>
+    <item>
+      <title>Optimizing token usage with semantic caching</title>
+      <link>https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud</link>
+      <description>DatabasesOptimizing token usage with semantic cachingBy Chris Mague • 5-minute read</description>
     </item>
     <item>
       <title>Advancing sovereign hyperscaler innovation in Germany</title>
@@ -23,39 +33,29 @@
       <description>Public SectorAccelerating research and scientific discovery in the agentic eraBy Chris Hein • 3-minute read</description>
     </item>
     <item>
-      <title>Run Swarm and Orchestrator in Google Antigravity as a team</title>
-      <link>https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team</link>
-      <description>Developers &amp; PractitionersRun Swarm and Orchestrator in Google Antigravity as a teamBy Kevin Flores • 6-minute read</description>
-    </item>
-    <item>
-      <title>Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI</title>
-      <link>https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui</link>
-      <description>Developers &amp; PractitionersConnect Gemini agents to any Oracle database with ADK, MCP, and A2UIBy Anwar Belayachi • 9-minute read</description>
-    </item>
-    <item>
-      <title>How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse</link>
-      <description>Data AnalyticsHow Moloco processes 1 trillion bid requests with Google Cloud’s borderless LakehouseBy Praveen Akunuru • 6-minute read</description>
-    </item>
-    <item>
-      <title>Which ADK runtime control to choose and when</title>
-      <link>https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when</link>
-      <description>Developers &amp; PractitionersWhich ADK runtime control to choose and whenBy Aniket Agrawal • 5-minute read</description>
-    </item>
-    <item>
       <title>Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming</title>
       <link>https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow</link>
       <description>Data AnalyticsIntroducing Schedule-Based Autoscaling and Latency Tiers in Dataflow StreamingBy Naireen Hussain • 6-minute read</description>
     </item>
     <item>
-      <title>The best of Cyber Defense Summit 2026, now on demand</title>
-      <link>https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand</link>
-      <description>Security &amp; IdentityThe best of Cyber Defense Summit 2026, now on demandBy Ilan Lanz • 3-minute read</description>
+      <title>From fragmented to fluid: Connecting data to build the agentic future</title>
+      <link>https://cloud.google.com/blog/topics/public-sector/from-fragmented-to-fluid-connecting-data-to-build-the-agentic-future</link>
+      <description>Public SectorFrom fragmented to fluid: Connecting data to build the agentic futureBy Jeremy Rissi • 2-minute read</description>
     </item>
     <item>
-      <title>Closing the loop from AI insights to action with one semantic model</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions</link>
-      <description>Data AnalyticsClosing the loop from AI insights to action with one semantic modelBy Bei Li • 7-minute read</description>
+      <title>What’s new with Google Data Cloud</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud</link>
+      <description>Data AnalyticsWhat’s new with Google Data CloudBy The Google Cloud Data Analytics, BI, and Database teams  • 42-minute read</description>
+    </item>
+    <item>
+      <title>From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL</title>
+      <link>https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql</link>
+      <description>Developers &amp; PractitionersFrom 24 hours to 6 seconds: Support agents with ADK and Cloud SQLBy Bobby Power • 13-minute read</description>
+    </item>
+    <item>
+      <title>Put chaos on a schedule: Automating fault experiments with Cloud Workflows</title>
+      <link>https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows</link>
+      <description>DevOps &amp; SREPut chaos on a schedule: Automating fault experiments with Cloud WorkflowsBy Deepanshu Kalra • 9-minute read</description>
     </item>
   </channel>
 </rss>

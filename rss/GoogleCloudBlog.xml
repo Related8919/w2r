@@ -6,47 +6,7 @@
     <description>Latest posts from https://cloud.google.com/blog. follow.is: feedId:91496300592943104+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 04:58:58 +0000</lastBuildDate>
-    <item>
-      <title>Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud</link>
-      <description>Data AnalyticsQuery Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skillsBy Sarthak Ganguly • 9-minute read</description>
-    </item>
-    <item>
-      <title>Is your website AI-crawler ready? How to optimize content so bots can read it</title>
-      <link>https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn</link>
-      <description>NetworkingIs your website AI-crawler ready? How to optimize content so bots can read itBy Vinod Muralidhar • 9-minute read</description>
-    </item>
-    <item>
-      <title>Optimizing token usage with semantic caching</title>
-      <link>https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud</link>
-      <description>DatabasesOptimizing token usage with semantic cachingBy Chris Mague • 5-minute read</description>
-    </item>
-    <item>
-      <title>Advancing sovereign hyperscaler innovation in Germany</title>
-      <link>https://cloud.google.com/blog/products/identity-security/advancing-sovereign-hyperscaler-innovation-in-germany</link>
-      <description>Security &amp; IdentityAdvancing sovereign hyperscaler innovation in GermanyBy Isabel Povoa • 4-minute read</description>
-    </item>
-    <item>
-      <title>Accelerating research and scientific discovery in the agentic era</title>
-      <link>https://cloud.google.com/blog/topics/public-sector/accelerating-research-and-scientific-discovery-in-the-agentic-era</link>
-      <description>Public SectorAccelerating research and scientific discovery in the agentic eraBy Chris Hein • 3-minute read</description>
-    </item>
-    <item>
-      <title>Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow</link>
-      <description>Data AnalyticsIntroducing Schedule-Based Autoscaling and Latency Tiers in Dataflow StreamingBy Naireen Hussain • 6-minute read</description>
-    </item>
-    <item>
-      <title>From fragmented to fluid: Connecting data to build the agentic future</title>
-      <link>https://cloud.google.com/blog/topics/public-sector/from-fragmented-to-fluid-connecting-data-to-build-the-agentic-future</link>
-      <description>Public SectorFrom fragmented to fluid: Connecting data to build the agentic futureBy Jeremy Rissi • 2-minute read</description>
-    </item>
-    <item>
-      <title>What’s new with Google Data Cloud</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud</link>
-      <description>Data AnalyticsWhat’s new with Google Data CloudBy The Google Cloud Data Analytics, BI, and Database teams  • 42-minute read</description>
-    </item>
+    <lastBuildDate>Sat, 19 Dec 2026 04:52:33 +0000</lastBuildDate>
     <item>
       <title>From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL</title>
       <link>https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql</link>
@@ -56,6 +16,46 @@
       <title>Put chaos on a schedule: Automating fault experiments with Cloud Workflows</title>
       <link>https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows</link>
       <description>DevOps &amp; SREPut chaos on a schedule: Automating fault experiments with Cloud WorkflowsBy Deepanshu Kalra • 9-minute read</description>
+    </item>
+    <item>
+      <title>Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler</title>
+      <link>https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler</link>
+      <description>StartupsBringing frontier AI to the earliest-stage startups: Google for Startups partners with AntlerBy Darren Mowry • 4-minute read</description>
+    </item>
+    <item>
+      <title>Interoperability and choice in the agentic era</title>
+      <link>https://cloud.google.com/blog/topics/public-sector/interoperability-and-choice-in-the-agentic-era</link>
+      <description>Public SectorInteroperability and choice in the agentic eraBy Jeff Brown • 3-minute read</description>
+    </item>
+    <item>
+      <title>What’s new with Google Cloud</title>
+      <link>https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud</link>
+      <description>Inside Google CloudWhat’s new with Google CloudBy Editorial team  • 55-minute read</description>
+    </item>
+    <item>
+      <title>Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud</title>
+      <link>https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud</link>
+      <description>Hybrid &amp; MulticloudCode behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed CloudBy Muninder Sambi • 9-minute read</description>
+    </item>
+    <item>
+      <title>Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox</title>
+      <link>https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox</link>
+      <description>Hybrid &amp; MulticloudBuild in the cloud, ship behind the air gap: Cloud-speed DevX with GDC SandboxBy Muninder Sambi • 6-minute read</description>
+    </item>
+    <item>
+      <title>How our field engineers fixed production issues faster with real-time agent evaluation</title>
+      <link>https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation</link>
+      <description>Google Cloud ConsultingHow our field engineers fixed production issues faster with real-time agent evaluationBy Ankul Jain • 5-minute read</description>
+    </item>
+    <item>
+      <title>How 10 cybersecurity startups are turning autonomous defense into a growth engine</title>
+      <link>https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine</link>
+      <description>StartupsHow 10 cybersecurity startups are turning autonomous defense into a growth engineBy Boaz Maoz • 5-minute read</description>
+    </item>
+    <item>
+      <title>Reduce your AI spend and accelerate coding agent development with Spanner Graph</title>
+      <link>https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner</link>
+      <description>DatabasesReduce your AI spend and accelerate coding agent development with Spanner GraphBy Charlie Qian • 5-minute read</description>
     </item>
   </channel>
 </rss>

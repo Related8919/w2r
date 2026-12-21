@@ -6,16 +6,16 @@
     <description>Latest posts from https://github.com/trending. follow.is: feedId:91495667982848000+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 04:41:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:10:22 +0000</lastBuildDate>
     <item>
-      <title>HKUDS /Vibe-Trading</title>
-      <link>https://github.com/HKUDS/Vibe-Trading</link>
-      <description>"Vibe-Trading: Your Personal Trading Agent"</description>
+      <title>debpalash /VoiceStudio</title>
+      <link>https://github.com/debpalash/VoiceStudio</link>
+      <description>VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.</description>
     </item>
     <item>
-      <title>google-gemini /gemini-skills</title>
-      <link>https://github.com/google-gemini/gemini-skills</link>
-      <description>Skills for the Gemini API, SDK and model/agent interactions</description>
+      <title>openhackai /OpenHack</title>
+      <link>https://github.com/openhackai/OpenHack</link>
+      <description>The #1 Open Source Pentest Harness</description>
     </item>
     <item>
       <title>immich-app /immich</title>
@@ -23,44 +23,14 @@
       <description>High performance self-hosted photo and video management solution.</description>
     </item>
     <item>
-      <title>seemoo-lab /openhaystack</title>
-      <link>https://github.com/seemoo-lab/openhaystack</link>
-      <description>Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.</description>
-    </item>
-    <item>
-      <title>0x4m4 /hexstrike-ai</title>
-      <link>https://github.com/0x4m4/hexstrike-ai</link>
-      <description>HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.</description>
-    </item>
-    <item>
-      <title>antirez /ds4</title>
-      <link>https://github.com/antirez/ds4</link>
-      <description>DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm</description>
-    </item>
-    <item>
-      <title>NVIDIA /physicsnemo</title>
-      <link>https://github.com/NVIDIA/physicsnemo</link>
-      <description>PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models</description>
-    </item>
-    <item>
       <title>fastrepl /anarlog</title>
       <link>https://github.com/fastrepl/anarlog</link>
       <description>Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</description>
     </item>
     <item>
-      <title>commaai /openpilot</title>
-      <link>https://github.com/commaai/openpilot</link>
-      <description>openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</description>
-    </item>
-    <item>
-      <title>mattpocock /skills</title>
-      <link>https://github.com/mattpocock/skills</link>
-      <description>Skills for Real Engineers. Straight from my .agents directory.</description>
-    </item>
-    <item>
-      <title>HiveForensics-AI /knolo-core</title>
-      <link>https://github.com/HiveForensics-AI/knolo-core</link>
-      <description>The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.</description>
+      <title>SnailSploit /Claude-Red</title>
+      <link>https://github.com/SnailSploit/Claude-Red</link>
+      <description>claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.</description>
     </item>
     <item>
       <title>sickn33 /agentic-awesome-skills</title>
@@ -68,9 +38,29 @@
       <description>3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
     </item>
     <item>
+      <title>antirez /ds4</title>
+      <link>https://github.com/antirez/ds4</link>
+      <description>DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm</description>
+    </item>
+    <item>
+      <title>1jehuang /jcode</title>
+      <link>https://github.com/1jehuang/jcode</link>
+      <description>High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</description>
+    </item>
+    <item>
+      <title>ag-ui-protocol /ag-ui</title>
+      <link>https://github.com/ag-ui-protocol/ag-ui</link>
+      <description>AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.</description>
+    </item>
+    <item>
       <title>Leonxlnx /cinetic</title>
       <link>https://github.com/Leonxlnx/cinetic</link>
       <description>Cinematic launch films and motion design from code, directed by your coding agent.</description>
+    </item>
+    <item>
+      <title>HiveForensics-AI /knolo-core</title>
+      <link>https://github.com/HiveForensics-AI/knolo-core</link>
+      <description>The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.</description>
     </item>
     <item>
       <title>google /GNM</title>

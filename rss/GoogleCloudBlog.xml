@@ -6,16 +6,11 @@
     <description>Latest posts from https://cloud.google.com/blog. follow.is: feedId:91496300592943104+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 05:10:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:27:09 +0000</lastBuildDate>
     <item>
-      <title>From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL</title>
-      <link>https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql</link>
-      <description>Developers &amp; PractitionersFrom 24 hours to 6 seconds: Support agents with ADK and Cloud SQLBy Bobby Power • 13-minute read</description>
-    </item>
-    <item>
-      <title>Put chaos on a schedule: Automating fault experiments with Cloud Workflows</title>
-      <link>https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows</link>
-      <description>DevOps &amp; SREPut chaos on a schedule: Automating fault experiments with Cloud WorkflowsBy Deepanshu Kalra • 9-minute read</description>
+      <title>What’s new in PostgreSQL 19, now available in Cloud SQL</title>
+      <link>https://cloud.google.com/blog/products/databases/postgresql-19-now-available-on-cloud-sql</link>
+      <description>DatabasesWhat’s new in PostgreSQL 19, now available in Cloud SQLBy Naresh Gandi • 6-minute read</description>
     </item>
     <item>
       <title>Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler</title>
@@ -53,9 +48,14 @@
       <description>StartupsHow 10 cybersecurity startups are turning autonomous defense into a growth engineBy Boaz Maoz • 5-minute read</description>
     </item>
     <item>
-      <title>Reduce your AI spend and accelerate coding agent development with Spanner Graph</title>
-      <link>https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner</link>
-      <description>DatabasesReduce your AI spend and accelerate coding agent development with Spanner GraphBy Charlie Qian • 5-minute read</description>
+      <title>Cloud CISO Perspectives: 3 cloud security lessons from 2026</title>
+      <link>https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026</link>
+      <description>Security &amp; IdentityCloud CISO Perspectives: 3 cloud security lessons from 2026By Chris Betz • 13-minute read</description>
+    </item>
+    <item>
+      <title>What’s new in AI infrastructure and orchestration in December</title>
+      <link>https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month</link>
+      <description>AI infrastructureWhat’s new in AI infrastructure and orchestration in DecemberBy Alex Barrett • 42-minute read</description>
     </item>
   </channel>
 </rss>

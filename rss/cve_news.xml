@@ -6,27 +6,7 @@
     <description>Latest posts from https://www.cve.org/Media/News/AllNews. follow.is: feedId:91496105774919680+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 06:27:05 +0000</lastBuildDate>
-    <item>
-      <title>Cyberwatch Added as CVE Numbering Authority (CNA)</title>
-      <link>https://www.cve.org/Media/News/item/news/2026/12/08/Cyberwatch-Added-as-CNA</link>
-      <description>Cyberwatch Added as CVE Numbering Authority (CNA)newsDecember 8, 2026Cyberwatch SASis now aCVE Numbering Authority (CNA)for all Cyberwatch products, including end-of-life products, and vulnerabilities discovered by Cyberwatch, if the product is not in another CNA’s scope.</description>
-    </item>
-    <item>
-      <title>RasterSec Added as CVE Numbering Authority (CNA)</title>
-      <link>https://www.cve.org/Media/News/item/news/2026/12/08/RasterSec-Added-as-CNA</link>
-      <description>RasterSec Added as CVE Numbering Authority (CNA)newsDecember 8, 2026RasterSecis now aCVE Numbering Authority (CNA)for all RasterSec products, as well as vulnerabilities in third-party software discovered by RasterSec that are not in another CNA’s scope.</description>
-    </item>
-    <item>
-      <title>Satel Added as CVE Numbering Authority (CNA)</title>
-      <link>https://www.cve.org/Media/News/item/news/2026/12/08/Satel-Added-as-CNA</link>
-      <description>Satel Added as CVE Numbering Authority (CNA)newsDecember 8, 2026Satel Sp. z o.o.is now aCVE Numbering Authority (CNA)for all products developed, manufactured, or maintained by SATEL sp. z o.o., including hardware, firmware, software, and associated applications.</description>
-    </item>
-    <item>
-      <title>REMINDER: Call for Speakers forCVE/FIRST VulnCon 2027Closes on December 22, 2026</title>
-      <link>https://www.cve.org/Media/News/item/blog/2026/12/15/VulnCon-2027-Call-Speakers-Closes</link>
-      <description>REMINDER: Call for Speakers forCVE/FIRST VulnCon 2027Closes on December 22, 2026blogBy CVE Program|December 15, 2026The Call for Speakers (CFS) forCVE/FIRST VulnCon 2027closes onDecember 22, 2026.VulnCon 2027will be held at the DoubleTree Resort by Hilton Hotel Paradise Valley – Scottsdale, in Scottsdale, Arizona, USA, on March 30 - April 2, 2027. Details about theCFSrequirements and submission process are availablehere.</description>
-    </item>
+    <lastBuildDate>Wed, 23 Dec 2026 05:45:41 +0000</lastBuildDate>
     <item>
       <title>OpenCloudOS Added as CVE Numbering Authority (CNA)</title>
       <link>https://www.cve.org/Media/News/item/news/2026/12/15/OpenCloudOS-Added-as-CNA</link>
@@ -56,6 +36,26 @@
       <title>CVE Program Introduces New ADP Policy and Application Form</title>
       <link>https://www.cve.org/Media/News/item/blog/2026/12/15/ADP-Policy-and-Application-Form</link>
       <description>CVE Program Introduces New ADP Policy and Application FormblogBy CVE Program|December 15, 2026TheCVE™ Programhas published a new “Authorized Data Publisher (ADP) Policy” andADP application formto support the expansion of approved enrichment withinCVE Records.</description>
+    </item>
+    <item>
+      <title>Minutes from CVE Board Teleconference Meeting on November 18 Now Available</title>
+      <link>https://www.cve.org/Media/News/item/news/2026/12/22/CVE-Board-Minutes-November-18</link>
+      <description>Minutes from CVE Board Teleconference Meeting on November 18 Now AvailablenewsDecember 22, 2026TheCVE Boardheld a teleconference meeting on November 18, 2026. Read themeeting minutes summary.</description>
+    </item>
+    <item>
+      <title>Collabora Productivity Ltd. Added as CVE Numbering Authority (CNA)</title>
+      <link>https://www.cve.org/Media/News/item/news/2026/12/22/Collabora-Productivity-Added-as-CNA</link>
+      <description>Collabora Productivity Ltd. Added as CVE Numbering Authority (CNA)newsDecember 22, 2026Collabora Productivity Ltd.is now aCVE Numbering Authority (CNA)for Projects and products of Collabora Productivity, including Collabora Online and Collabora Office.</description>
+    </item>
+    <item>
+      <title>Call for Speakers forVulnCon 2027Deadline Extended Until January 6, 2027!</title>
+      <link>https://www.cve.org/Media/News/item/blog/2026/12/22/VulnCon-2027-Call-Speakers-Closes</link>
+      <description>Call for Speakers forVulnCon 2027Deadline Extended Until January 6, 2027!blogBy CVE Program|December 22, 2026The Call for Speakers (CFS) forCVE/FIRST VulnCon 2027: A Global Partnership for Qualitydeadline has been extended and now closes onJanuary 6, 2027.VulnCon 2027will be held at the DoubleTree Resort by Hilton Hotel Paradise Valley – Scottsdale, in Scottsdale, Arizona, USA, on March 30 - April 2, 2027. Details about theCFSrequirements and submission process are availablehere.</description>
+    </item>
+    <item>
+      <title>CVE Program 2026 Retrospective: Advancing Quality in an Evolving Landscape</title>
+      <link>https://www.cve.org/Media/News/item/blog/2026/12/22/CVE-Program-2026-Retrospective</link>
+      <description>CVE Program 2026 Retrospective: Advancing Quality in an Evolving LandscapeblogBy CVE Program|December 22, 20262026 was a consequential year for the global vulnerability management community.Advances in AIcontributed to unprecedented volumes of vulnerability discovery, reports of cyber incidents compromising critical systems and services became increasingly commonplace, and new regulatory requirements for reporting actively exploited vulnerabilities and severe security incidents took effect under theEuropean Union’s Cyber Resilience Act (CRA). Together, these developments reinforced the importance of translating vulnerability discoveries into timely, effective defensive action.Against this backdrop, the CVE Program can reflect on significant progress across the four dimensions ofCybersecurity and Infrastructure Security Agency (CISA)’s “CVE Program: Establishing a Quality Era Framework.” The framework recognizes that improving the quality and utility of CVE information requires dependable infrastructure, effective governance, meaningful community participation, and continued advancement of vulnerability reporting and publication practices.</description>
     </item>
   </channel>
 </rss>

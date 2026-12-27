@@ -6,7 +6,17 @@
     <description>Latest posts from https://cloud.google.com/blog. follow.is: feedId:91496300592943104+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 05:34:39 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:25:29 +0000</lastBuildDate>
+    <item>
+      <title>From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL</title>
+      <link>https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql</link>
+      <description>Developers &amp; PractitionersFrom 24 hours to 6 seconds: Support agents with ADK and Cloud SQLBy Bobby Power • 13-minute read</description>
+    </item>
+    <item>
+      <title>Put chaos on a schedule: Automating fault experiments with Cloud Workflows</title>
+      <link>https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows</link>
+      <description>DevOps &amp; SREPut chaos on a schedule: Automating fault experiments with Cloud WorkflowsBy Deepanshu Kalra • 9-minute read</description>
+    </item>
     <item>
       <title>What’s new in PostgreSQL 19, now available in Cloud SQL</title>
       <link>https://cloud.google.com/blog/products/databases/postgresql-19-now-available-on-cloud-sql</link>
@@ -16,6 +26,11 @@
       <title>Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler</title>
       <link>https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler</link>
       <description>StartupsBringing frontier AI to the earliest-stage startups: Google for Startups partners with AntlerBy Darren Mowry • 4-minute read</description>
+    </item>
+    <item>
+      <title>Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)</title>
+      <link>https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus</link>
+      <description>AI &amp; Machine LearningCo-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)By Max Sapo • 10-minute read</description>
     </item>
     <item>
       <title>Interoperability and choice in the agentic era</title>
@@ -33,11 +48,6 @@
       <description>Hybrid &amp; MulticloudCode behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed CloudBy Muninder Sambi • 9-minute read</description>
     </item>
     <item>
-      <title>Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox</title>
-      <link>https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox</link>
-      <description>Hybrid &amp; MulticloudBuild in the cloud, ship behind the air gap: Cloud-speed DevX with GDC SandboxBy Muninder Sambi • 6-minute read</description>
-    </item>
-    <item>
       <title>How our field engineers fixed production issues faster with real-time agent evaluation</title>
       <link>https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation</link>
       <description>Google Cloud ConsultingHow our field engineers fixed production issues faster with real-time agent evaluationBy Ankul Jain • 5-minute read</description>
@@ -46,16 +56,6 @@
       <title>How 10 cybersecurity startups are turning autonomous defense into a growth engine</title>
       <link>https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine</link>
       <description>StartupsHow 10 cybersecurity startups are turning autonomous defense into a growth engineBy Boaz Maoz • 5-minute read</description>
-    </item>
-    <item>
-      <title>Cloud CISO Perspectives: 3 cloud security lessons from 2026</title>
-      <link>https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026</link>
-      <description>Security &amp; IdentityCloud CISO Perspectives: 3 cloud security lessons from 2026By Chris Betz • 13-minute read</description>
-    </item>
-    <item>
-      <title>What’s new in AI infrastructure and orchestration in December</title>
-      <link>https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month</link>
-      <description>AI infrastructureWhat’s new in AI infrastructure and orchestration in DecemberBy Alex Barrett • 42-minute read</description>
     </item>
   </channel>
 </rss>

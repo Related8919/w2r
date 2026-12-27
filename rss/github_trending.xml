@@ -6,66 +6,36 @@
     <description>Latest posts from https://github.com/trending. follow.is: feedId:91495667982848000+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 05:34:26 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:25:17 +0000</lastBuildDate>
     <item>
-      <title>pingdotgg /t3code</title>
-      <link>https://github.com/pingdotgg/t3code</link>
-      <description>The best way to control Claude Code, Codex and more from any computer or phone</description>
+      <title>agegr /pi-web</title>
+      <link>https://github.com/agegr/pi-web</link>
+      <description>Web UI for the pi coding agent</description>
     </item>
     <item>
-      <title>0x0funky /agent-sprite-forge</title>
-      <link>https://github.com/0x0funky/agent-sprite-forge</link>
-      <description>Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</description>
+      <title>opendatalab /MinerU</title>
+      <link>https://github.com/opendatalab/MinerU</link>
+      <description>Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</description>
     </item>
     <item>
-      <title>BerriAI /litellm</title>
-      <link>https://github.com/BerriAI/litellm</link>
-      <description>The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]</description>
+      <title>RxinnotRstar /Rxinns-video-museum</title>
+      <link>https://github.com/RxinnotRstar/Rxinns-video-museum</link>
+      <description>收录某些奇怪的视频。</description>
     </item>
     <item>
-      <title>thesysdev /openui</title>
-      <link>https://github.com/thesysdev/openui</link>
-      <description>The Open Standard for Generative UI</description>
+      <title>meta /astryx</title>
+      <link>https://github.com/meta/astryx</link>
+      <description>An open source design system that's fully customizable and agent ready</description>
     </item>
     <item>
-      <title>armanlife /arman-vpn-client</title>
-      <link>https://github.com/armanlife/arman-vpn-client</link>
-      <description>Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.</description>
+      <title>sergebulaev /linkedin-skills</title>
+      <link>https://github.com/sergebulaev/linkedin-skills</link>
+      <description>Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.</description>
     </item>
     <item>
-      <title>pydantic /monty</title>
-      <link>https://github.com/pydantic/monty</link>
-      <description>A secure Python sandbox, written in Rust, for code written by AI.</description>
-    </item>
-    <item>
-      <title>ccch1mneyyy /dsh-TUI</title>
-      <link>https://github.com/ccch1mneyyy/dsh-TUI</link>
-      <description>DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装</description>
-    </item>
-    <item>
-      <title>Gamer92000 /echo-dot-assist</title>
-      <link>https://github.com/Gamer92000/echo-dot-assist</link>
-      <description>Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.</description>
-    </item>
-    <item>
-      <title>kalil0321 /reverse-api-engineer</title>
-      <link>https://github.com/kalil0321/reverse-api-engineer</link>
-      <description>Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
-    </item>
-    <item>
-      <title>nextlevelbuilder /ui-ux-pro-max-skill</title>
-      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
-      <description>An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
-    </item>
-    <item>
-      <title>mlflow /mlflow</title>
-      <link>https://github.com/mlflow/mlflow</link>
-      <description>The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.</description>
-    </item>
-    <item>
-      <title>alibaba /open-code-review</title>
-      <link>https://github.com/alibaba/open-code-review</link>
-      <description>Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
+      <title>future-agi /future-agi</title>
+      <link>https://github.com/future-agi/future-agi</link>
+      <description>Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.</description>
     </item>
     <item>
       <title>google-gemini /demolab</title>
@@ -73,9 +43,39 @@
       <description>Skills, prompts, and scripts used to build and reproduce Gemini model demos</description>
     </item>
     <item>
-      <title>ccch1mneyyy /dsh-Go</title>
-      <link>https://github.com/ccch1mneyyy/dsh-Go</link>
-      <description>dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</description>
+      <title>alibaba /open-code-review</title>
+      <link>https://github.com/alibaba/open-code-review</link>
+      <description>Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
+    </item>
+    <item>
+      <title>thesysdev /openui</title>
+      <link>https://github.com/thesysdev/openui</link>
+      <description>The Open Standard for Generative UI</description>
+    </item>
+    <item>
+      <title>kalil0321 /reverse-api-engineer</title>
+      <link>https://github.com/kalil0321/reverse-api-engineer</link>
+      <description>Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
+    </item>
+    <item>
+      <title>google /or-tools</title>
+      <link>https://github.com/google/or-tools</link>
+      <description>Google's Operations Research tools:</description>
+    </item>
+    <item>
+      <title>nextlevelbuilder /ui-ux-pro-max-skill</title>
+      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
+      <description>An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
+    </item>
+    <item>
+      <title>0x0funky /agent-sprite-forge</title>
+      <link>https://github.com/0x0funky/agent-sprite-forge</link>
+      <description>Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</description>
+    </item>
+    <item>
+      <title>Thysrael /Horizon</title>
+      <link>https://github.com/Thysrael/Horizon</link>
+      <description>📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</description>
     </item>
   </channel>
 </rss>

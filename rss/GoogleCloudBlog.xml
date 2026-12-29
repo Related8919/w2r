@@ -6,12 +6,7 @@
     <description>Latest posts from https://cloud.google.com/blog. follow.is: feedId:91496300592943104+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 05:54:37 +0000</lastBuildDate>
-    <item>
-      <title>From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL</title>
-      <link>https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql</link>
-      <description>Developers &amp; PractitionersFrom 24 hours to 6 seconds: Support agents with ADK and Cloud SQLBy Bobby Power • 13-minute read</description>
-    </item>
+    <lastBuildDate>Tue, 29 Dec 2026 06:53:23 +0000</lastBuildDate>
     <item>
       <title>Put chaos on a schedule: Automating fault experiments with Cloud Workflows</title>
       <link>https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows</link>
@@ -56,6 +51,11 @@
       <title>How 10 cybersecurity startups are turning autonomous defense into a growth engine</title>
       <link>https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine</link>
       <description>StartupsHow 10 cybersecurity startups are turning autonomous defense into a growth engineBy Boaz Maoz • 5-minute read</description>
+    </item>
+    <item>
+      <title>Celebrating our Google Intelligent Endpoints Champions and Partners</title>
+      <link>https://cloud.google.com/blog/products/chrome-enterprise/celebrating-our-google-intelligent-endpoints-champions-and-partners</link>
+      <description>Chrome EnterpriseCelebrating our Google Intelligent Endpoints Champions and PartnersBy Tricia Davis-Muffett • 4-minute read</description>
     </item>
   </channel>
 </rss>

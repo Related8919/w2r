@@ -6,31 +6,51 @@
     <description>Latest posts from https://github.com/trending. follow.is: feedId:91495667982848000+userId:43946731810334720</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 05:56:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:57:44 +0000</lastBuildDate>
+    <item>
+      <title>togg53192-cmd /jailbreaks</title>
+      <link>https://github.com/togg53192-cmd/jailbreaks</link>
+      <description>LIST OF ALL MY JAILBREAKS</description>
+    </item>
     <item>
       <title>NousResearch /hermes-agent</title>
       <link>https://github.com/NousResearch/hermes-agent</link>
       <description>The agent that grows with you</description>
     </item>
     <item>
-      <title>HeyPuter /everything</title>
-      <link>https://github.com/HeyPuter/everything</link>
-      <description>We're rebuilding and open-sourcing the world’s software from scratch.</description>
+      <title>yushui2022 /Moltskin-Browser</title>
+      <link>https://github.com/yushui2022/Moltskin-Browser</link>
+      <description>Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).</description>
     </item>
     <item>
-      <title>pbakaus /impeccable</title>
-      <link>https://github.com/pbakaus/impeccable</link>
-      <description>The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</description>
+      <title>physicsdolphin /nv-uefi-unlocker</title>
+      <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
+      <description>UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.</description>
     </item>
     <item>
-      <title>mattpocock /skills</title>
-      <link>https://github.com/mattpocock/skills</link>
-      <description>Skills for Real Engineers. Straight from my .agents directory.</description>
+      <title>obra /superpowers</title>
+      <link>https://github.com/obra/superpowers</link>
+      <description>An agentic skills framework &amp; software development methodology that works.</description>
     </item>
     <item>
-      <title>Panniantong /Agent-Reach</title>
-      <link>https://github.com/Panniantong/Agent-Reach</link>
-      <description>Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</description>
+      <title>firecrawl /firecrawl</title>
+      <link>https://github.com/firecrawl/firecrawl</link>
+      <description>Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.</description>
+    </item>
+    <item>
+      <title>opendatalab /MinerU</title>
+      <link>https://github.com/opendatalab/MinerU</link>
+      <description>Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</description>
+    </item>
+    <item>
+      <title>coreyhaines31 /marketingskills</title>
+      <link>https://github.com/coreyhaines31/marketingskills</link>
+      <description>Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.</description>
+    </item>
+    <item>
+      <title>thisnick /agent-wechat</title>
+      <link>https://github.com/thisnick/agent-wechat</link>
+      <description>Paused. Updates: thisnick.me/updates</description>
     </item>
     <item>
       <title>infiniflow /ragflow</title>
@@ -38,29 +58,34 @@
       <description>RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.</description>
     </item>
     <item>
-      <title>shinyobjectz /raea</title>
-      <link>https://github.com/shinyobjectz/raea</link>
-      <description>Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.</description>
-    </item>
-    <item>
-      <title>thisnick /agent-wechat</title>
-      <link>https://github.com/thisnick/agent-wechat</link>
-      <description>Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端</description>
-    </item>
-    <item>
-      <title>Thysrael /Horizon</title>
-      <link>https://github.com/Thysrael/Horizon</link>
-      <description>📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达</description>
-    </item>
-    <item>
       <title>BitterSecurity /Decepticon</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
       <description>Autonomous Hacking Agent for Red Team</description>
     </item>
     <item>
+      <title>pbakaus /impeccable</title>
+      <link>https://github.com/pbakaus/impeccable</link>
+      <description>The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</description>
+    </item>
+    <item>
+      <title>OpenBMB /VoxCPM</title>
+      <link>https://github.com/OpenBMB/VoxCPM</link>
+      <description>VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning</description>
+    </item>
+    <item>
+      <title>mattpocock /skills</title>
+      <link>https://github.com/mattpocock/skills</link>
+      <description>Skills for Real Engineers. Straight from my .agents directory.</description>
+    </item>
+    <item>
       <title>0x0funky /agent-sprite-forge</title>
       <link>https://github.com/0x0funky/agent-sprite-forge</link>
       <description>Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</description>
+    </item>
+    <item>
+      <title>cursor /plugins</title>
+      <link>https://github.com/cursor/plugins</link>
+      <description>Cursor plugin specification and official plugins</description>
     </item>
   </channel>
 </rss>
